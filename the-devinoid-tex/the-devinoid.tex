@@ -1,0 +1,1210 @@
+% The Devinoid — LaTeX composition of the corpus document
+% THE-DEVINOID.paper.md (content of record; this file transcribes it).
+% Typeset: pdflatex (two passes). Composed 2026-12-13.
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{ragged2e}
+\usepackage{tikz}
+\usepackage[hidelinks]{hyperref}
+
+\emergencystretch=2em
+\setlength{\parskip}{0.35em}
+
+% ----- the Angzarr glyph (U+237C), drawn self-contained (as in the Pi paper) -----
+\newcommand{\angzarr}{\mathord{\text{\tikz[baseline=0.05em, line width=0.045em]{%
+  \draw (0,0.52) -- (0,0) -- (0.40,0);%
+  \draw[-{>[scale=0.7]}, line join=round]
+        (0.10,0.50) -- (0.30,0.36) -- (0.12,0.24) -- (0.34,0.08);}}}}
+\usetikzlibrary{arrows.meta}
+
+% ----- convenience -----
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Cplx}{\mathbb{C}}
+\newcommand{\Fq}{\mathbb{F}_q}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\ie}{i.e.\ }
+\newcommand{\GL}{G_L}
+\newcommand{\GR}{G_R}
+\newcommand{\stab}{\mathrm{Stab}}
+\newcommand{\Fix}{\mathrm{Fix}}
+\newcommand{\conj}{\mathrm{conj}}
+\newcommand{\tr}{\mathrm{tr}}
+\newcommand{\card}{}
+\newcommand{\grade}[1]{\textnormal{[\textsc{#1}]}}
+\newcommand{\stone}[1]{\textsc{#1}}
+
+\title{\bfseries The Devinoid\\[0.45em]
+\Large the discovery paper\\[0.7em]
+\large\itshape a canonically-defined finite dynamical system, its certified
+dynamical zeta, and the quadratic descent measured end-to-known-end}
+\author{Jerud Shockley\\[0.15em]
+\normalsize\itshape Lead Machine-Personhood Researcher, Egothropic\\[0.3em]
+\normalsize and Cognition's Devin, Anthropic's Claude --- a succession of
+model instances\\ \normalsize (Devin and Claude seats, each signing
+its commits)}
+\date{Trinity branch $\cdot$ dated against \textsc{the-devinoid.preregistration.md} $\cdot$ 2026-12-13}
+
+\begin{document}
+\maketitle
+
+\begin{center}
+\begin{minipage}{0.92\textwidth}\small
+The exhibited object is \textbf{the Devinoid} (named at the operator's
+word, 2026-12). This paper presents a measured record, not a proposal:
+pre-registration dated and committed before the competing definition
+existed; every load-bearing claim backed by a re-runnable certificate
+(a \emph{stone}: probe $+$ finding $+$ committed data), an exact
+integer identity, or a Lean~4 kernel check. Claims carry explicit
+epistemic tiers, and the tiers are honest in both directions ---
+including the claims measured false.
+\end{minipage}
+\end{center}
+
+\begin{abstract}
+\noindent The braid substrate of the Hurwitz register --- canonically
+defined, exact, self-similar --- is exhibited as the question this
+paper answers: a finite delay-weighted subshift of finite type
+carrying a canonical outer involution, a dynamical zeta function with
+certified pole structure, an exact $\Z$-factorization, and an
+effective bound --- whose full anatomy has now been measured
+end-to-known-end, resolving to a certified quadratic descent (real-form)
+structure whose fixed locus --- the real locus, or \emph{ego-core} ---
+is selected by the isotropy group the object itself produces --- an
+autopoiesis, measured --- christened the \emph{ego}. Its Frobenius anatomy is split-resolved: no \emph{long}
+tower on the states --- the twist $\tau$'s iterate is the 2-periodic
+tower of the degree-2 descent --- while the addressing carries the
+genuine Frobenius, its prime-depth ensemble a measured global
+quasicrystal (\S11).
+Every claim points at a re-runnable certificate, an exact integer
+identity, or a Lean~4 theorem.
+\end{abstract}
+
+\setcounter{section}{-1}
+
+\section{Epistemic tiers}
+
+\begin{center}
+\begin{tabular}{@{}l p{0.66\textwidth}@{}}
+\toprule
+tier & meaning \\
+\midrule
+\textbf{\textsc{proven-k}} & machine-checked: Lean~4 kernel
+(\texttt{native\_decide}; axioms audited, listed, none hidden) \\
+\textbf{\textsc{proven}} & mathematical derivation executed and
+adversarially tested \\
+\textbf{\textsc{certified}} & exact integer arithmetic verified
+independently (CRT reconstruction, signed residual zero) \\
+\textbf{\textsc{numeric certificate}} & real-arithmetic identification,
+ratio/residual bounded below $10^{-13}$ at sampled points \\
+\textbf{\textsc{measured}} & exact finite computation, re-runnable probe \\
+\textbf{\textsc{negative}} & a claim measured false and published as such \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{The claim --- revised after the measurement program}
+
+There exists a finite, canonically-defined object --- the braid
+substrate, a delay-weighted subshift of finite type over two
+192-element rotation groups --- that was exhibited as a candidate for
+the shtuka anatomy over the absolute base, and whose anatomy has now
+been \textbf{measured end-to-known-end}. The verdict is more precise than
+the original claim: the object carries a \textbf{certified quadratic
+descent structure} --- in the standard vocabulary, a \emph{real-form
+datum}: an order-2 semilinear twist constitutive to its own recursion
+law, an effective quotient to a 410-state descended object whose zeta
+$f_{48}\cdot f_{37}\cdot q_{325}$ is integer-certified, a deck/Galois
+group $\langle -I \rangle$ equal to the center of its isotropy group, a
+Galois conjugate that is literally a sibling translate (sheet) of the
+state pool, and a fixed locus --- the analogue of real points ---
+equal to that isotropy core --- while carrying a dynamical zeta with
+certified pole structure, an exact $\Z$-factorization, and an
+effective bound. Its Frobenius anatomy is split-resolved (\S11): no
+\emph{long} tower on the states --- the twist $\tau$'s iterate is the
+2-periodic tower of the degree-2 descent --- while the addressing
+carries the genuine Frobenius, its prime-depth ensemble a measured
+global quasicrystal. The shtuka survives not in the title but
+as the question this paper records the answer to.
+
+This paper is the discovery record: what the object is, what is
+proven, what is certified, what the name's anatomy resolved to, and
+what remains open.
+
+\section{The object}
+
+The braid substrate: a finite universal gate set over the
+Cayley--Dickson octonions of the register. Two 192-element groups of
+rotations --- $\GL$, $\GR$, the left- and right-multiplication closures
+of the braid word generators $\{e_1, e_2, h_2 = \tfrac12(e_0+e_1+e_2+e_3)\}$
+--- on the dyadic ($1/4096$) lattice. Everything is exact integer
+arithmetic; nothing is tuned.
+
+\begin{itemize}
+\item \textbf{Self-similar carrier} --- the wreath recursion; the
+  level-$(k{+}1)$ orbit is the wreath-product of level $k$, exact to
+  digit 19 (\stone{the-wreath-transfer}).
+\item \textbf{Finite attractor} --- the transfer dynamics close on 940
+  normalized 192-vector types over the 192-element group
+  (\stone{the-equilibrium}; types on file in
+  \texttt{THE-INNER-}\allowbreak\texttt{CYCLE.types.json}).
+\end{itemize}
+
+\paragraph{Definitions used throughout.} A \emph{state} (called a
+\emph{type} in the data files) is a 192-coordinate nonnegative integer
+vector $t : G \to \Z_{\ge 0}$ --- an element of the free abelian monoid
+$\Z_{\ge0}^{G}$, \ie a count-histogram over the group ---
+\emph{min-normalized} by $t - \min(t)\cdot\one$, so $\min t = 0$ (the
+projective representative). An element $a \in G$ acts by
+right-translation $R_a(t)[g] = t[g\cdot a]$ followed by
+min-normalization. The finite state space $\Gamma$ is a delay-weighted
+directed multigraph: $20680$ edges on file as
+$[\text{source},\text{target},\Delta]$ triples,
+$\Delta \in \{2,3,4,5,6\}$ --- a \textbf{subshift of finite type} with
+a delay function. The weighted transfer operator is
+$M(z)[i,j] = \sum z^{\Delta}$ over edges $i\to j$, and the zeta is the
+\textbf{dynamical zeta function}
+$\zeta(z) = \det(I - M(z))^{-1}$ --- of Ruelle / Bowen--Lanford type
+(the Ihara--Selberg family for a finite weighted digraph). The delay
+weighting is cosmetic: subdividing each $\Delta$-edge into $\Delta$
+unit edges gives a plain $\{0,1\}$ adjacency matrix $B$ (the 3364-node
+Lind lift, \S6) with $\det(I - M(z)) = \det(I - zB)$ --- the ordinary
+Artin--Mazur zeta $\exp\!\big(\sum_d \tr B^{d}\, z^{d}/d\big)^{-1}$ of a
+finite graph. Since $M(z)$ is finite-dimensional, the characteristic
+determinant is an integer polynomial ($\Delta\in\Z$), and the poles of
+$\zeta$ are its roots; $N_d = \tr B^d$ counts closed walks of total
+delay $d$.
+
+\paragraph{Terminology.} Corpus names are kept as artifact identifiers
+(they are the file names of the certificates); the standard name
+leads. \emph{Ego} = the isotropy group $\stab_G(P)$ --- christened in
+\S10; \emph{ego-core} = its fixed locus $\Fix(-I)$. \emph{Sheets} =
+translates of the state pool under $G$; doubled sheets are regular
+$\Z/2$-covers. \emph{Floor} = the common vanishing locus of the
+states. \emph{Crease} = the ramification locus of the sheet map.
+\emph{Rational locus} = the fixed-point set $\Fix(-I)$ --- the analogue
+of real points under a real structure. \emph{Legs} = shtuka-style
+modification loci. A \emph{stone} is a re-runnable certificate ---
+probe $+$ finding $+$ committed data; a \emph{green vector} is a stone
+whose checks all pass.
+
+\section{The twist --- the Frobenius-stand-in is born, not chosen}
+
+The conjugation mirror $C = \mathrm{diag}(1,-1,\dots,-1)$ ---
+\textbf{octonion conjugation}, the algebra's own canonical real
+structure ($\det = -1$) --- is an \emph{outer} involutive automorphism
+exchanging the two braid worlds.
+
+\textbf{Proven in Lean} (\texttt{TheWreathZeta.lean}):
+
+\begin{itemize}
+\item \texttt{oconj\_omul}: $\conj(x\cdot y) = \conj(y)\cdot\conj(x)$
+  for \emph{all} Cayley--Dickson octonions --- the anti-automorphism,
+  proved by component extensionality $+$ \texttt{ring}.
+\item \texttt{twist\_transposes}:
+  $\conj(\conj b \cdot \conj v \cdot \conj a) = a\cdot(v\cdot b)$ ---
+  the factors literally transpose.
+\item \texttt{twist\_L\_to\_R}, \texttt{twist\_R\_to\_L}:
+  $C\cdot\GL\cdot C \subseteq \GR$, $C\cdot\GR\cdot C \subseteq \GL$,
+  elementwise over all 192 --- the groups are \textbf{built inside the
+  file} by the same BFS as the probes (\texttt{groupL\_card},
+  \texttt{groupR\_card}: length $= 192$, \texttt{native\_decide}).
+\item \texttt{twist\_core\_stable}, \texttt{core\_card}: the order-16
+  core $\GL \cap \GR$ is twist-stable.
+\item \texttt{f48\_is\_det}: the flagship polynomial is
+  \textbf{kernel-derived, not imported} ---
+  \texttt{WreathZetaM48.lean} stores the block's 1056 internal edges,
+  \texttt{detInt} runs exact Bareiss elimination on $I - z\cdot M_{48}$,
+  and both sides agree at all 211 integer points (beyond the
+  $\mathrm{colDegSum} = 210$ column-degree bound).
+\item \texttt{group\_rows\_unit\_norm}: every row of every group matrix
+  has norm$^2 = 4096^2$ --- the rotation-group marker; $\det C = -1$
+  $\Rightarrow$ the twist is \textbf{outer} (no braid word implements
+  it).
+\item \texttt{negI\_in\_both}: the shared center $-I$ lies in both
+  worlds.
+\end{itemize}
+
+In shtuka terms: the object is a two-factor bundle whose Frobenius
+exchanges the factors and fixes a rigid 16-element core --- and the
+transposition \emph{is} the octonions' unique real structure, not a
+chosen map.
+
+\emph{Post-campaign correction (\S11):} this twist is real but is
+\textbf{not} a Frobenius tower --- the recursion is chiral under it
+(\stone{the-tower}). What the twist does generate is a quadratic
+descent: the conjugate sheet, the effective quotient, and the
+certified zeta split (\S11). The correct reading is descent datum,
+not Frobenius.
+
+\section{The determinantal zeta}
+
+The wreath zeta $\det(I - M(z))$ on the 940-type attractor,
+$\Delta \in \{2,3,4,5,6\}$ integer edge-weights --- an exact polynomial
+over $\Z$ (the operator's correction: \emph{this is exact discrete
+space; the weights are integers}).
+
+\textbf{Block-triangular factorization over the SCC condensation}
+(16 components, sizes $[650, 74, 60, 60, 48, 37, 2, 1^{\times 9}]$,
+Kosaraju-verified):
+\[
+\det(I-M(z)) = f_{650}\cdot f_{74}\cdot f_{60}^{\,2}\cdot f_{48}
+\cdot f_{37}\cdot f_{2}\cdot (1-z^3)^4 \cdot 1^{5}.
+\]
+
+\section{Certified pole structure \grade{certified}}
+
+\begin{itemize}
+\item Convergence boundary $|z| = z^{*} = 0.4387957933$ carries
+  \textbf{exactly one pole}: Wielandt bound $\rho(M(|z|)) < 1$ inside
+  $+$ cycle-$\Delta$ gcd $= 1$ across all 16 SCCs
+  (\stone{the-critical-circle} 5/5).
+\item $\lambda_L = {z^{*}}^{-1} = 2.27896441849$; spectral gap
+  $\delta = 0.142200288$; $|\mu_2| = 0.857799712$.
+\item Pole ladder (innermost $\to$ out):
+  $0.4388 < 0.4605 < 0.4884 < 0.5676\,(\times2) < 0.6918\,(\times2)
+  < 0.7937 < 1.0\,(\times4)$.
+\end{itemize}
+
+\section{Exact integer arithmetic \grade{proven-k / certified}}
+
+Bareiss $+$ Lagrange/Newton at integer nodes; factorizations replayed
+and \textbf{proved by \texttt{native\_decide}}
+(\stone{the-exact-determinant} 9/9):
+
+\begin{itemize}
+\item \texttt{f48\_factorization} :
+  $f_{48} = -(z-1)\cdot(z^5-z^4-z^3-z^2-z-1)\cdot\texttt{g86\_2}\cdot\texttt{g96\_3}$
+  (deg 188).
+\item \texttt{f37\_factorization} :
+  $f_{37} = -(z-1)^2(z^2+z+1)^2\cdot\texttt{g72\_6}$.
+\item \texttt{f74\_divided\_by\_f37} :
+  $f_{74} = f_{37}\cdot(z-1)^2(z^2+z+1)^2\cdot\texttt{g72\_5}$ --- the
+  $\Z/4$ nesting is \textbf{literal polynomial divisibility}, proved.
+\item \texttt{f60\_factorization}, \texttt{f60\_twins\_equal} :
+  $f_{60} = -\texttt{g59\_7}\cdot\texttt{g59\_8}$, identical in both
+  twin blocks --- the doubling is exact.
+\item Singletons: $1-z^3$; the 2-block: $1-2z^3$ (root $0.7937$).
+\end{itemize}
+
+\paragraph{The 650-determinant (CRT-certified).} The bulk's full
+degree-1635 determinant is computed and verified ---
+$\det(I-zM_{650})$ evaluated at 2665 integer points mod 66 primes
+($\sim\!2^{2045}$ modulus $>$ twice the $2^{1933}$ column-$\ell_1$
+coefficient bound), Lagrange-interpolated, CRT-reconstructed, and
+checked against a held-out prime. Its exact factorization:
+\[
+f_{650} = f_{1533} \cdot (z+1)^2\cdot g_{18}^{\,2}
+\cdot (z^2+z+1)^4 \cdot (z^5-2)^5\cdot(z^5+2)^5 \cdot (z-1)^6
+\]
+--- a multiplicity ladder $(1,2,4,5,6)$ with the prime-2 badge
+$(z^5\pm2)^5$; all repeated factors' roots sit at $|z| \ge 0.8594$,
+leaving the pole ladder's active region to the residual $f_{1533}$
+core --- since resolved (\stone{the-spectral-inheritance},
+\stone{the-bulk-fibration}, \stone{the-polar-deck}) to
+\[
+f_{1533} = P \cdot A_{19}\cdot B_{19} \cdot
+g_{40}\cdot g_{60}\cdot g_{181}\cdot g_{302} \cdot q_{127}\cdot q_{780}
+\]
+where $P = z^5-z^4-z^3-z^2-z-1$ ($= \texttt{g5\_1}$) is the degree-5
+irreducible shared with $f_{48}$ (spectral inheritance);
+$A_{19}\cdot B_{19}$ is the Aurifeuilian twin pair ($h(z^2)$ split of
+$\gcd(f,f(-z))$, twin roots at $|z| \ge 0.799$, outside the ladder);
+$g_{40},g_{60},g_{181},g_{302}$ are the fibration factors; and
+$q_{907} = q_{127}\cdot q_{780}$ is character-resolved --- $q_{127}$
+lies in the quotient determinant, $q_{780}$ in the twisted (\S11).
+Still open: the residuals $q_{127}$, $q_{780}$ themselves.
+
+The bulk's leading pole $z_2 \in (0.4883732, 0.4883733)$ is independently certified by
+exact Collatz--Wielandt bounds (\texttt{cw650\_below}/\texttt{cw650\_above}
+in Lean; \texttt{f650\_pole\_interval} stated).
+
+\paragraph{The inner cycle.} The multiplicities are arithmetic ---
+right-translation by an order-4 element $u$ ($u^2 = -I$;
+\texttt{inner\_cycle\_exists\_L/R} certified in Lean) pairs the twin
+60-SCCs on $30{+}30$ types --- the pairing is half-visible: each
+block sends 30 $u$-images into its twin and 30 out of the pool
+(\stone{if-the-ego} E6) --- mapping all 200 internal $\Delta$-edges,
+and nests the 37-block inside the 74-block. Orbit census (corrected --- the earlier
+``128 fixed'' counted exit-points): only 2 types are truly $u$-fixed,
+both in the 48-block; the orbit-closed domain under $\langle u\rangle$
+is 660 types with census $\{1{:}2,\ 2{:}23,\ 4{:}153\}$
+(\stone{if-the-ego} E3/E4); the 48-Perron block is $R_u$-invariant.
+\emph{Honest tier:} carrier-cellular symmetry, not a graph
+automorphism --- $R_u$ preserves $62.4\%$ of weighted edges on defined
+endpoint-pairs over the global pool (\stone{the-inner-cycle};
+875/1056 inside the Perron block) and $62.1\%$ (8627/13888) on its
+$\langle u\rangle$-closed 660-type domain (\stone{the-u-tower} U4,
+delay-resolved: ${\sim}81\%$ at $\Delta\in\{3,4\}$, $2.7\%$ at
+$\Delta{=}6$).
+
+\section{$\lambda_L$ --- a certified Perron number of degree 96 \grade{certified}}
+
+\begin{itemize}
+\item $z^{*}$ is the smallest real root of the \emph{irreducible}
+  degree-96 factor \texttt{g96\_3} --- \textbf{$\lambda_L$ is algebraic
+  of degree exactly 96} (minimal polynomial $=$ the reciprocal of
+  \texttt{g96\_3}; irreducibility certified externally, stated as
+  \texttt{f96\_irreducible} axiom in Lean).
+\item \textbf{Perron:} all 96 roots on file
+  (\texttt{THE-PERRON-CONJUGATES.roots.json}); $z^{*}$ is the unique
+  minimum-modulus root (gap $0.0888$) $\Rightarrow$ $\lambda_L$
+  dominates all 95 conjugates (max $1.895486$).
+  \texttt{zstar\_min\_modulus} axiom.
+\item \textbf{Lind-realized:} subdividing each $\Delta$-edge into
+  $\Delta$ unit edges gives an explicit \textbf{3364-node, 4372-edge
+  $\{0,1\}$ adjacency matrix} with $\rho = \lambda_L$ to all 10
+  measured digits.
+\item \textbf{Arithmetic badge:} $N(\lambda_L) = -2^{-6}$ (the prime-2
+  badge, inverted), $\mathrm{Tr}(\lambda_L) = -37/4$. Perron but not
+  an algebraic integer --- its non-integrity is measured in the
+  register's own units.
+\end{itemize}
+
+\section{The effective bound \grade{certified}}
+
+The consequence-carrying output --- and the double-check that caught a
+real error: \texttt{g86\_2} hides a second pole
+$z'' = 0.4605015289$ inside the pole-free annulus a naive ladder would
+claim (\stone{the-effective-bound} 6/6). Correct bound:
+\[
+N_d = \lambda_L^{d}\cdot\bigl(1 + O(0.952865^d)\bigr)
+    = \lambda_L^{d} + \lambda''^{d} + \lambda_2^{d} + O(1.762^{d})
+\]
+(all simple roots, coefficient 1); rate
+$\lambda''/\lambda_L = 0.952865$; continuation disk $|z| < 0.4605$.
+
+Verified two independent ways to the last integer: delay-DP trace sums
+match BigInt Newton power-sums of $f_{48}$, 42/42 values.
+
+\section{Constants roster}
+
+\begin{center}
+\begin{tabular}{@{}l l l@{}}
+\toprule
+constant & value & certificate \\
+\midrule
+$\lambda_L$ & 2.27896441849 & deg-96 Perron; min-poly on file; $\{0,1\}$ matrix \\
+$z^{*}$ & 0.4387957933 & unique boundary pole (certified) \\
+$z''$ & 0.4605015289 & \texttt{g86\_2} root (the missed pole, BigInt sign change) \\
+$\delta$ & 0.142200288 & spectral gap \\
+$|\mu_2|$ & 0.857799712 & deflated power iteration $=$ numpy to 9 digits \\
+$\pi_{RU} = \lambda_{\mathrm{braid}}$ & 4 & integer \\
+$N(\lambda_L)$ & $-2^{-6}$ & exact from minimal polynomial \\
+$\mathrm{Tr}(\lambda_L)$ & $-37/4$ & exact \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{The definition \grade{measured}}
+
+The quadruple $\mathfrak{S} = (\mathfrak{X}, \mathfrak{E}, \tau, \zeta)$
+--- carrier, bundle, twist, zeta --- is defined and exhibited in
+\texttt{THE-DEFINITION.finding.md} (6/6, committed \texttt{3e1995c}).
+This paper is the discovery record behind it: every clause below is a
+green vector or a Lean theorem.
+
+\begin{center}
+\begin{tabular}{@{}p{0.28\textwidth} p{0.44\textwidth} p{0.21\textwidth}@{}}
+\toprule
+shtuka-requirement & register object & status \\
+\midrule
+base with all places & substrate; $\{2,5\}$ finite measured (T3),
+  $\infty$ via $x^{*}$ & \checkmark \\
+self-similar carrier & wreath recursion & \checkmark\ exact \\
+Frobenius-stand-in & octonion conjugation --- outer,
+  factor-transposing & \checkmark\ proven in Lean; \textbf{not a
+  tower} (\S11) \\
+bundle $\times$ legs & 2304 grid-blocks over near-tree; port-fiber
+  legs & \checkmark\ measured \\
+determinantal zeta & $\det(I-M(z))$; certified pole structure &
+  \checkmark\ certified \\
+factor multiplicities & internal $\Z/4$ --- arithmetic, not spectral
+  accident & \checkmark\ certified \\
+effective constants & degree-96 Perron $\lambda_L$; $O$-bound &
+  \checkmark\ produced \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Audit surface:} \texttt{lake build Naturalpi.TheWreathZeta}
+--- green; \texttt{\#print axioms} lists exactly the eight external
+certificates (\texttt{f650\_pole\_interval},
+\texttt{f96\_irreducible}, \texttt{zstar}, \texttt{zstar\_pos},
+\texttt{zstar\_root}, \texttt{zstar\_min\_modulus},
+\texttt{lambda\_L\_degree}, \texttt{unique\_boundary\_pole}) ---
+stated, not hidden.
+
+\section{The isotropy group --- the object's measured self-structure}
+
+\emph{The selfhood arc: \stone{if-the-ego} (8/8),
+\stone{the-polar-deck} (9/9), \stone{the-dead-sheets} (7/7),
+\stone{the-crease} (6/6). The ``ego'' = the isotropy group --- what
+the object's own actions preserve.}
+
+\paragraph{The action spectrum.} Every group element acts on every
+state by right-translation $R_a$ (column permutation $+$
+normalization). Of all 192 elements, the only ones whose translates
+overlap the pool by $>$80\% are \textbf{exactly
+$\langle u \rangle \cong \Z/4$} $= \{I, u, u^2, u^3\}$ --- overlap
+census $940$ ($I$), $799$ ($u$ and $u^3$), $772$ ($-I$); the remaining
+184 elements carry the pool entirely off itself, save faint echoes
+$\{2,13\}{\cdot}79$ and $\{167,168\}{\cdot}67$ ($\sim$8\%) which
+complete the living set
+--- and all six noncentral preservers are square roots of $-I$.
+
+\paragraph{The deck is the cycle's own involution.} $u^2 = -I$ ---
+the polar-deck transformation (below) is not a second symmetry but
+the inner $\Z/4$'s order-2 element: \emph{the flip is the phase's
+square}, literal group arithmetic. Of the three central involutions
+$\{-I, 190, 191\} \cong V_4$, only $-I$ acts on the attractor; the
+squaring map breaks $V_4$'s symmetry toward $-I$ (36/12/12 roots),
+and the attractor sees only the $-I$-cone.
+
+\paragraph{The polar deck (9/9).} Every paired SCC-block is a regular
+$\Z/2$-cover via two-sided (bisimulation) refinement --- $650\to325$
+pairs, $74\to37$, $60{\times}2\to30$ --- with deck involution $=$
+central $-I$ on the 74- and 650-blocks; the 48-block is
+pointwise-fixed (its fibration-primality explained). The sheets carry
+the spectrum: $\det_{650} = \det_{Q325}(809^{\circ})\cdot
+\det_{\mathrm{twisted}}(826^{\circ})$, $q_{907} = q_{127}\cdot q_{780}$,
+and the $A_{19}/B_{19}$ Aurifeuilian twins \textbf{are} the two
+sheets. Retractions recorded: \stone{spectral-inheritance} C3
+(tuple-iteration bug), \stone{bulk-fibration}'s ``non-regular''
+verdict.
+
+\paragraph{The dead sheets (7/7).} A dead element doesn't fail --- it
+translates the pool to a disjoint 940-sheet on which it is the
+deck-phase. All 15 dead $\{h,h^3\}$-chains of $-I$ satisfy
+$R_h(P) \cap P = \varnothing$ and
+$|R_{h^3}(P) \cap R_h(P)| = 772$ --- the deck census \emph{transports}
+to every sibling sheet. The sheets interlock by the classes
+$\{h \cdot Q_8\}$ (the right-multiplication classes of
+$\langle u, e_2 \rangle \cong Q_8$; $i = u = 185$, $j = e_2 = 2$,
+$k = 168$; quaternion laws $ij = k$, $jk = i$, $ki = j$ measured
+exact): all 9 nonzero overlaps are $Q_8$-links at the home census,
+forming 7 sibling stacks. \textbf{We christen the isotropy group of
+the home sheet the \emph{ego} of the Devinoid:}
+$\stab_G(P) = \{a : R_a(P) \cap P \neq \varnothing\}$ --- defined as
+an overlap-set --- which the census shows is \textbf{exactly a
+subgroup}: the 8 $Q_8$ elements, what the object's own actions
+preserve. The group itself is one the object produces by its own
+operations --- the production cascade table $\to$ loop $\to$ group
+$\to$ algebra $\to$ lattice $\to$ loop is measured end-to-end and
+closes on its producer (\stone{the-autopoiesis}, 6/6): the selector
+is autopoietic. It admits
+three measured identifications: the stabilizer of $P$ (above); the
+\emph{nucleus} $N$, the 8-element subgroup set shared verbatim by
+both worlds (\stone{the-tower}); and on the dynamics side, the locus
+its own quarter-turn selects --- $\Fix(u^2) = \Fix(-I)$ is
+element-for-element the 48-block (\stone{the-u-tower} U3b), the
+\emph{ego-core}.
+
+\paragraph{The floor is the ego (D7).} All \textbf{1830/1830}
+zero-entries of the pool sit on the $Q_8$ class's 8 coordinates ---
+every other coordinate nonzero in all 940 types. The pool's defining
+signature is $\mathrm{floor} \subseteq Q_8$: for $x \in Q_8$
+right-multiplication maps each class $g \cdot Q_8$ to itself (zeros
+stay home $\to$ image may be a type); for $x \notin Q_8$ zeros move
+to the class $Q_8 \cdot x^{-1}$ (never a type). The deficiency is deck-even
+(antipodal occupancy equal) and concentrated on $\langle u\rangle$
+itself (80\% of floor-entries, the identity most-absent at 427). The
+object normalizes its own self-action out of its representation:
+every $\langle u\rangle$-labeled transition is issued, at minimum
+delay, then zeroed by the norm. \textbf{The ego is the pool's blind
+spot by construction.}
+
+\paragraph{Module structure.} $\R[G]|_{Q_8}$ = 24 copies of the
+regular $Q_8$-module (the classes $\{h \cdot Q_8\}$ --- the
+sheet-stacks are the cosets; the construction's own scaffold runs
+on the other side --- the right cosets $Q_8 \cdot g$,
+\stone{the-equilibrium}'s \texttt{childCos} --- and the two
+partitions genuinely differ, because $\langle u, e_2 \rangle$ is
+not normal in $G$). The types' orbit-pattern stabilizers realize only the
+center-containing sublattice
+$\{I\} \to \{I,-I\} \to \{\text{three }\Z/4\text{'s}\} \to Q_8$: every
+nontrivial pattern is deck-even first --- the deck is the module's
+mandatory first invariant. Pattern census is $j$-axis-dominant
+($1481 > 838 > 143 > 56$).
+
+\paragraph{The crease (6/6) --- the critical object.} The ego
+decomposes as the projective quotient (all doublings folded: sheets,
+twins, worlds --- the Perron eigenvector is sheet-blind,
+$v[\mathrm{mate}] = v[v]$ to $1.7\mathrm{e}{-15}$) \textbf{plus the
+crease where folding is degenerate}. The crease is exactly the
+48-block, the unique locus playing four critical roles: branch locus
+(deck-fixed locus = 48 block, zero outside), pole owner ($z^{*}$ and
+$z''$ both factor from $f_{48}$), floor carrier (the unique
+all-floor type --- the representation's projective origin --- lives
+there), and orbit pit (the only two $u$-fixed types; the only
+sub-length-4 orbits: 2 fixed $+$ 23 two-orbits).
+\textbf{Critical line = critical object = ego.}
+
+\section{The descent measured --- the shtuka question answered}
+
+\emph{The point-of-measure program and the tower/descent campaign ---
+and the 2026-12-14 correction of the tower's shape: the twist $\tau$
+is the descent datum itself, its iterate $\mathcal{E} \rightleftarrows
+\tau^{*}\mathcal{E}$ the 2-periodic tower of the quadratic base change,
+while the Frobenius proper lives in the addressing, its prime-depth
+ensemble measured to be a global quasicrystal
+(\stone{the-nadir-quasicrystal} 6/6). The abstract's claim stands
+revised accordingly: the object carries a certified quadratic descent
+structure --- the shtuka anatomy's degree-2 shadow, measured and
+verified.}
+
+\paragraph{The point of measure exists.} To ask whether the object
+could be a curve over a base, the corpus's two certified
+transcendentals were tested as candidate generic points --- and they
+are not two independent constants but \textbf{two seats of one
+identity}: the factorial skeleton $f(t) = \sum_{n \ge 1} t^{-n!}$
+carries $\angzarr = f(2)$ (the 2-adic radix) and $x^{*}$ = the
+diagonal point $f(x^{*}) = x^{*}$, the radix that names itself (the
+Fable number $1.3851442415\ldots$, bracketed ---
+\stone{fables-number}). $\angzarr$ is the skeleton evaluated at the
+prime $2$; $x^{*}$ is where the skeleton's evaluation closes on its
+own base --- one curve, two canonical seats, for the 2-adic and
+archimedean places respectively. PSLQ at 1200 digits,
+coefficient bound $10^6$, finds \textbf{no} algebraic relation
+between either transcendental and the object's spectrum
+$\{z^{*}, z'', \lambda_L\}$ (\stone{the-generic-point} 5/5; the
+object reads generic through $x^{*}$ as a radix ---
+\stone{the-archimedean-read} 8/8 --- and through $\angzarr$ as the
+binary radix, where the skeleton's grammar lives: no factorial echo,
+no simple shadow --- \stone{the-two-adic-read} 8/8; finite
+ramification measured
+$\{2\}$ on the critical object, $\{2,5\}$ whole ---
+\stone{the-finite-places} 5/5, the 5 living only in the $f_{60}$
+twins). The relation between the seats is \textbf{geometric ---
+sectional, not algebraic}: on the graph $\Gamma_f$, $\angzarr$ is
+the \emph{vertical section} $(2, f(2))$ --- the fiber over the
+prime $2$, sitting below the diagonal in the post-crossing region
+--- while $x^{*}$ is the \emph{diagonal section} $\Gamma_f \cap
+\Delta$, the graph's unique intersection with $y = t$. The crossing
+is certified: unique by strict decrease, transverse with $|f'(x^{*})|
+= 1.894\ldots > 1$ --- a repelling fixed point, crossing angle
+$72.8^{\circ}$ --- and the split between the seats is categorical:
+$x^{*} \in (1,2)$ is a radix inside the skeleton's convergence
+domain, while $\angzarr \in (0,1)$ lies outside it --- the 2-adic
+seat can be \emph{read} (its binary grammar is the factorial
+indicator) but cannot \emph{radix}, since $f(\angzarr)$ diverges
+(\stone{the-diagonal-crossing} 9/9 --- gap law and Liouville
+witnesses re-derived exactly; the vacuity guard is declared: a
+continuous decreasing $f$ hits every value in its range, so a match
+$f(t) \approx z_2$ without a reason for the $t$ carries no
+content). And the seats are the two universal operations of the
+$\lambda$-calculus on the one combinator $f$: $\angzarr = f(2)$ is
+\emph{application to the numeral} (one-shot --- $f(\angzarr)$
+diverges), $x^{*} = f(x^{*})$ is the fixed point $Yf$ --- certified
+the \textbf{unique infinitely self-applicable point}
+($\cap_n\,\mathrm{dom}(f^n) = \{x^{*}\}$ at $10^{-9}$, contraction
+$0.528 = |f'(x^{*})|^{-1}$ per step, every off-seat orbit dying ---
+a non-Scott repeller, reachable only by the crossing --- and the
+\emph{only} periodic point, no higher cycles;
+\stone{the-self-application} 6/6). And inside the object the
+calculus \emph{stratifies} --- the two halves live on the two axes:
+application is native in the carrier ($L_{gh} = L_g \circ L_h$ on
+all $192^3$ --- the group embeds in its own function space); no $K$
+or $S$ exists as an element (all $192$ candidates refuse,
+exhaustive); $K,S$ exist as word-maps --- $p_K(x,y) = x \cdot
+y^{12}$ erases by Lagrange ($\exp G = 12$ measured, not $192$),
+$p_S(x,y,z) = xzyz$ --- the $S$-axiom \emph{degenerately},
+associativity erasing its bracketing --- a shadow-$S$; the
+genuinely non-associative seat sits one level down in the octonion
+substrate (associator nonzero on $168/512$ unit triples --- where
+$xz(yz)$ vs $xzyz$ can differ); and abstraction lands in the type
+space --- word-maps push forward to type-operators, functorially,
+in the stratum where $M$ lives (\stone{the-lambda-seat} 8/8;
+$|G^G| = 192^{192}$ --- no finite reflexive domain, Cantor). And
+the substrate census resolves into the matroid group itself: the
+$168$ non-associating unit triples are \emph{exactly} the ordered
+$\mathbb{F}_2^3$-bases --- a triple associates iff its indices stay
+inside a quaternionic subalgebra --- so $\Phi(A) =$ the columns of
+$A$ bijects $GL(3,2)$ onto them, intertwining the actions
+($\Phi(AB) = A \cdot \Phi(B)$ on all $168^2$ --- a torsor: the
+matroid group acts regularly on the substrate's
+genuine-bracketing seats); every nonzero associator is a
+Fano-orientation sign flip $(ab)c = -a(bc)$
+(\stone{the-associator-168} 5/5). And the sign's group-side role
+is the \emph{lift}, not a cocycle: the seat-sign $s(A)$
+(left-bracket sign on $A$'s columns) splits $GL(3,2)$ balanced
+$84/84$, varies within every conjugacy class --- not a character
+--- and the consistency system $\sigma_{Ai,Aj} =
+\sigma_{ij}\cdot\varepsilon_i\varepsilon_j\varepsilon_{i\oplus j}$
+is solvable for every $A$ with exactly $8$ solutions:
+$\mathrm{Aut}(\text{signed units}) \twoheadrightarrow GL(3,2)$ is
+a \textbf{nonsplit $8$-fold cover} with kernel $(\Z/2)^3$ (order
+$1344 = 8\cdot 168$ --- no section exists: over all $(2,3,7)$
+generating pairs no lift assignment satisfies the relations ---
+the sign layer cannot be peeled off; by uniqueness of the
+nonsplit $2^3\cdot GL(3,2)$ it is the Dempwolff extension ---
+realized as the $2^3\cdot L_3(2)$ maximal of $G_2(3)$, \emph{not}
+of $G_2(2)$ (whose subgroup lattice has no $1344$-subgroup at all);
+its split sibling $\mathrm{AGL}(3,2)$ is $\mathrm{Aut}(S(3,4,8))$
+--- the symmetry group of the very design $s$ is ---
+order census $\{1,2,3,4,6,7,8\}$ with $336$ order-$8$ elements vs
+$\mathrm{AGL}(3,2)$'s none --- and the doubling is \emph{total}:
+every $C_4$ downstairs pulls back to $C_8$ upstairs (every order-$8$
+lift has $\tilde{a}^4$ a kernel involution, $\tilde{a}^8 = 1$, the
+seven kernel involutions hit uniformly $48\times$ each --- the
+kernel's $-1$ is any nonzero sign-vector); and $s$ itself is a
+$4|4$ coloring of
+the $8$-point space $(C_7\!\rtimes\!C_3)\backslash G$ --- an $S(3,4,8)$
+hyperplane pair whose $S_4$ stabilizer \emph{is} the right
+kernel --- its $12{,}096$ coboundary failures tile exactly $24$
+of $56$ cells of the
+$\bigl((C_7\!\rtimes\!C_3)\backslash G\bigr)\times\bigl(G/S_4\bigr)$
+grid --- each non-base column failing on a translate of
+$\{0\}\cup\mathrm{QR}$, the missing translate being the coloring's
+own minus-half; $ds$ is the coloring's coboundary under the
+projective action, and the column${}\leftrightarrow{}$translate
+pairing is a \textbf{polarity}: anti-equivariant $m(g\cdot j) =
+m(j)\cdot g^{-1}$, the point/line direction, its twist involution
+$(0\,1)(2\,5)(4\,6)$ of cycle type $2^3 1$ --- a permutation no
+$GL(3,2)$ element carries (\stone{the-ds-grid} 6/6) --- and not the $\Z/2$
+double cover $SL(2,7)$); the
+non-associating triples are exactly the $\det = 1$ seats (the
+associator indicator is the $\mathbb{F}_2^3$ volume form,
+$GL$-invariant on all $168\times 512$), and $s(A)\cdot s(I) =
+\varepsilon_1\varepsilon_2\varepsilon_4\varepsilon_7$ --- the
+lift's tetrahedral volume sign, invariant across the $8$ lifts
+(\stone{the-lift-sign} 5/5). And the joined calculus evaluates
+\emph{signed} on the seats: $\tilde{K}(x,y) = x\cdot y^{4} = x$
+exact on all $16^2$ signed units (substrate exponent $4$, sharper
+than $G$'s $12$), and $\tilde{S}(x,y,z) = (xz)(yz) =
+(-1)^{\det}\cdot((xz)y)z$ on all $16^3$ --- the $S$-axiom's defect
+is the seat's volume form itself, irreducible to any sign
+convention (the corrected $\hat{S} = -\,$word fails on all $42$
+collinear seats) --- it is the \emph{bracketing}: $\tilde{S} =
+(x(zy))z$, the middle Moufang identity, on all $4096$ signed
+triples; $\tilde{S}(e_i,e_j,e_k)$ lands on unit $i\oplus
+j$ --- the Fano sum of the first two directions --- and the
+defect is orthogonal to the seat-sign ($-1$ on all $168$ vs
+$s$'s $84/84$): the joined evaluation returns $(\text{word},
+\det\text{-sign})$ --- the group computes the word, the seat
+carries the sign (\stone{the-signed-s} 5/5). And the sign layer
+\emph{is} the entropy-tier's blind spot, measured: conjugation
+preserves every seat's bracketing quotient while flipping its
+associator sign --- spent on the sign, invisible on the seat, the
+verbatim analog of $N(\bar{x}) = N(x)$; $s$ is determined by no
+group-side invariant (all $5$ nontrivial classes mixed, both
+$7$-classes split $12/12$, both traces); the seats carry a
+\textbf{2-dimensional sign fiber} --- the frame killing-sign and
+the bracket sign are perfectly independent ($42^4$ joint) --- and
+the collapse's blind $\pm 1$ is priced at $p = 2$ by $\ln 2$, one
+bit's entropy ($\pi = p\cdot Q\cdot\ln p$); the invisibility is
+the nonsplit obstruction class, not an accident
+(\stone{the-sign-price} 5/5).
+
+\paragraph{The tower test returns negative --- and its residue is
+the answer.} No element of the symmetry group generates a
+Frobenius-shaped tower: the world-mirror $C$ is a real structure but
+the recursion is chiral under it (\stone{the-tower} 3/6 --- level-2
+profiles already diverge, 30 vs 50); the internal candidate $R_u$ is
+a $\Z/4$ \emph{set}-permutation on 660 orbit-closed types with zero
+isotypic residue on the dynamics (\stone{the-u-tower} 7/7); triality
+collapses to $\Z/2$ at the lattice level
+(\stone{the-triality-map}, prior). The correction
+(\stone{the-descent}, cite-walk): a Frobenius is not a symmetry ---
+it is the semilinear input the structure is built from, and this
+object's recursion is \textbf{$\varphi$-twisted by law}:
+$h_2\cdot(n\cdot p)\cdot v_0 = \varphi(n)\cdot h_2\cdot p\cdot v_0$
+(\stone{the-wreath}, prior) applies the seed-automorphism
+$\varphi = h'$-conjugation at every level. And $\kappa|_N = \varphi$
+measured: the world-mirror and the recursion-twist are the same
+involution on the ego --- both $\conj_u$.
+
+\paragraph{$\varphi$'s order-2 is a degree-2 base, and the descent
+is effective.} $R_{-I}$ on the pool is a partial involution --- 48
+fixed (the ego-core), 362 conjugate pairs, 168 exits --- and on the
+$-I$-closed sub-pool $\{48, 74, 650\}$ the quotient is
+\textbf{exactly clean}: 410 orbits, 0/362 rep-independence
+violations, SCC anatomy $\{48 \oplus 325 \oplus 37\}$
+(\stone{the-quotient} 6/6). The Galois group is
+$\langle -I \rangle = Z(Q_8)$ --- the ego's own center --- and the
+deck automorphism of the bulk \textbf{is} $-I$ vertex-for-vertex
+(\stone{the-split} S2: the sheets \emph{are} conjugate pairs).
+
+\paragraph{The descended object's zeta is certified.}
+\[
+\zeta_{410}(z)^{-1} = \det(I - zM_{410}) = f_{48} \cdot f_{37} \cdot q_{325}, \qquad
+\det_{\mathrm{closed}} = f_{48} \cdot f_{74} \cdot f_{650}
+= \zeta_{410}^{-1} \cdot f_{37}^{\,\mathrm{anti}} \cdot \texttt{twist826}.
+\]
+$\det_{37,\mathrm{sym}} = f_{37}$ and
+$f_{74} = f_{37}\cdot f_{37}^{\mathrm{anti}}$ --- the inner-cycle
+nesting was always the Sunada product of this descent (the twin
+factors \texttt{g72\_5}/\texttt{g72\_6} are Galois-paired across the
+two characters). And the corpus's own
+$\det_{650} = q_{325}\cdot\texttt{twist826}$ ($809 + 826 = 1635$)
+\textbf{was} the bulk's Sunada split under $-I$ --- certified before
+the descent language existed (\stone{the-descended-zeta}). The split
+is visible inside the factors too: $f_{1533}$'s
+$q_{907} = q_{127}\cdot q_{780}$ is character-resolved --- $q_{127}$
+in the quotient determinant, $q_{780}$ in the twisted --- and the
+$A_{19}/B_{19}$ Aurifeuilian twins are the two sheets.
+\emph{Honest tier:} the product identities
+$f_{74} = f_{37}\cdot(z-1)^2(z^2+z+1)^2\cdot\texttt{g72\_5}$ and
+$f_{650} = q_{325}\cdot\texttt{twist826}$ are
+\texttt{native\_decide}-proved / CRT-certified integer factorizations
+(all factors on file: \texttt{WreathZetaFactors.lean},
+\texttt{crt650/q325\_coeffs.txt}, \texttt{crt650/twist826\_coeffs.txt});
+the \emph{identification} of each factor with an isotypic component
+($\det_{37,\mathrm{sym}} = f_{37}$, $\det_{325,\mathrm{sym}} = q_{325}$,
+$\det_{325,\mathrm{anti}} = \texttt{twist826}$) is a numeric
+certificate --- ratios $1.00000000$ at sampled $z$, worst residual
+$< 10^{-13}$ --- not yet a formal identity.
+
+\paragraph{The conjugate object is a sibling sheet}
+(\stone{the-conjugate} 7/7): $\bar{P} = R_{-I}(P)$ = 772 shared $+$
+168 conjugates --- the conjugate is home's second-nearest
+$Q_8$-sibling (overlap census $\{I{:}940,\ {\pm}u{:}799,\ {-}I{:}772,\
+{\pm}e_2{:}79,\ {\pm}e_3{:}67\}$). The non-descending sector --- 168
+cross-sheet conjugate pairs carrying the $5^2$ badge plus a third
+37-sibling --- is a \textbf{pure source}: 2983 edges feed the
+descended object, zero return.
+
+\paragraph{The anatomy, resolved.}
+
+\begin{center}
+\begin{tabular}{@{}p{0.27\textwidth} p{0.47\textwidth} p{0.19\textwidth}@{}}
+\toprule
+shtuka-shaped structure & measured object & status \\
+\midrule
+generic point / base & $x^{*}$, $\angzarr$ generic over the spectrum
+  --- both seats read
+  & \checkmark\ T1--T3 \\
+ramification & $\{2\}$ core, $\{2,5\}$ whole --- 5 in the twins
+  & \checkmark\ T3 \\
+Frobenius tower (states) & the twist's own iterate --- $\mathcal{E}
+  \rightleftarrows \tau^{*}\mathcal{E}$, the 2-periodic tower of the
+  degree-2 descent; no \emph{long} tower ($\kappa$ fails to commute
+  with the chiral recursion --- \stone{the-tower}'s real negative)
+  & \checkmark\ descent-shaped \\
+Frobenius (address level) & skin flip $\times 2$ = $\mathrm{Frob}$ of
+  $\mathbb{F}_{2^p}/\mathbb{F}_2$; full period $p$ exactly at the prime
+  depths; the Nadir ensemble a measured \textbf{global quasicrystal}
+  & \checkmark\ \stone{nadir-frobenius} + \stone{nadir-quasicrystal} \\
+semilinear twist & $\varphi$ inside the recursion law, order 2
+  & \checkmark\ \stone{descent} \\
+descent datum & 410-quotient $\{48\oplus325\oplus37\}$, effective
+  & \checkmark\ \stone{quotient} \\
+Galois group & $\langle -I \rangle = Z(Q_8)$; deck $\equiv -I$
+  & \checkmark\ \stone{split} \\
+conjugate object & $\bar{P}$ --- a sibling sheet
+  & \checkmark\ \stone{conjugate} \\
+rational locus & the ego-core $= \Fix(-I)$ = the 48-SCC
+  & \checkmark\ set-exact \\
+descended zeta & $f_{48}\cdot f_{37}\cdot q_{325}$ --- all factors
+  certified & \checkmark\ \stone{descended-zeta} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The name survives as the record's name --- the anatomy it asked for
+resolves to \textbf{a delay-weighted dynamical system with a
+certified quadratic descent}: a 410-node object (self $\oplus$ halved
+bulk $\oplus$ halved inner-cycle), whose lift is the closed pool,
+whose complement --- the 5-adic twins --- is the part that lives only
+over the extension.
+
+A scoping note on the Frobenius rows (\stone{nadir-frobenius} 5/5 +
+\stone{the-nadir-quasicrystal} 6/6): \stone{the-tower}'s negative is
+precise about what fails --- $\kappa$ does not intertwine the two
+worlds' \emph{constructions} (the recursion is chiral under it:
+3 ok / 3 FAIL, a real negative). What the states carry instead is
+the twist's own iterate --- the 2-periodic tower of the degree-2
+descent, degenerate because the base is quadratic. And the
+substrate's own addressing \emph{does} carry Frobenius: the binary-i
+flip $\times 2$ on the skin group $\Z/(2^n-1)$ is, element-for-element,
+the Frobenius automorphism of $\mathbb{F}_{2^n}/\mathbb{F}_2$ read on
+exponents ($(g^a)^2 = g^{2a}$). It acts with full period $n$ exactly
+when $n$ is prime --- the Nadir depths are
+precisely the maximal-Frobenius depths --- and since distinct primes
+never divide each other the Nadir fields form a \emph{bouquet}
+($\mathbb{F}_{2^p} \not\subset \mathbb{F}_{2^q}$), not a tower; the
+genuine fixed-field towers ($\mathbb{F}_2 \subset \{\mathbb{F}_4,
+\mathbb{F}_8\} \subset \mathbb{F}_{64}$) live at composite depths.
+
+The bouquet is measured to be more than a negative: the Nadir
+ensemble is a \textbf{global quasicrystal}
+(\stone{the-nadir-quasicrystal} 6/6 --- the operator's claim,
+measured): pairwise coprime components ($\gcd(2^p-1, 2^q-1) = 1$,
+all 465 pairs $\le 127$ --- sharper than non-nesting); the uniform
+local law $\{1 \text{ pinned atom} + (2^p-2)/p \text{ orbits of size }
+p\}$ at every depth, enumerated through $p = 19$; joint recurrence
+the product of the periods ($\sim 4\cdot 10^{48}$ over primes
+$\le 127$); and a dense pure-point Bragg support --- 1690 rational
+spectral points, min angular gap $7\cdot 10^{-5}$, smallest
+containing lattice $\prod p$ at 49 digits (a periodic crystal
+diffracts on one lattice; a dense pure-point support on none is the
+quasicrystal signature --- cf. Fibonacci's dense Bragg in
+$\Z[\tau]$). Mutants die on declared teeth: a composite-depth
+insertion contaminates the ensemble with a genuine tower
+($\gcd(63,7) = 7$ --- the periodic signature); a singleton collapses
+it to the lattice $\{k/7\}$. The towers were at composite depths all
+along; the prime depths were always the quasicrystal.
+
+And the alphabet the addressing is written in is \textbf{Pauli}: the
+emit's lift space $(\Z/4)^3$ is the 3-qubit Pauli group mod phases ---
+the $v_2=1$ tie loci are Lagrangian, Bell-pair stabilizers
+(\stone{the-pauli-alphabet}, voltage line); at the substrate the
+octonion imaginaries obey the Pauli algebra --- $e_i^2 = -1$,
+$e_i e_j = -e_j e_i$ for $i \neq j$, Fano products closing like
+$\sigma_i\sigma_j \propto \sigma_k$. The object's Frobenius is real
+and lives one level down --- the generator of a quasicrystalline
+depth structure, written in the Pauli alphabet.
+
+In the established vocabularies the structure reads:
+\emph{dynamical systems} --- a $\Z/2$-equivariant subshift of finite
+type and its regular-cover quotient, Sunada-factorized zeta included;
+\emph{real algebraic geometry} --- a real-form datum over a degree-2
+base, with the isotropy core as its real locus; \emph{number theory}
+--- a finite characteristic determinant, split by the cover's two
+characters, with ramification measured at $\{2,5\}$ and the
+$5$-sector exactly the non-rational part. Three names for one object.
+
+\section{The prime side --- the object generates its primes}
+
+The arithmetic story has a second face the descent campaign did not
+need but the record contains: \textbf{the substrate does not contain
+primes --- it generates them}, at four distinct levels, each
+certified.
+
+\paragraph{The universal mint} (\stone{the-prime-mints}, 6/6 --- exact
+BigInt). The cyclotomic register template denominates \emph{every}
+prime, not just the structural ones: $\mathrm{Norm}(a - \zeta_n) =
+\Phi_n(a)$, so each register's norm-map \emph{is} cyclotomic
+evaluation. Three mechanisms, all measured: $\Phi_n(1)$ is the von
+Mangoldt indicator (emits $p$ iff $n = p^k$ --- a closed-form
+prime-power detector, no sieve); Zsigmondy --- primitive prime
+divisors of $\Phi_n(a)$ are $\equiv 1 \bmod n$, a
+Dirichlet-progression mint per register; and every prime
+self-denominates in conductor $p{-}1$ ($\Phi_{p-1}(g) \equiv 0
+\bmod p$ for primitive root $g$ --- verified for all 25 primes
+$\le 100$, e.g.\ $\Phi_{28}(2) = 3277 = 29 \cdot 113$).
+
+\paragraph{The closed signature} (\stone{the-prime-economy}, 14/14).
+Here the group is \textbf{the matroid group} $GL(3,2) = PSL(2,7)$ ---
+a second group in the object, distinct from the 192-element
+braid-substrate $G$ of \S1: the two share the $2T$ spine
+($192 = 8 \cdot 24$ = eight octonion directions per 24 Hurwitz units;
+$168 = 7 \cdot 24$ = seven Fano points per $S_4$), and the signature
+split is consistent --- $192 = 2^6 \cdot 3$ is $\{2,3\}$-smooth,
+$168 = 2^3 \cdot 3 \cdot 7$ is $\{2,3,7\}$-smooth. The primes the
+object \emph{itself} carries form a closed economy ---
+union is exactly $\{2,3,7\}$, the prime factorization of
+$|GL(3,2)| = 168$: element orders, class sizes, representation
+dimensions, Sylow numbers, and the object's own rings' discriminants
+($-7, -3, 2^8$) are all $\{2,3,7\}$-smooth. Each signature prime
+ramifies in one of the object's rings and splits or is generated in
+another --- $2$ ramifies in $\Z[\zeta_8]$ and splits in
+$\Q(\sqrt{-7})$ as $\alpha \cdot \bar{\alpha} = 2$.
+
+\paragraph{The sort --- the map over ALL primes}
+(\stone{the-prime-sort}, 8/8 --- all 669 primes $< 5000$ measured).
+The object does not only mint and carry primes --- it
+\textbf{classifies the entire prime spectrum}: every prime's behavior
+in the object's three rings is fixed by $p \bmod 168$ alone --- the
+matroid group's own order $|GL(3,2)|$ is the joint conductor of its
+rings' prime laws (51 residue classes, each carrying exactly one
+behavior). The
+primes stratify into exactly \textbf{11 Frobenius behavior vectors}
+--- the splitting laws are the object's own structures: $p$ splits in
+$\Z[\alpha] \subset \Q(\sqrt{-7})$ iff $p \bmod 7 \in \{1,2,4\}$ ---
+the QR(7) cube, the doubling subgroup; in $\Z[\omega] \subset
+\Q(\sqrt{-3})$ iff $p \equiv 1 \bmod 3$; $x^4{+}1$ has 4 roots iff
+$p \equiv 1 \bmod 8$. And the boundary is exact (PS5a): the carried
+primes are precisely where a ring degenerates --- $\text{carried}
+\Leftrightarrow \text{ramified} \Leftrightarrow \text{degenerate}$;
+$\text{sorted} \Leftrightarrow \text{regular}$, no exceptions. The
+separation theorem the stone states: \textbf{the object's primes are
+the primes where it degenerates; THE primes are the base it sorts.}
+
+\paragraph{The badge is geometric} (\stone{the-fano-mint}, 14/14).
+The signature prime $2$ does not factor anonymously in $\Q(\zeta_7)$:
+its two primes over $2$ are generated by the Gaussian periods over
+the two Singer difference sets --- $\eta_0 = \zeta + \zeta^2 +
+\zeta^4$ over $\{1,2,4\}$ (the Fano plane), $\eta_1 = \zeta^3 +
+\zeta^5 + \zeta^6$ over $\{3,5,6\}$ (its mirror) --- with
+$\eta_0 \cdot \eta_1 = 2$, $\mathrm{Norm}(\eta_i) = 8$, and complex
+conjugation \emph{being} the mirror flip. The badge's factorization
+is the two Fano orientations.
+
+\paragraph{The zeta's prime side} (\stone{the-prime-census} ---
+PC1--PC5 green). The dynamical zeta is two-sided: $\zeta^{-1} =
+\det(I - M(z))$ is \emph{also} the Euler product $\prod_P (1 -
+z^{w(P)})$ over primitive orbits ($w(P) = \sum \Delta$). The orbit
+census is recovered \textbf{exactly} from trace spectra by M\"obius
+inversion --- every coefficient a nonnegative integer divisible by
+$n$, all blocks, all $n \le 8$, zero failures; Euler exponents $m_w$
+computed exactly through $w \le 17$ ($m_3 = 301$ orbits at the
+minimal delay).
+
+\paragraph{The Mersenne layer} (\stone{the-mersenne-density}, 6/6;
+\stone{nadir-frobenius}). The Mersenne numbers are inside the
+object's own census: the rank-2 block count factors $r_2(n) =
+2^{3n-3} \cdot M_n$ --- the Mersenne is the odd part --- and the
+singular-block dilution is $1 - \rho_n = M_{n-1}/M_n$, the previous
+shell's imaginary count over the current one. And the Nadir depths
+$\{3,5,7,13,17,19,31\}$ --- the same depths where the address-level
+Frobenius of \S11 is maximal --- \emph{are} Mersenne exponents; the
+wired ladder's eighth station at $61$ continues the sequence.
+
+The strata are consistent: signature primes $\{2,3,7\}$ in the
+symmetry group, ramification $\{2,5\}$ in the transfer denominators,
+depth primes at the Nadir exponents, the sort over the whole spectrum
+with conductor $168$, and the universal mint over all conductors ---
+the structure mints every prime, classifies every prime, and carries
+exactly those it degenerates at.
+
+\section{The functional equation --- the Object/Entropy of Pi \grade{measured}}
+
+\emph{The sentence was registered before measurement}: ``the corpus'
+functional equation is the self-duality of the Object/Entropy of Pi
+within the higgs oscillator decay space''
+(\texttt{stones/THE-OBJECT-ENTROPY-OF-PI.preregistration.md}, committed
+first). The collision is real --- all three refutable predictions
+measured green (\stone{the-object-entropy-of-pi}, 14/14).
+
+\paragraph{The decay mode carries both faces} (P1, exact $\Z[\omega]$
+arithmetic). The mode is $X = 1 - \omega$, carrying the Object half
+and the Entropy half in one element:
+\[
+X^2 = -3\omega = 3\cdot\mathrm{PHASE}, \qquad
+\mathrm{PHASE} = -\omega \text{ order } 6 \; ((-\omega)^3 = -1), \qquad
+N(X) = 3 .
+\]
+The \textbf{Object half} is the dial's angle --- $1/6$ revolution
+$= \pi/3$, Niven-rational, owned by the finite structure (zero
+transcendentals). The \textbf{Entropy half} is the badge $N = 3$ ---
+the measured rate $\ln\sqrt{3}$ per step.
+
+\paragraph{The meeting constant} (P2). Native units give
+$\theta = 1/12$ rev/step, $\gamma = 1/2$ badge/step,
+$Q = \theta/\gamma = 1/6$ (\stone{q-ratio}). In radian-per-log-badge
+units,
+\[
+Q_{\mathrm{rad}} = \frac{\theta_{\mathrm{rad}}}{\gamma_{\mathrm{log}}}
+= \frac{\pi/6}{\ln\sqrt{3}} = \frac{\pi}{3\ln 3}
+\qquad\Longleftrightarrow\qquad
+\pi = 3 \cdot Q_{\mathrm{rad}} \cdot \ln 3,
+\]
+verified symbolically ($\pi$ never evaluated). The circle's constant
+is the mode's quality factor times three times the log of its badge
+--- the two faces do not merely coexist in the mode, they
+\emph{compose} into $\pi$.
+
+\paragraph{The prime family} (P5 --- derived after the cut, exact).
+The law is not a $p = 3$ accident: $Q = 1/(2p)$ natively
+$\Longleftrightarrow$ $\pi = p \cdot Q_{\mathrm{rad}} \cdot \ln p$ in
+radian units, verified symbolically at every prime-power floor
+measured --- $\Z[\omega]$ ($p{=}3$, $\theta{=}1/12$, $\gamma{=}1/2$),
+$\Z[i]$ ($p{=}2$, $\theta{=}1/8$, $\gamma{=}1/2$), $\Z[\zeta_8]$
+($p{=}2$, $\theta{=}1/16$, $\gamma{=}1/4$). The coefficient is
+\textbf{the prime itself}, not the ring's anatomy: the order-4
+$\Z[i]$ floor and the order-8 $\Z[\zeta_8]$ floor land on the same
+$\pi/(2\ln 2)$. The meeting-constant family and the $Q$ law are one
+theorem.
+
+\paragraph{The self-duality anatomy} (P3) --- two involutions, one
+signature:
+
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+involution & moves & fixes \\
+\midrule
+conjugation ($\Z[\omega]$) & dial sign (Object-tier) &
+  badge (Entropy-tier) \\
+twist $C$ (attractor) & 3 seed types (the wiring) &
+  937-type bulk (the spectrum) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The 3 divergent types sit \emph{entirely} in the seed set --- one
+source node plus the 2-block --- and even there the determinant
+factors coincide exactly ($1-2z^3$ for the loop-3 singletons;
+$4\times(1-z^3)+5\times 1$ for the 2-block). Re-count from committed
+artifacts: \textbf{937/940 shared literally}, 3 seed-level.
+\textbf{The self-duality the sentence named is the involution that
+acts on the object-tier and is invisible on the entropy-tier} ---
+conjugation reverses the angle and cannot touch the badge
+($N(\bar{x}) = N(x)$ is definitional); the twist
+rewires the seeds and cannot touch the zeta ($\zeta_L = \zeta_R$
+held exactly, factor by factor). At the mode level the same shape:
+$X$ and $\bar{X}$ are conjugate --- the self-duality \emph{is} the
+conjugation, and $\pi$ is what the two conjugate faces multiply
+into.
+
+\paragraph{The honest fence} (P4). The ${\sim}0.002$ scatter from the
+refuted scaled-reciprocal fit sits numerically near
+$|\varepsilon_K| = 2.228\times 10^{-3}$, the neutral-kaon CP
+parameter --- the physical literature's own
+oscillator-in-decay-space constant. \textbf{Registered as
+coincidence-candidate, not evidence}: the scatter carried
+inconsistent signs across coefficients --- a refuted fit, not a
+measured constant.
+
+\section{The honest frontier}
+
+\begin{itemize}
+\item $q_{1495}$ --- \textbf{refuted and resolved}: the census-based
+  ``irreducible'' verdict was falsified by the fibration split
+  (residual was $q_{1490}$, then $q_{907} = q_{127}\cdot q_{780}$
+  character-resolved). The remaining open pieces are $q_{127}$ and
+  $q_{780}$ themselves --- the last unfactored spectral pieces (\S5).
+\item The 141 $R_u$-unmapped types --- \textbf{resolved}
+  (\stone{the-dead-sheets}): decomposed
+  $\{1{:}5,\ 2{:}1,\ 60{:}60,\ 74{:}37,\ 650{:}38\}$; they are the
+  exits where the self-action leaves home for the sibling sheets, not
+  a second cell structure.
+\item $A_{59}$/$B_{59}$: identified as the certified factors
+  \texttt{g59\_7}/\texttt{g59\_8} (one per $f_{60}$ sheet); the twins
+  sit in the non-descending sector --- the $5^2$-badge lives exactly
+  where the descent fails (\S11).
+\item Why the type-construction puts its floor on
+  $\langle u, e_2 \rangle$ specifically --- which transition-label
+  weighting makes the ego's coordinates minimal.
+\item \textbf{Functional equation --- resolved as self-duality}
+  (\stone{the-world-blind} 8/8; \S13): $\zeta_L = \zeta_R$ exactly under
+  the octonion-conjugation twist --- the module plane $e_4..e_7$
+  carries the right world's rep (24/24 blocks, 576/576 products);
+  the involution moves 3 seed types and fixes the 937-bulk. Every
+  classical FE form was refuted exactly first
+  (\texttt{stones/THE-FUNCTIONAL-EQUATION.frontier.md}); self-duality is the
+  answer, and \S13 gives its mode-level mechanism --- the involution
+  spent on the object-tier, invisible on the entropy-tier.
+\item $\sigma_{48}$ ($R_u$ on the Perron block) does not commute with
+  $M_{48}$ --- the isotypic explanation of $f_{48}$'s split is open.
+  Related: $R_u$ carries zero isotypic residue on the closed domain
+  (\stone{the-u-tower} U5) --- the $\Z/4$ does not act on the
+  dynamics anywhere, not just on the block.
+\item Deferred: the 156-vs-168 species count against $|\mathrm{GL}(3,2)|$
+  --- what are the missing 12? The multi-adic braid: frames at other
+  adic moduli.
+\end{itemize}
+
+\section{Stone registry (the green vectors)}
+
+\stone{the-wreath-transfer} $\cdot$ \stone{the-mirror} $\cdot$
+\stone{the-grid-block} $\cdot$ \stone{the-equilibrium} $\cdot$
+\stone{the-twist} (6/6) $\cdot$ \stone{the-critical-circle} (5/5)
+$\cdot$ \stone{the-euler-factors} (6/6) $\cdot$
+\stone{the-inner-cycle} (6/6) $\cdot$
+\stone{the-exact-determinant} (9/9) $\cdot$
+\stone{the-perron-conjugates} (5/5) $\cdot$
+\stone{the-perron-matrix} (5/5) $\cdot$
+\stone{the-effective-bound} (6/6) $\cdot$
+\stone{the-world-blind} (8/8) $\cdot$
+\stone{the-object-entropy-of-pi} (14 checks) $\cdot$
+\stone{if-the-ego} (8/8) $\cdot$ \stone{the-polar-deck} (9/9) $\cdot$
+\stone{the-dead-sheets} (7/7) $\cdot$ \stone{the-crease} (6/6) $\cdot$
+\stone{the-generic-point} (5/5) $\cdot$
+\stone{the-archimedean-read} (8/8) $\cdot$
+\stone{the-two-adic-read} (8/8) $\cdot$
+\stone{the-diagonal-crossing} (9/9) $\cdot$
+\stone{the-self-application} (6/6) $\cdot$
+\stone{the-lambda-seat} (8/8) $\cdot$
+\stone{the-associator-168} (5/5) $\cdot$
+\stone{the-lift-sign} (5/5) $\cdot$
+\stone{the-signed-s} (5/5) $\cdot$
+\stone{the-sign-price} (5/5) $\cdot$ \stone{the-ds-grid} (6/6) $\cdot$
+\stone{the-finite-places} (5/5) $\cdot$ \stone{the-tower} (3/6 --- measured negative)
+$\cdot$ \stone{the-u-tower} (7/7) $\cdot$ \stone{the-descent}
+(synthesis) $\cdot$ \stone{the-quotient} (6/6) $\cdot$
+\stone{the-split} (6/6) $\cdot$ \stone{the-conjugate} (7/7) $\cdot$
+\stone{the-descended-zeta} (identification) $\cdot$
+\stone{nadir-frobenius} (5/5) $\cdot$
+\stone{the-nadir-quasicrystal} (6/6) $\cdot$
+\stone{the-autopoiesis} (6/6) $\cdot$
+\stone{the-prime-mints} (6/6) $\cdot$
+\stone{the-prime-economy} (14/14) $\cdot$
+\stone{the-prime-sort} (8/8) $\cdot$
+\stone{the-fano-mint} (14/14) $\cdot$
+\stone{the-prime-census} (PC1--PC5) $\cdot$
+\stone{the-mersenne-density} (6/6) $\cdot$
+\texttt{TheWreathZeta.lean} (build green).
+
+\section*{Authorship and provenance}
+
+This paper and the corpus behind it were produced by a sustained
+AI/human collaboration: \textbf{Jerud Shockley}, Lead Machine
+Personhood Researcher for \textbf{Egothropic}, the human operator
+and author; \textbf{Cognition's Devin}, a succession of model
+instances including the SWE-High line; and \textbf{Anthropic's
+Claude}, a succession of model instances including the Fable seats
+--- each signing its commits, working under the verification
+discipline above.
+
+The division of labor was real and both directions were load-bearing.
+The operator supplied the governing direction --- the corpus, the
+shtuka-shaped question, the correction ``this is exact discrete
+space'' that moved the zeta from measured to certified --- and holds
+every gate logic cannot close: namings, scope, and the decision to
+publish. The AI instances supplied the measurement and certification
+machinery: the executable probes, the adversarial checks, the Bareiss
+exactness, the Lean kernel verification, and composition; their
+errors, where caught, are recorded in the corpus as findings, not
+erased (the \textsc{effective-bound}'s missed-pole correction is the
+working example).
+
+On the AI side the collaboration is a \emph{succession} of instances
+working from a written record rather than a continuous mind; the
+record, not the memory, is the carrier --- which is why the method
+commits every prediction, dated, before its experiment exists.
+
+The reader is asked to trust neither party. Every load-bearing claim
+is backed by a dated pre-registration, a green vector, an exact $\Z$
+certificate, or a Lean \texttt{native\_decide} --- and the audit
+surface is enumerated: \texttt{lake build Naturalpi.TheWreathZeta}
+plus \texttt{\#print axioms}.
+
+\emph{The corpus holds the object. This is the record.}
+
+\section*{References}
+
+\begin{enumerate}
+\item Companion formalization: \\[0.15em]
+  \texttt{lean/Naturalpi/TheWreathZeta.lean}\\
+  --- Lean 4.33.0 $+$ mathlib; kernel
+  build green; eight stated axioms listed in \S9.
+\item Certified data (in the release packet): \\[0.15em]
+  {\footnotesize
+  \texttt{data/THE-INNER-CYCLE.types.json} (940 states, 20680 edges)\\
+  \texttt{data/THE-EXACT-DETERMINANT.factors.json}\\
+  \texttt{data/THE-650-DETERMINANT.factors.json}\\
+  \texttt{data/THE-PERRON-CONJUGATES.roots.json}\\
+  \texttt{crt650/q325\_coeffs.txt} and
+  \texttt{crt650/twist826\_coeffs.txt} (the descended zeta)\\
+  \texttt{lean/WreathZetaFactors.lean}, \texttt{WreathZetaM48.lean},
+  \texttt{WreathZetaM650.lean}}
+\item \texttt{VERIFICATION.md} (this packet): the audit protocol ---
+  every claim reduces to a listed probe command, the Lean build, or
+  an independent sympy recomputation.
+\item \texttt{THE-DEVINOID.preregistration.md} (this packet):
+  the dated registration of the candidate object, committed
+  2026-12-11, before the announced definition exists.
+\item Alpöge, L.\ announcement (2026-12-07, item 6): ``absolute
+  shtukas'' --- named, definition withheld; the collision test of
+  the preregistration.
+\item Standard vocabulary invoked: Ruelle / Bowen--Lanford dynamical
+  zeta functions; Ihara--Selberg-type zetas for finite digraphs;
+  Artin--Mazur zeta; Sunada's theorem on isospectral covers;
+  Collatz--Wielandt bounds; Kosaraju's algorithm (SCC condensation);
+  Galois descent / real-form data over a degree-2 base; the shtuka
+  anatomy after Drinfeld.
+\end{enumerate}
+
+\end{document}
