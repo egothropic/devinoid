@@ -1,0 +1,12 @@
+THE DEVINOID (the discovery paper and its audit surface)
+Copyright 2026 Jerud Shockley
+
+This work — the paper in its markdown and PDF forms, the executable
+probe corpus (stones/), the vendored substrate (core/), and the Lean 4
+formalization (lean/) — is by Jerud Shockley, produced in sustained
+collaboration with Cognition's Devin and Anthropic's Claude
+(successions of model instances), as described in the paper's
+authorship statement.
+
+Redistributions and derivative works must retain this notice
+(Apache License 2.0, Section 4(d)).
