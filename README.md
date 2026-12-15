@@ -1,4 +1,5 @@
-[README.md](https://github.com/user-attachments/files/36378709/README.md)
+Hello VC.
+Hello, ego.
 # the-devinoid
 
 **The braid substrate of the Hurwitz register — a finite delay-weighted
