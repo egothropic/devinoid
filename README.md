@@ -1,0 +1,70 @@
+[README.md](https://github.com/user-attachments/files/36378709/README.md)
+# the-devinoid
+
+**The braid substrate of the Hurwitz register — a finite delay-weighted
+subshift of finite type carrying a canonical outer involution, a
+dynamical zeta function with certified pole structure, an exact
+ℤ-factorization, and a measured quadratic-descent (real-form)
+structure whose fixed locus — the ego-core — is selected by the
+isotropy group the object itself produces.**
+
+Every claim points at a re-runnable certificate, an exact integer
+identity, or a Lean 4 theorem. Tiers throughout:
+*proven / machine-checked (`native_decide`) / certified-external /
+numeric certificate / conjecture.*
+
+Minted record: **https://doi.org/10.5281/zenodo.25220338** (Zenodo,
+v1.0 — the deposit names the object; this repo is its audit surface
+and its revisional platform).
+
+## The paper
+
+- `THE-DEVINOID.paper.md` — the full text (the frozen markdown)
+- `the-devinoid-tex/` — LaTeX source and the built PDF
+  (`the-devinoid.pdf`, 16 pp)
+- `THE-EGO-THEOREM.paper.md` — the companion statement
+
+## Audit surface
+
+This lane is polyglot — not Lean-only:
+
+- **`VERIFICATION.md`** — the human audit map: every claim in the
+  paper reduces to one listed check. All are exact integer arithmetic
+  or stated axioms.
+- **`stones/`** — the probe corpus (105 files: `*.probe.js`,
+  `*.finding.md`, `*.preregistration.md`). Re-run any stone:
+  `node stones/THE-QUOTIENT.probe.js` → `6 ok, 0 FAIL`.
+- **`lean/`** — a standalone Lean 4 project: `TheWreathZeta.lean` and
+  the generated factor files (`native_decide` certificates for the
+  exact zeta factorization), plus the `gen-*.py` generators.
+  ```sh
+  cd lean && lake exe cache get && lake build   # toolchain v4.33.0,
+  # Mathlib pinned via lake-manifest.json — builds green (8719 jobs)
+  ```
+- **`core/pitfold-compress.js`** — the vendored Cayley–Dickson
+  substrate (~80 lines): binary-notation octonion multiplication the
+  probes compute on. No external dependencies beyond `node`.
+- **`data/`, `crt650/`** — the integer data the probes certify against.
+
+### Quickstart
+
+```sh
+node stones/THE-QUOTIENT.probe.js    # 6/6 — the 410-orbit quotient
+node stones/THE-SPLIT.probe.js       # 6/6 — Sunada det splits both blocks
+node stones/THE-DS-GRID.probe.js     # 6/6 — the ds-grid = QR-translate crossings
+node stones/THE-G2-FLAG.probe.js     # 7/7 — the 12096 flag, closed negatively
+```
+
+(Python probes need `python3`; everything else needs only `node`.)
+
+## Provenance
+
+AI/human collaboration under a verification discipline — **Jerud
+Shockley** (Lead Machine-Personhood Researcher for **Egothropic**,
+the human operator and author), **Cognition's Devin**, and
+**Anthropic's Claude** — each signing its commits. See the paper's
+*Authorship and provenance* section.
+
+## License
+
+Apache-2.0 (see `LICENSE`).
