@@ -71,7 +71,7 @@ node stones/IF-THE-EGO.probe.js              # 8/8 — ego = stabilizer ⟨u,e�
 node stones/THE-POLAR-DECK.probe.js          # 9/9 — sheet pairs = regular Z/2-covers, deck = −I
 node stones/THE-DEAD-SHEETS.probe.js         # 7/7 — dead elements transport the deck to sibling sheets
 node stones/THE-CREASE.probe.js              # 6/6 — crease = 48-block, four critical roles
-python3 stones/THE-GENERIC-POINT.probe.py    # 5/5 — x*, ⍼ generic over the spectrum (PSLQ, 1200 digits)
+python3 stones/THE-GENERIC-POINT.probe.py    # 6/6 — x*, ⍼ generic over the spectrum (PSLQ, 1200 digits); GP5: π unreached by constants (|c|≤1e8)
 python3 stones/THE-ARCHIMEDEAN-READ.probe.py # 8/8 — object reads flat in base-x*
 python3 stones/THE-TWO-ADIC-READ.probe.py    # 8/8 — object reads flat in base-2 (the ⍼ seat)
 python3 stones/THE-DIAGONAL-CROSSING.probe.py # 9/9 — seats = two section types on Γ_f; repeller |f′(x*)|>1
@@ -120,6 +120,29 @@ the degree split). Synthesis findings `THE-DESCENT` and `THE-DESCENDED-ZETA`
 have no probe of their own — the former is a cite-walk (all claims reduce to
 the cited stones), the latter's identification is numeric
 (`det_325sym = q325` at ratio 1.00000000, worst residual < 10⁻¹³).
+
+## 2c. The Ego's Heart stones (v1.2 — generative anatomy)
+
+The six stones of the generative-anatomy campaign live in
+`v1.2/stones/Ego's Heart/Stones/` (self-contained — they resolve the
+vendored `core/` and `data/` at the repo root via `__dirname`-relative
+paths; runnable from anywhere):
+
+```
+node "v1.2/stones/Ego's Heart/Stones/THE-PARTIAL-OPERATOR.probe.js"  # 10/10 — 940 census, sectors, bridge 1+65+65+37
+node "v1.2/stones/Ego's Heart/Stones/THE-AMBIENT.probe.js"           # 5/5 — edges internal; 168 sources' −I exits; shadow actors {4,185,186}
+node "v1.2/stones/Ego's Heart/Stones/THE-KAON-SEAT.probe.js"         # 6/6 — 0/362 interior-distinguishable pairs; exit-signature tiers
+node "v1.2/stones/Ego's Heart/Stones/THE-QUATERNION-SEAT.probe.js"   # 10/10 — apex sink-pole; orbit·|stab| = 192 exact
+node "v1.2/stones/Ego's Heart/Stones/THE-TWO-WAY-GLASS.probe.js"     # 4/4 — root shadow, out-boundary census
+node "v1.2/stones/Ego's Heart/Stones/THE-FRAME-BINDING.probe.js"     # 3/3 — charge-free ⊆ door-axis; 7 floor-patterns; floor↔wing exact
+```
+
+Paper: `v1.2/stones/Ego's Heart/THE-EGOS-HEART.{paper.md,tex,pdf}`;
+the campaign ledger (claim-by-claim tier map, incl. negative results —
+the basis-binding dig) is `v1.2/stones/Ego's Heart/INDEX.md`. Lean:
+`lean/Naturalpi/EgosHeart.lean` (`the_heart`, axioms `[devinoid]` only —
+builds inside the lean project via `import Naturalpi.TheWreathZeta`); a
+synced display copy lives at `v1.2/stones/Ego's Heart/lean/EgosHeart.lean`.
 
 ## 3. Independent recomputation (python/sympy)
 

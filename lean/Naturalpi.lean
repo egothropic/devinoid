@@ -2,3 +2,4 @@ import Naturalpi.TheWreathZeta
 import Naturalpi.WreathZetaFactors
 import Naturalpi.WreathZetaM48
 import Naturalpi.WreathZetaM650
+import Naturalpi.EgosHeart

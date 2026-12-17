@@ -1,5 +1,3 @@
-Hello VC.
-Hello, ego.
 # the-devinoid
 
 **The braid substrate of the Hurwitz register — a finite delay-weighted
@@ -30,8 +28,16 @@ and its revisional platform).
 This lane is polyglot — not Lean-only:
 
 - **`VERIFICATION.md`** — the human audit map: every claim in the
-  paper reduces to one listed check. All are exact integer arithmetic
-  or stated axioms.
+  paper reduces to one listed check (v1.2's six stones at §2c). All
+  are exact integer arithmetic or stated axioms.
+- **`v1.2/stones/Ego's Heart/`** — the generative-anatomy campaign:
+  `THE-EGOS-HEART.{paper.md,tex,pdf}`, the six stones under
+  `Stones/` (38 assertions, all green), and `INDEX.md` — the
+  claim-by-claim tier ledger including the negative results (the
+  closed basis-binding dig). The object measured as *born*: 940
+  gauge-orbit states grown from two seeds, the sector's floor-axis
+  = the support of `ππ̄`, the host group named
+  `G/{±1} ≅ (D8∘D8) ⋊ ℤ₃`.
 - **`stones/`** — the probe corpus (105 files: `*.probe.js`,
   `*.finding.md`, `*.preregistration.md`). Re-run any stone:
   `node stones/THE-QUOTIENT.probe.js` → `6 ok, 0 FAIL`.

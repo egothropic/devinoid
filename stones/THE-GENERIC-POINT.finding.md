@@ -1,6 +1,6 @@
 # THE-GENERIC-POINT — T1: the transcendentals are generic over the object
 
-Green: `python3 THE-GENERIC-POINT.probe.py` → **5/5** · battery M1/M2 die on
+Green: `python3 THE-GENERIC-POINT.probe.py` → **6/6** · battery M1/M2 die on
 declared teeth. First test of the shtuka point-of-measure program: can the
 corpus's certified transcendentals serve as the base indeterminate over the
 Devinoid — the `t` in `F_q[t]`?
@@ -25,6 +25,11 @@ being transcendental over the coefficient field.
 - **GP3**: no relation among degree-≤3 monomials of `{x*, ⍼}` — the two
   observers are mutually generic at the lattice searched.
 - **GP4**: no cross-lattice relation `a·t^j`, deg ≤ 2, all 6 pairs.
+- **GP5**: no Q-linear relation among `{1, π, z*, λ_L, x*}` — the
+  circle-constant channel, at the wider bound `|c| ≤ 10⁸`: the object
+  does not meet π's decimals at the constants level (the Ego's Heart
+  "composes π, does not store its expansion" negative, made an
+  artifact).
 
 ## The verdict
 

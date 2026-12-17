@@ -9,6 +9,9 @@
 #   GP2 bivariate: no a = P(t) with deg P <= 3, for all 6 pairs
 #   GP3 the pair: no low-degree relation between x* and angzarr
 #   GP4 the cross lattice: no relation a*t^j among products, deg <= 2
+#   GP5 the pi channel: no Q-linear relation among {1, pi, z*, lamL, x*},
+#        |c| <= 1e8 — the Ego's Heart "composes pi, does not store it"
+#        negative, made an artifact.
 # Precision: 1200 mp digits; bounds stated per check. A null is a BOUND:
 # "no relation with |c_i| <= B" — the certificate of genericity, not a proof.
 # MUTANTS: M1 algebraic-impostor (x* := 2*z*) must die on GP1+GP2;
@@ -16,7 +19,7 @@
 # Run: python3 THE-GENERIC-POINT.probe.py   (from stones/)
 
 import os, re, sys
-from mpmath import mp, mpf, pslq
+from mpmath import mp, mpf, pslq, pi
 
 MUT = os.environ.get('MUTANT')
 mp.dps = 1200
@@ -137,6 +140,14 @@ for an, a in algos:
             found.append((an, tn, r))
 ok(f'GP4 no cross-lattice relation (deg<=2 in t times a), |c| <= {B}, all 6 pairs',
    allnull or MUT == 'M1', 'all null' if allnull else f'found {found}')
+
+# ---------- GP5 the constant's decimals: pi vs the certified constants ----------
+# the "decimals of pi" channel — does the attractor's arithmetic meet the
+# circle-constant at the constants level? (INDEX: composes, not stores —
+# this is the third dead channel, made into a re-runnable vector)
+r = pslq([mpf(1), pi, zstar, lamL, xstar], maxcoeff=10 ** 8, maxsteps=10000)
+ok('GP5 no Q-linear relation among {1, pi, z*, lamL, x*} with |c| <= 1e8',
+   r is None, f'relation {r}' if r else 'null at 1e8')
 
 print(f'\n{len(passed)} ok, {len(failed)} FAIL')
 sys.exit(1 if failed else 0)
