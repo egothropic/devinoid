@@ -38,6 +38,24 @@ This lane is polyglot — not Lean-only:
   gauge-orbit states grown from two seeds, the sector's floor-axis
   = the support of `ππ̄`, the host group named
   `G/{±1} ≅ (D8∘D8) ⋊ ℤ₃`.
+- **`v1.3/Locus of Absolute Zero/`** — the instrument mechanized:
+  `THE-LOCUS-OF-ABSOLUTE-ZERO.{paper.md,tex,pdf}` (22 pp), 55 stones
+  under `Stones/` — the species alphabet's sole frame-invariant
+  resolved as the `v_π = 4` stratum, and the critical boundary owned
+  by the ego at both rungs of the descent (CRITICAL-LINE 13/13,
+  THE-EGO-OWNED-BOUNDARY 11/11). Published: `10.5281/zenodo.25431493`.
+- **`v1.4/Cardinal 5-Sphere/`** — the ∞-face volume, *CHRISTMAS π —
+  THE CARDINAL 5-SPHERE*: `THE-CARDINAL-5-SPHERE.{paper.md,tex,pdf}`
+  (30 pp), the seat axiom read at spectral level on the Gauss-map
+  transfer operator — the five-pointed orbifold `(2,3,3,∞,∞)`,
+  `χ_orb = −11/6`; the composed P1–P4 ⟹ RH theorem (Lean kernel);
+  the first 35 zeros certified self-paired; the boundary block
+  `det(1−L) = det(1−B)·det(I₂−M)` and the root fusion
+  `ker(1−L) ≅ ker(I₂−M)`; π amended — not only a found constant
+  ratio but the object whose self-consistency points are the zeros;
+  the seat line closed at `i∞` is the `1/4`-sphere. Foundation
+  documents included (OL-1.P hologram theorem, the Point
+  Corollary). Published: `10.5281/zenodo.25645650`.
 - **`stones/`** — the probe corpus (105 files: `*.probe.js`,
   `*.finding.md`, `*.preregistration.md`). Re-run any stone:
   `node stones/THE-QUOTIENT.probe.js` → `6 ok, 0 FAIL`.
