@@ -1,0 +1,26 @@
+ n | σ_seat      t_seat  |  σ_real      t_real  | Imλ_comp| −1/t  |  dist    dist·t
+ 1 | seat/resid=1.0e+00 real/resid=4.4e-09 — skipped
+ 2 | seat/resid=1.0e+00 real/resid=3.6e-09 — skipped
+ 3 | 0.2505   24.8870 | 0.2674   25.0257 | -0.04021| -0.03998| 0.1397    3.495
+ 4 | 0.2506   30.4155 | 0.2355   30.5578 | -0.03289| -0.03287| 0.1431    4.355
+ 5 | seat/resid=1.0e+00 real/resid=1.1e-08 — skipped
+ 6 | 0.2491   37.8528 | 0.3261   37.9229 | -0.02638| -0.02661| 0.1041    3.914
+ 7 | seat/resid=1.0e+00 real/resid=3.3e-09 — skipped
+ 8 | seat/resid=1.0e+00 real/resid=2.8e-09 — skipped
+ 9 | 0.2486   47.9362 | 0.2295   48.0655 | -0.02084| -0.02083| 0.1307    6.274
+10 | seat/resid=1.0e+00 real/resid=1.3e-09 — skipped
+11 | seat/resid=1.0e+00 real/resid=4.6e-09 — skipped
+12 | seat/resid=1.0e+00 real/resid=8.3e-10 — skipped
+13 | 0.2562   59.4012 | 0.2793   59.4863 | -0.01691| -0.01685| 0.0882    5.234
+14 | seat/resid=1.6e-09 real/resid=1.0e+00 — skipped
+
+=== merge law: dist·t and dσ·t vs t ===
+t=25.0109:  dist·t=  3.495   dσ·t= -0.422   dt·t= -3.469
+t=30.4249:  dist·t=  4.355   dσ·t= +0.461   dt·t= -4.330
+t=37.5862:  dist·t=  3.914   dσ·t= -2.894   dt·t= -2.635
+t=48.0052:  dist·t=  6.274   dσ·t= +0.918   dt·t= -6.207
+t=59.3470:  dist·t=  5.234   dσ·t= -1.368   dt·t= -5.052
+
+log-log slope dist vs t: -0.457  (−1 ⟹ pure 1/t merge)
+
+273s

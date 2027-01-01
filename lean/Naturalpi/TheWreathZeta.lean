@@ -1,5 +1,5 @@
 /-
-THE WREATH ZETA — the Devinoid arc, formalized.
+THE WREATH ZETA — the shtuki arc, formalized.
 
 The braid substrate's determinantal zeta: the certificates below are the
 machine-checked core of the seven-stone arc

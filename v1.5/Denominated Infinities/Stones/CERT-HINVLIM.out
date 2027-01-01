@@ -1,0 +1,5 @@
+B2 bounds: max = 2.1361e+07 (j=60), min = 3.3005e+00
+max col width = 3.33871e-9
+consistency |dB_fp64(1e8) - dB_mp(2e4)| max = 0.0124565
+RESIDUAL  r = ||I-(I-X)W||inf <= 0.0013733354
+CERT: PASS  det(I-X)!=0 => det(1-Blim(1/2))!=0

@@ -1,0 +1,17 @@
+building R_max ...
+=== arg-law on sigma=1/4, t in [0.5,60], NC=1200 ===
+arg det(1-B)   drift:  -764.306 rad   (-121.643 windings)
+arg(M11-1/2)   drift:  +119.288 rad   (+18.985 windings)
+arg det(I2-M)  drift:  +118.829 rad   (+18.912 windings)
+sum check: -645.018 = B+g   seats N(60) ~ 38
+arg dB: monotone=False  frac+/frac- = 0.03/0.97  mean|d|=9.565e-02
+arg g: monotone=False  frac+/frac- = 0.96/0.04  mean|d|=2.915e-02
+arg dM: monotone=False  frac+/frac- = 0.95/0.05  mean|d|=2.918e-02
+|g| minima (<0.3): 38 at t = [np.float64(7.07), np.float64(10.51), np.float64(12.51), np.float64(15.21), np.float64(16.47), np.float64(18.79), np.float64(20.46), np.float64(21.66), np.float64(24.01), np.float64(24.88), np.float64(26.48), np.float64(28.22), np.float64(29.67), np.float64(30.42), np.float64(32.56), np.float64(33.54), np.float64(34.78), np.float64(36.03), np.float64(37.86), np.float64(38.57), np.float64(39.67), np.float64(41.46), np.float64(42.37), np.float64(43.71), np.float64(44.4), np.float64(46.25), np.float64(47.32), np.float64(47.93), np.float64(49.42), np.float64(50.66), np.float64(51.86), np.float64(52.73), np.float64(53.58), np.float64(55.51), np.float64(55.94), np.float64(57.16), np.float64(58.11), np.float64(59.4)]
+per-minimum arg-slip: mean +0.888 rad (+0.283 pi), std 3.145, min -2.486, max +4.350
+
+arg g mean rate: 2.0048 rad/unit-t   x*=1.3851442415
+  rate/x* = 1.4474   rate/x*^2 = 1.0449
+  per-seat winding = 0.9992 pi/seat
+  t-gaps between minima: mean 1.4143, ratio to x*: 1.0211
+

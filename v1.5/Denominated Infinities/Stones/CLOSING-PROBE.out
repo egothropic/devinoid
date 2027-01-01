@@ -1,0 +1,69 @@
+=== A. TRANSVERSALITY AT SEATS ===
+   J = ∂σIm_land·∂tIm_comp − ∂tIm_land·∂σIm_comp  (nonzero ⟹ isolated)
+t=14.1347  J=   +0.0017   (∂σ_land=-0.011 ∂t_land=+0.0044 ∂σ_comp=-0.048 ∂t_comp=-0.1397)
+t=21.0220  J=   +0.0028   (∂σ_land=-0.013 ∂t_land=-0.0027 ∂σ_comp=+0.066 ∂t_comp=-0.1969)
+t=25.0109  J=   +0.0062   (∂σ_land=+0.020 ∂t_land=-0.0104 ∂σ_comp=+0.088 ∂t_comp=+0.2659)
+t=30.4249  J=   +0.0037   (∂σ_land=+0.013 ∂t_land=+0.0078 ∂σ_comp=-0.126 ∂t_comp=+0.2060)
+t=32.9351  J=   +0.0014   (∂σ_land=-0.007 ∂t_land=-0.0039 ∂σ_comp=+0.099 ∂t_comp=-0.1459)
+t=37.5862  J=   +0.0021   (∂σ_land=+0.004 ∂t_land=+0.0097 ∂σ_comp=-0.174 ∂t_comp=+0.1140)
+t=40.9187  J=   +0.0009   (∂σ_land=-0.004 ∂t_land=+0.0043 ∂σ_comp=-0.135 ∂t_comp=-0.0908)
+t=43.3271  J=   +0.0011   (∂σ_land=-0.003 ∂t_land=+0.0060 ∂σ_comp=-0.161 ∂t_comp=-0.0621)
+t=48.0052  J=   +0.0013   (∂σ_land=+0.007 ∂t_land=+0.0009 ∂σ_comp=-0.022 ∂t_comp=+0.1762)
+t=49.7738  J=   +0.0008   (∂σ_land=-0.003 ∂t_land=-0.0043 ∂σ_comp=+0.149 ∂t_comp=-0.0616)
+t=52.9703  J=   +0.0007   (∂σ_land=-0.001 ∂t_land=-0.0046 ∂σ_comp=+0.147 ∂t_comp=-0.0026)
+t=56.4462  J=   +0.0006   (∂σ_land=-0.003 ∂t_land=-0.0027 ∂σ_comp=+0.093 ∂t_comp=-0.1097)
+t=59.3470  J=   +0.0010   (∂σ_land=+0.005 ∂t_land=+0.0021 ∂σ_comp=-0.047 ∂t_comp=+0.1635)
+t=60.8318  J=   +0.0005   (∂σ_land=+0.000 ∂t_land=-0.0041 ∂σ_comp=+0.130 ∂t_comp=+0.0183)
+
+=== B. THE CONE — max|Im| on circles of radius r around seats ===
+   fit max|Im| ~ c·r^a ; linear cone (a≈1) ⟹ exclusion radius ~ floor/c
+t=14.1347  r=0.01  min-circle=0.084731  mean=0.086171
+t=14.1347  r=0.02  min-circle=0.083309  mean=0.086171
+t=14.1347  r=0.05  min-circle=0.079149  mean=0.086171
+t=14.1347  r=0.10  min-circle=0.072293  mean=0.086171
+t=21.0220  r=0.01  min-circle=0.020019  mean=0.022087
+t=21.0220  r=0.02  min-circle=0.017887  mean=0.022087
+t=21.0220  r=0.05  min-circle=0.011110  mean=0.022087
+t=21.0220  r=0.10  min-circle=0.007595  mean=0.023840
+t=25.0109  r=0.01  min-circle=0.003082  mean=0.005871
+t=25.0109  r=0.02  min-circle=0.000206  mean=0.005871
+t=25.0109  r=0.05  min-circle=0.000984  mean=0.009857
+t=25.0109  r=0.10  min-circle=0.003715  mean=0.019000
+t=30.4249  r=0.01  min-circle=0.028529  mean=0.030916
+t=30.4249  r=0.02  min-circle=0.026201  mean=0.030916
+t=30.4249  r=0.05  min-circle=0.019623  mean=0.030916
+t=30.4249  r=0.10  min-circle=0.007403  mean=0.030916
+t=32.9351  r=0.01  min-circle=0.014111  mean=0.015895
+t=32.9351  r=0.02  min-circle=0.012273  mean=0.015895
+t=32.9351  r=0.05  min-circle=0.006459  mean=0.015895
+t=32.9351  r=0.10  min-circle=0.004056  mean=0.017651
+t=37.5862  r=0.01  min-circle=0.073745  mean=0.075780
+t=37.5862  r=0.02  min-circle=0.071786  mean=0.075780
+t=37.5862  r=0.05  min-circle=0.066344  mean=0.075780
+t=37.5862  r=0.10  min-circle=0.057473  mean=0.075780
+t=40.9187  r=0.01  min-circle=0.063269  mean=0.064869
+t=40.9187  r=0.02  min-circle=0.061717  mean=0.064869
+t=40.9187  r=0.05  min-circle=0.057333  mean=0.064869
+t=40.9187  r=0.10  min-circle=0.050867  mean=0.064869
+t=43.3271  r=0.01  min-circle=0.057268  mean=0.058941
+t=43.3271  r=0.02  min-circle=0.055656  mean=0.058941
+t=43.3271  r=0.05  min-circle=0.051145  mean=0.058941
+t=43.3271  r=0.10  min-circle=0.044529  mean=0.058941
+
+=== C. STRIP FLOOR between seats ===
+   min over σ∈[0.08,0.42] at mid-heights; also σ-position of the min
+t=17.5784  floor=0.017053 at σ=0.420   (axis 0.022504)
+t=23.0164  floor=0.055317 at σ=0.080   (axis 0.061541)
+t=27.7179  floor=0.059206 at σ=0.080   (axis 0.081991)
+t=31.6800  floor=0.040051 at σ=0.080   (axis 0.045649)
+t=35.2606  floor=0.003094 at σ=0.170   (axis 0.005638)
+t=39.2524  floor=0.022224 at σ=0.080   (axis 0.028564)
+t=42.1229  floor=0.032823 at σ=0.080   (axis 0.048634)
+t=45.6662  floor=0.043299 at σ=0.080   (axis 0.056054)
+t=48.8895  floor=0.026877 at σ=0.080   (axis 0.033797)
+t=51.3721  floor=0.026900 at σ=0.080   (axis 0.039800)
+t=54.7082  floor=0.034366 at σ=0.080   (axis 0.042432)
+t=57.8966  floor=0.021643 at σ=0.080   (axis 0.035719)
+t=60.0894  floor=0.024857 at σ=0.080   (axis 0.032889)
+
+357s

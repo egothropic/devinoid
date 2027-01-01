@@ -1,0 +1,15 @@
+scanning 9 x 249 ...
+  σ=0.10 done  min|Δ|=0.2334  (111s)
+  σ=0.14 done  min|Δ|=0.2323  (222s)
+  σ=0.18 done  min|Δ|=0.2298  (333s)
+  σ=0.22 done  min|Δ|=0.2260  (443s)
+  σ=0.26 done  min|Δ|=0.2104  (553s)
+  σ=0.30 done  min|Δ|=0.1810  (663s)
+  σ=0.34 done  min|Δ|=0.1474  (773s)
+  σ=0.38 done  min|Δ|=0.1092  (882s)
+  σ=0.42 done  min|Δ|=0.0682  (991s)
+
+0 local minima below 0.05:
+
+=== EP refinement ===
+total 991s

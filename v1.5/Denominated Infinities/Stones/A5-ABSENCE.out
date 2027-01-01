@@ -1,0 +1,37 @@
+|GL(3,2)| = 168
+element orders: {1: 1, 2: 21, 3: 56, 4: 42, 7: 48}
+|subgroups| = 179
+
+subgroup counts by order:
+  |H|=  1:   1 subgroups
+  |H|=  2:  21 subgroups
+  |H|=  3:  28 subgroups
+  |H|=  4:  35 subgroups
+  |H|=  6:  28 subgroups
+  |H|=  7:   8 subgroups
+  |H|=  8:  21 subgroups
+  |H|= 12:  14 subgroups
+  |H|= 21:   8 subgroups
+  |H|= 24:  14 subgroups
+  |H|=168:   1 subgroups
+
+type census (signature = element-order histogram):
+  order 12: 14 subgroup(s), orders {1: 1, 2: 3, 3: 8}  A4 if 8 elt of order 3
+  order 24: 14 subgroup(s), orders {1: 1, 2: 9, 3: 8, 4: 6}  S4 if elts of order 4
+  order 21: 8 subgroup(s), orders {1: 1, 3: 14, 7: 6}  7:3 Frobenius
+  order 8: 21 subgroup(s), orders {1: 1, 2: 5, 4: 2}  
+  order 6: 28 subgroup(s), orders {1: 1, 2: 3, 3: 2}  
+  order 4: 21 subgroup(s), orders {1: 1, 2: 1, 4: 2}  
+  order 4: 14 subgroup(s), orders {1: 1, 2: 3}  
+  order 60: NONE
+  order 120: NONE
+
+Lagrange check: |A5|=60 | 168? False | |2I|=120 | 168? False
+A5 subgroups: 0 | 2I subgroups: 0
+
+every proper subgroup solvable: True
+non-solvable subgroups: [168] (168 = the register itself)
+
+A4 subgroups: 14   S4 subgroups: 14
+A4 conjugacy classes (orbit sizes): [7, 7]
+S4 conjugacy classes (orbit sizes): [7, 7]

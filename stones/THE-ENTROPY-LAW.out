@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/astrodomo/Hurwitz_Chess_Club/voodoo_chess_club/THE-ENTROPY-LAW.probe.py", line 38, in <module>
+    chi = float(np.sum(mu * 2*np.abs(np.log(np.maximum(pts, 1e-15)))))
+                                                       ^^^
+NameError: name 'pts' is not defined

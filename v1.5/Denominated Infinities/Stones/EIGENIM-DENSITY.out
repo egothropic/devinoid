@@ -1,0 +1,41 @@
+scan 9x236 field |Im tr|+|Im det|
+  sigma=0.20 done (100s)
+  sigma=0.22 done (201s)
+  sigma=0.24 done (301s)
+  sigma=0.26 done (403s)
+  sigma=0.28 done (503s)
+  sigma=0.30 done (603s)
+  sigma=0.32 done (704s)
+  sigma=0.34 done (804s)
+  sigma=0.36 done (903s)
+
+28 local minima: lowest=0.0001 median=0.0023 highest=0.0183
+refining all local minima below median field value + top 60
+
+=== 11 distinct real-coefficient events ===
+  (0.2674, 25.0257)  Delta=+0.2427  eigen-Im (real roots)
+  (0.3086, 41.5355)  Delta=+0.2471  eigen-Im (real roots)
+  (0.2759, 42.4754)  Delta=+0.2472  eigen-Im (real roots)
+  (0.3022, 46.3241)  Delta=+0.2481  eigen-Im (real roots)
+  (0.3205, 47.4044)  Delta=+0.2477  eigen-Im (real roots)
+  (0.2776, 49.5084)  Delta=+0.2486  eigen-Im (real roots)
+  (0.2851, 50.7490)  Delta=+0.2485  eigen-Im (real roots)
+  (0.3024, 51.9441)  Delta=+0.2479  eigen-Im (real roots)
+  (0.2798, 57.2520)  Delta=+0.2493  eigen-Im (real roots)
+  (0.2793, 59.4863)  Delta=+0.2500  eigen-Im (real roots)
+  (0.3191, 63.8528)  Delta=+0.2285  eigen-Im (real roots)
+
+=== per-seat-region census ===
+  seat 10 (t=24.887): 1 event(s) [(np.float64(0.2674), np.float64(25.026), np.float64(0.139))]
+  seat 22 (t=41.455): 1 event(s) [(np.float64(0.3086), np.float64(41.535), np.float64(0.08))]
+  seat 23 (t=42.368): 1 event(s) [(np.float64(0.2759), np.float64(42.475), np.float64(0.107))]
+  seat 26 (t=46.247): 1 event(s) [(np.float64(0.3022), np.float64(46.324), np.float64(0.077))]
+  seat 27 (t=47.327): 1 event(s) [(np.float64(0.3205), np.float64(47.404), np.float64(0.077))]
+  seat 29 (t=49.415): 1 event(s) [(np.float64(0.2776), np.float64(49.508), np.float64(0.093))]
+  seat 30 (t=50.812): 1 event(s) [(np.float64(0.2851), np.float64(50.749), np.float64(0.063))]
+  seat 31 (t=52.015): 1 event(s) [(np.float64(0.3024), np.float64(51.944), np.float64(0.071))]
+  seat 36 (t=57.119): 1 event(s) [(np.float64(0.2798), np.float64(57.252), np.float64(0.133))]
+  seat 38 (t=59.240): 1 event(s) [(np.float64(0.2793), np.float64(59.486), np.float64(0.246))]
+  seat 41 (t=62.367): 1 event(s) [(np.float64(0.3191), np.float64(63.853), np.float64(1.486))]
+
+total 238s

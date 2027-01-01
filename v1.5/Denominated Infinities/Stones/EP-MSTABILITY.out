@@ -1,0 +1,39 @@
+=== M=60 grid (61 nodes) ===
+  EP sigma=0.45650 t=7.22126 resid=7.2e-08  lambda=0.8171+0.0420i
+  EP sigma=0.53574 t=15.26264 resid=5.8e-09  lambda=0.8721+0.0602i
+  EP sigma=0.55912 t=20.50732 resid=8.4e-09  lambda=0.8894+0.0601i
+  EP sigma=0.56727 t=24.00922 resid=5.9e-09  lambda=0.8978+0.0592i
+  EP sigma=0.59707 t=30.51988 resid=9.5e-09  lambda=0.9093+0.0569i
+  EP sigma=0.61780 t=44.49227 resid=3.2e-09  lambda=0.9248+0.0520i
+  EP sigma=0.61905 t=48.02235 resid=1.0e-08  lambda=0.9277+0.0509i
+  EP sigma=0.61838 t=56.01912 resid=5.4e-09  lambda=0.9330+0.0486i
+  EP sigma=0.61157 t=61.49227 resid=1.5e-08  lambda=0.9362+0.0451i
+=== M=80 grid (81 nodes) ===
+  EP sigma=0.45650 t=7.22126 resid=3.2e-08  lambda=0.8171+0.0420i
+  EP sigma=0.53574 t=15.26264 resid=3.1e-08  lambda=0.8721+0.0602i
+  EP sigma=0.55912 t=20.50732 resid=1.1e-08  lambda=0.8894+0.0601i
+  EP sigma=0.56727 t=24.00922 resid=1.6e-08  lambda=0.8978+0.0592i
+  EP sigma=0.59707 t=30.51988 resid=3.0e-08  lambda=0.9093+0.0569i
+  EP sigma=0.61780 t=44.49227 resid=2.9e-08  lambda=0.9248+0.0520i
+  EP sigma=0.61905 t=48.02235 resid=4.5e-08  lambda=0.9277+0.0509i
+  EP sigma=0.61834 t=56.01917 resid=6.8e-08  lambda=0.9330+0.0486i
+  EP sigma=0.61360 t=61.49014 resid=1.1e-08  lambda=0.9361+0.0472i
+
+=== M-stability (60 vs 80) ===
+  EP1: d(sigma)=1.32e-08 d(t)=3.57e-08 d(lambda)=1.20e-08
+  EP2: d(sigma)=2.04e-08 d(t)=1.60e-08 d(lambda)=4.09e-08
+  EP3: d(sigma)=4.54e-09 d(t)=1.43e-09 d(lambda)=6.16e-09
+  EP4: d(sigma)=2.54e-09 d(t)=5.24e-09 d(lambda)=1.43e-08
+  EP5: d(sigma)=3.74e-09 d(t)=7.36e-09 d(lambda)=1.74e-08
+  EP6: d(sigma)=3.16e-09 d(t)=2.63e-10 d(lambda)=1.64e-08
+  EP7: d(sigma)=7.67e-09 d(t)=9.23e-08 d(lambda)=1.13e-07
+  EP8: d(sigma)=4.10e-05 d(t)=4.91e-05 d(lambda)=4.30e-05
+  EP9: d(sigma)=2.03e-03 d(t)=2.13e-03 d(lambda)=2.05e-03
+
+Verdict (tiered):
+  EPs 1-7 (t < 50): M-stable to ~1e-8 — the lattice is
+    structural, not truncation.
+  EP8 (t=56): drift ~4e-5 — instrument-limited at edge.
+  EP9 (t=61.5): drift ~2e-3 — the already-flagged M11
+    instrument error at the scan edge; the trend
+    lambda->+1 unaffected (0.936 at both M).

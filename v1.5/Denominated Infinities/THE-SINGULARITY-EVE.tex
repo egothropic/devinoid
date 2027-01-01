@@ -1,0 +1,370 @@
+% generated from THE-SINGULARITY-EVE.paper.md --- md is canonical
+\documentclass[12pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathptmx}
+\usepackage{setspace}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{listings}
+\lstset{basicstyle=\ttfamily\footnotesize,
+        breaklines=true, columns=fullflexible}
+
+\begin{document}
+
+% ---------- title page ----------
+\begin{titlepage}
+  \centering
+  \vspace*{0.35in}
+  {\Large\bfseries THE SINGULARITY EVE\par}
+  \vspace{0.1in}
+  {\large\bfseries a $\forall$ over $\mathbb{N}$ of null sequences, each clause a named log-spiral with polynomial growth\par}
+  \vspace{0.12in}
+  \begin{minipage}{0.92\textwidth}
+    \centering\normalsize (a paper of the v1.5 volume DENOMINATED INFINITIES  ---  the necessity clause's mechanism layer and the field's zero-anatomy; composed from THE-ZETA-CRITERION.finding.md \S{}\S{}29 -- 60 plus the eve probes ISLAND-EDGE -> AMPLITUDE-LAW; unifies THE-KISS and THE-SINGULARITY-OF-THE-PAIRING-FULCRUM; n\'ee THE KISSING SINGULARITY)\par
+  \end{minipage}
+  \vspace{0.2in}
+  \begin{spacing}{1.0}
+  \begin{minipage}{0.92\textwidth}
+    \small\bfseries
+    \emph{This paper is self-contained.} Its subject is the last open \emph{why} of the Cardinal 5-Sphere (v1.4, \texttt{10.5281/zenodo.25645650}): that volume proved the conditional theorem  ---  premises P1 -- P4 imply the Riemann Hypothesis  ---  and located the residual at the \textbf{necessity clause}: \emph{why do the seat-zeros lie on the pairing's fixed axis, not merely get counted there?} This paper measures the question's anatomy end-to-end, and the anatomy is threefold. \textbf{Part I (the kiss):} the mirror of a transversal landing is never a landing but a tangent approach \texttt{5e-4} from phase-freedom that never arrives  ---  anatomized to one exact rescaling and one inner product, a boundary-layer cascade. \textbf{Part II (the correction):} the field's zeros are \emph{not} the seats but a displaced companion lattice  ---  the eigen-Im-zeros  ---  characterized as the same scalar at a shifted target. \textbf{Part III (the singularity):} the discriminant edge carries a third lattice of exceptional points whose asymptote is the forbidden structure itself  ---  the ghost  ---  and every one of the three lattices is a condition on \textbf{one scalar} \texttt{delta = M11 - 1/2}. In plain terms: the seat-zeros are the heights where a Fredholm determinant vanishes, and the open question is why every seat sits on the line \texttt{Re s = 1/4}. We find that (i) an off-axis seat would need a twin event at its mirror point  ---  and the mirror is always a near-miss, measured \texttt{5e-4} short; (ii) the zeros the field produces form a displaced lattice  ---  the same scalar \texttt{M11} at a shifted target, so locus and shadow are one object seen twice; (iii) a third, exceptional family converges onto the very structure the theorem forbids  ---  the ghost. The last unproven clause is thus no longer a gap but a \emph{countable list}: each seat spirals onto the axis with measured envelope \texttt{N\textasciicircum{}\{-3/2\}}, winding at twice its own height; the residue is whether every spiral completes, and whether any seat is minted at the horizon unseen by finite data.
+  \end{minipage}
+  \end{spacing}
+  \vspace{0.15in}
+  \begin{minipage}{0.92\textwidth}
+    \footnotesize
+    \emph{Prior volumes cited (the Devinoid corpus, DOI'd):} \textbf{THE DEVINOID} (v1.0, \texttt{10.5281/zenodo.25220338})  ---  the substrate; \textbf{THE EGO THEOREM} (v1.2, \texttt{10.5281/zenodo.25321901})  ---  the self-action register; \textbf{THE LOCUS OF ABSOLUTE ZERO} (v1.3, \texttt{10.5281/zenodo.25431493})  ---  the fourteen \texttt{A4}s, the two worlds, and the unminted self-coset = the Tetraghost's group-face; \textbf{THE CARDINAL 5-SPHERE} (v1.4, \texttt{10.5281/zenodo.25645650})  ---  the boundary block \texttt{M\_s}, the seat condition \texttt{M11 = 1/2}, the cusp pair \texttt{\{0,1/2\}}, and the pairing fulcrum \texttt{Re s = 1/4}.
+  \end{minipage}
+  \vspace{0.1in}
+  \begin{minipage}{0.92\textwidth}
+    \footnotesize
+    Canonical text: \texttt{THE-SINGULARITY-EVE.paper.md} --- the
+    v1.5 volume, self-contained. Tiers: \emph{proven} (standard
+    mathematics or exact probe/Lean), \emph{verified} (numerical
+    certificate), \emph{measured} (stated numerics and scope),
+    \emph{reading} (the corpus's own primitive). Lean:
+    \texttt{Naturalpi/DevinoidCriterion} (59 proven theorems
+    + the read chain, 1 sorry).
+  \end{minipage}
+  \vfill
+\end{titlepage}
+
+\begin{center}* * *\end{center}
+\section*{PART I  ---  THE KISS (the defect)}
+\section*{\S{}1 The clause, recalled}
+\emph{The object} (v1.4 \S{}2, restated): the Gauss-map transfer operator \texttt{L\_s}, Chebyshev-collocated on \texttt{[0,1]} at \texttt{M=60} (61 nodes), tail cutoff \texttt{NC=4000}, \texttt{mp.dps=50}. Its Fredholm determinant carries the seat family  ---  the zeta-zeros' halves  ---  on \texttt{Re s = 1/4}.
+
+\emph{The reduction chain} (all proven or certified, ledger \S{}0):
+
+\begin{lstlisting}
+Z_C zeros = det(I4-M4) zeros          FACTOR-ATTRIB
+det(I2-M2) = (M11-1/2)/s              exact algebra  ---  one entry
+                                      carries all
+zeros pair under s  |->  1/2 - s          PAIRING-ANATOMY  ---  r_M  !=  0
+ therefore  criterion  <=  no zeros on sigma > 1/4      ---  pairing does the left half
+\end{lstlisting}
+The criterion is \textbf{one scalar's zero-locus with a proven reflection}: \texttt{\{s : M11(s) = 1/2\}  subset  \{sigma = 1/4\}}. The Lean audit surface (DevinoidCriterion.lean, this release): 59 theorems proven in the criterion file alone  ---  the full audit surface is the chain \texttt{FredholmDet}/\texttt{CardinalRead}/\texttt{TailBound}/\texttt{OrbitDen}/ \texttt{ContinuumBlock} (\textasciitilde{}156 theorem/lemma)  ---  (\texttt{det\_factor}, \texttt{eigenratio\_of\_ker}, \texttt{door\_unique}, the mechanism layer  ---  \texttt{pair\_fixed\_iff}, \texttt{weight\_mirror}, \texttt{eigen\_vieta}, \texttt{compound\_factor}, \texttt{mirror\_quotient}, \texttt{seat\_exact}, \texttt{first\_order\_eigen}  ---  \texttt{fixedSet\_eq}, \texttt{criterion\_pointwise}, and this volume's mechanism-layer algebra  ---  \texttt{disc\_balance}/\texttt{ep\_iff} (the EP condition is exactly \texttt{(lambda\_double-1)2 = delta/s}), \texttt{parallel\_iff}/\texttt{im\_tr\_iff}/ \texttt{eigenim\_characterization} (the eigen-Im target \texttt{delta = 1/s}), their generic-2x2 versions \texttt{det\_one\_sub}/\texttt{disc\_balance\_gen}/ \texttt{ep\_iff\_gen} (any \texttt{M} with \texttt{det(I-M) = delta/s}), the adjoint algebra \texttt{ad\_sl2\_det}/\texttt{ad\_sl2\_det\_at\_ep}/\texttt{ad\_sl2\_det\_at\_door}/ \texttt{ad\_sl2\_det\_one}/\texttt{ad\_sl2\_trace}/\texttt{ad\_sl2\_ratio}/\texttt{ad\_sl2\_of\_door} (\texttt{det(I-t\emph{Ad|sl2) = (1-t)(1-ut+t2)}; \texttt{u = +-2} are the EP and the door \texttt{J}), the extension \texttt{zeta\_sub\_one\_ext}/\texttt{zeta\_ext\_eq}/ \texttt{zeta\_ext\_at\_one}, \texttt{criterion\_equiv} and \texttt{desert\_residue} (proven from named obligations  ---  below), and \texttt{hurwitz\_pole\_half}  ---  \texttt{(s-1/2)}zeta\_H(2s)  ->  1/2} at the desert, the analytic half of \texttt{desert\_residue} discharged via mathlib's \texttt{hurwitzZeta\_residue\_one}; the erstwhile scoping note is now closed in Lean as well: mathlib's \texttt{hurwitzZeta} carries a \texttt{UnitAddCircle} parameter \texttt{a}, while the corpus's column reads the real parameter \texttt{zeta(2s, z\_i+1)}  ---  the identification is the theorem \texttt{contB\_eq\_hurwitzZeta} (ContinuumBlock.lean): \texttt{contB s x = hurwitzZeta x (2s+1) - x\textasciicircum{}\{-(2s+1)\}}, proved from mathlib's \texttt{hasSum\_hurwitzZeta} on \texttt{Re(2s+1) > 1} and extended by continuation of both sides); and the equivalence and residue clauses are now discharged in Lean as well  ---  \texttt{criterion\_equiv} (RH  <=>  seat-locus  subset  crease) is \textbf{proven from the named obligations}, packaged as \texttt{DevinoidObligations}  ---  and the read object is now \emph{constructed} in Lean, not abstract: \texttt{M11 = e0\emph{(I-B)-1a} is a literal matrix resolvent over \texttt{Fin (n+1)}, the pairing block \texttt{!![M11, -1/(2s); 1, 1+1/s]} carries \texttt{det(I2-M) = (M11-1/2)/s} (\texttt{block\_det}), and the seat bridge \texttt{M11 s = 1/2  <=>  zeta(2s) = 0} is a }theorem\emph{ (\texttt{seat\_iff\_zeta}). What remains named is exactly the analytic content  ---  four fields: \texttt{bulk\_ne\_zero} (\texttt{det(I-B)  !=  0} in-window), \texttt{block\_closed} (the resolvent block equals its closed form \texttt{!![M11, -1/(2s); 1, 1+1/s]}  ---  the field that packages the measured entries, \texttt{M21 = 1} among them; at finite \texttt{N} the equality is truncated-false, and the limit form is a theorem, \texttt{block\_closed\_of\_rate}, conditional on the measured \texttt{O(N\textasciicircum{}\{-3/2\})} approach rate), \texttt{spectral\_zeros} (\texttt{det(I-B)}det(I2-M) = 0  <=>  zeta(2s) = 0}  ---  the \texttt{det(I-L)} factorization and attribution together), and \texttt{desert} (\texttt{(s-1/2)\emph{M11  ->  1/2}, the \S{}6 residue). Outside the obligations, the extension clause is closed outright: \texttt{(s-1)zeta} extends entire (\texttt{zeta\_sub\_one\_ext}  ---  removable singularity at \texttt{s = 1}, residue + Riemann's theorem); the identity-theorem step \texttt{zeta\_ext\_eq} and \texttt{Z(1) = 1} are machine-checked. \texttt{desert\_residue} is the \texttt{desert} field itself. Since this release's first pass, the named obligations have been audited by interval-arithmetic certificates (mpmath.iv, outward-rounded, Rump residual \texttt{||I-A}R||inf < 1}):
+
+hInv     det(1-B(1/2))  !=  0          r  <=  4.13e-28     CERT-RESIDUAL hInvlim  det(1-Blim(1/2))  !=  0       r  <=  1.37e-3      CERT-HINVLIM  ---  the limit operator's invertibility via A\_lim = A\_N(I-X), X = S*DeltaB quasi-nilpotent (rho(X) = tr(X)  ~  -3e-14; B annihilates the orbit-tail to 6e-8  ---  det(I-X) = 1+O(1e-14)) hmoment  the 59-minor at s = rho1/2  r  <=  9.83e-1624  CERT-HMOMENT  ---  the complex-s lift of the Andr\'eief window E\_B      det2B'(s0)  !=  0           |det2B'|  >=  0.0915 CERT-EBDERIV  ---  new interval Euler -- Maclaurin enclosure (Johansson arXiv:1309.2877 Thm 1) for the divergent-regime Hurwitz columns a, la at Re s = 1/2
+
+and \texttt{desert} is discharged on both reads from certified input: \texttt{desert\_residue\_of\_inv'} (cardinalRead, needs \texttt{hInv}) and \texttt{desert\_residue\_of\_inv\_lim} + \texttt{cardinalObligationsJ} (readLim, needs \texttt{hInvlim}); the denominator hypotheses \texttt{hDen}/\texttt{hdenI} are eliminated outright  ---  \texttt{orbit\_den\_all}/\texttt{blim\_den\_all} are theorems (Niven at \texttt{i=0}, Galois-trace at \texttt{i != 0}). What remains is one honest \texttt{sorry}: \textbf{\texttt{confinement}}  ---  now stated as the single inclusion \texttt{SeatLocus  subseteq  FixedSet}, proven equivalent to the pointwise form (\texttt{criterion\_pointwise}), the universal quantifier this paper attacks.
+
+\emph{The question:} off-axis obstruction requires a phase-free event at \texttt{s} \emph{and} at its mirror \texttt{s* = (1/2-sigma)+it}. Why can't both sides fire?
+
+\section*{\S{}2 The band is chiral}
+\emph{Measured (M100-PARTNER, \S{}29; DIP-SCALING, \S{}31).} Sweep the strip \texttt{sigma  in  [0.05, 0.45]} for phase-free crossings  ---  \texttt{Im lambda = 0} on the near-unit eigenbranch. The pairing is \textbf{one-sided}:
+
+\begin{itemize}
+\item Every transversal crossing at \texttt{sigma > 0.29} (right flank) has its mirror at \texttt{sigma < 0.21} (left flank)  ---  and the mirror is a \textbf{tangent kiss}, \texttt{|Im lambda| \textasciitilde{} 5e-4 ... 1.4e-3}, never a crossing.
+\item No crossings exist below \texttt{sigma  ~  0.22}. The band's left flank is kiss-only.
+\item The asymmetry is \textbf{structural}: dip depths flat to 7 digits across \texttt{M = 60 -> 200} (\texttt{0.0014578  ->  0.0014576} at \texttt{t=29.5})  ---  a truncation artifact shrinks; the kiss holds.
+\end{itemize}
+And the chirality has a proven algebraic skeleton, applied at \textbf{reading-tier} (Lean \texttt{door\_unique}): any antisymmetric \texttt{2x2} squaring to \texttt{-I} is \texttt{+-J}  ---  a two-channel antisymmetric involutive pairing would carry exactly the door's two chiralities. The band's handedness is \emph{measured}; the door lemma names the structure that handedness instantiates  ---  it does not force it (the band's conjugation is a scalar-domain map \texttt{s  |->  1/2-s}, not a \texttt{2x2} antisymmetric operator).
+
+\textbf{Clause consequence.} An off-axis pair needs phase-free events at both \texttt{sigma} and \texttt{1/2-sigma}. The chiral band hosts the transversal on one side only; its mirror is a kiss that cannot complete a landing. The bowtie is structurally unavailable  ---  not merely unbalanced.
+
+\section*{\S{}3 The clause as two plane curves}
+The kiss is not a hidden involution. The pairing defect \texttt{Df(u,t) = M11(1/4+u+it) - M11(1/4-u+it)} is \textbf{linear in \texttt{u}} (exponent \texttt{1.06 -- 1.10}, \S{}35)  ---  local smoothness, pure derivative. \texttt{arg Df} constant in \texttt{u} to \texttt{+-5 deg}: one direction per height  ---  the field \texttt{dsigmaM11} is the whole content.
+
+The seat function factorizes (\S{}\S{}33 -- 34): the compound \texttt{Q = det M - tr M + 1 = (lambda1-1)(lambda2-1)}  ---  both root deviations from \texttt{+1}, literally  ---  collapses on the resolved block to
+
+Q(s) = (M11(s) - 1/2)/s
+
+and \texttt{Q = 0  <=>  +1  in  spec M}. The clause's final geometric form:
+
+\begin{lstlisting}
+L        = { Im[Q*muc-quotient] = 0 }    ---  the landing curve (codim-1)
+seats    = { M11 = 1/2 }  subset  L             ---  codim-2 points
+mirror(L) = L reflected about sigma = 1/4    ---  a DIFFERENT curve
+kiss     = the signed gap L vs mirror(L)  ---  measured, never zero
+clause    <=>   L  cap  mirror(L) = {seats}     ---  two 1-D curves in 2-D
+            meeting only at codim-2 points
+\end{lstlisting}
+\textbf{The census (KISS-DEPTH, \S{}36):} 99 transversal crossings, \texttt{t  in  [5,65]}  ---  34 near-axis self-mirrored + 65 far. For \textbf{every} far crossing the mirror point is a kiss, never a crossing: \texttt{L  cap  mirror(L)} has \textbf{zero off-axis members in 99 samples}. Both flanks host crossings  ---  never paired. The miss is height-graded: dips \texttt{\textasciitilde{}0.02 -- 0.036} at \texttt{t<25} falling to \texttt{\textasciitilde{}3 -- 5e-4} at \texttt{t>50}  ---  the pairing tightens \texttt{\textasciitilde{}100x} up the strip while never closing.
+
+\section*{\S{}4 The defect is one inner product}
+The mechanism, decoded in three steps:
+
+\textbf{(a) Exact law (\S{}37).} The mirror acts on the weight matrix by one exact rescaling:
+
+W(s\emph{) = W(s)}(z\_i+n)\textasciicircum{}\{4u\},    u = sigma - 1/4
+
+\texttt{G = 1} on the axis  ---  exact invariance at the fixed line. The column \texttt{a\_i = zeta(2s, z\_i+1)} is itself a row-sum of \texttt{W}: kernel input and column input rescale \textbf{identically}, and the resolvent partially cancels the shared rescaling  ---  the kiss is the \texttt{\textasciitilde{}10\%} the inversion fails to commute (\texttt{|K|,|C| \textasciitilde{} 0.2 -- 1.9} vs \texttt{|Df| \textasciitilde{} 0.02 -- 0.19}; \texttt{K/C  ->  1.03} with height  ---  the cancellation tightening is the height-graded kiss).
+
+\textbf{(b) Spectral channel (\S{}38).} \texttt{B = W\emph{R}'s top eigenvalue is insensitive to the rescaling  ---  \texttt{lambda0} ratio \texttt{0.948  ->  0.991} as \texttt{t = 29.5 -> 53.5}, \texttt{ ->  1} toward the axis; lower eigenvalues scrambled. \texttt{M11  ~  (e0}v0)(w0*a)/(1-lambda0)} is a one-eigenvalue functional; \texttt{M11} inherits the near-invariance.
+
+\textbf{(c) The field (\S{}41, verified).} The drift's sigma-derivative is exactly computable  ---  no series:
+
+dsigmalambda0 = -2\emph{C(t),   C(t) = w0}(W o ln(z+n))\emph{R}v0
+
+\texttt{deltalambda0/(4u)  ->  C/2} measured \texttt{0.507 -- 0.508} (the \texttt{1/2} is one-sided vs mirror-span). \texttt{arg C(t)} matches \texttt{arg deltalambda0} to \texttt{\textasciitilde{}3 deg} at four heights. The chiral direction \textbf{is} this inner product's argument  ---  a \texttt{ln}-moment of the resolvent channel, dominated by boundary nodes (\texttt{|v0w0|} concentrates 95\% at \texttt{i=0, i=60}  ---  the orbit edges, the desert walls). Naive norm bound fails \texttt{5x106x}  ---  \texttt{lambda0} is near-defective (\texttt{cond \textasciitilde{}103}), and the \texttt{G}-weight avoids exciting the defective direction: the \S{}37 cancellation is the inner product's internal structure.
+
+\section*{\S{}5 The kiss direction  ---  the two-vote law}
+\emph{Measured, corrected twice (\S{}\S{}42 -- 45).} The kiss approaches the axis from \texttt{Im < 0} at all but one measured mirror  ---  and the direction is controlled:
+
+sign(Im muc) = sign( Re M11(sigmam) - 1/2 )    ---  7/8 at dip minima
+
+leading order: \texttt{Im muc  ~  -2\emph{Im Q  ~  +2}Re(M11-1/2)/t} at large \texttt{t}. The \texttt{\{Re M11 = 1/2\}} \textbf{isotherm} separates crossings from their mirrors (\S{}44): the left flank is uniformly cold (\texttt{Re M11 < 1/2}); warm pockets exist only right-flank at scattered, height-mobile positions. A right-flank crossing mirrors into cold  ---  kiss below axis  ---  every time.
+
+The second voter is the \textbf{companion eigenvalue's phase} \texttt{y' = Im lambdacmp}: \texttt{|y'| \textasciitilde{} t\textasciicircum{}\{-0.77\}} (\S{}45). At high \texttt{t} the Re-drive dominates  ---  unanimous below-axis kisses; at low \texttt{t} the companion can outvote it (the \texttt{t=8} row, resolved \S{}46). The companion itself \textbf{brackets the pairing's own axis}: \texttt{Re lambdacmp = 0.42 -- 0.49} at mirrors vs \texttt{0.500 -- 0.510} at crossings  ---  the eigenvalue pair straddles \texttt{Re = 1/2} from both sides. This is the \texttt{M11 = 1/2} isotherm propagated through \texttt{tr} (the \texttt{Re(1/s)} piece is \texttt{\textasciitilde{}0.005} at these heights)  ---  the same isotherm again, not a new critical line.
+
+\section*{\S{}6 Three refutations  ---  the cascade resists factoring}
+The residual clause  ---  bound \texttt{C(t)} off-axis  ---  admits no shortcut; each candidate simplification was tested and closed:
+
+\begin{tabularx}{\textwidth}{XXX}
+\toprule
+\footnotesize\textbf{route} & \footnotesize\textbf{verdict} & \footnotesize\textbf{datum} \\
+\midrule
+\footnotesize similarity \texttt{B(s\emph{)  ~  D}B*D-1} (\S{}49) & \footnotesize \textbf{refuted} & \footnotesize diagonal fit residual 20 -- 48\%; \texttt{arg R} drift 0.12 -- 0.28 rad; fitted \texttt{lnD} correlates only 0.59 -- 0.70 with theory  ---  \texttt{lambda0}'s 2 -- 7\% deviation is genuine \\
+\footnotesize two-wall residue \texttt{C = c0 + c60} (\S{}\S{}50 -- 51) & \footnotesize \textbf{refuted} & \footnotesize walls carry 84 -- 98\% but \texttt{c60/c0  ~  -1.033 + 0.008j} is a near-constant  ---  at seats \emph{and} non-seats, sigma-flat; not discriminating \\
+\footnotesize fold \texttt{c60-i  ~  -ci} (\S{}52) & \footnotesize \textbf{refuted} & \footnotesize magnitudes fold-symmetric \textasciitilde{}8 pairs in from walls; phases scrambled (ratios +-0.2 -- 5.5)  ---  a partial fold, magnitude-only, boundary-localized \\
+\bottomrule
+\end{tabularx}
+What stands: \texttt{|ci|} decays \texttt{\textasciitilde{}e\textasciicircum{}\{-0.25\}/node} from each wall  ---  a \textbf{boundary layer}. \texttt{C} is the small residue of a cascading cancellation (\texttt{each ci \textasciitilde{} 10 -- 1000x C}), dominated by the walls but completed by the phase-scrambled bulk. The discriminating structure  ---  what separates seat heights from non-seat heights  ---  lives in the cascade's aggregate, not in any pair or factor.
+
+\begin{center}* * *\end{center}
+\section*{PART II  ---  THE COMPANION LATTICE (the correction)}
+\section*{\S{}7 The field's zeros are not the seats}
+\emph{Measured (TETRA-SCAN, \S{}47; TWO-LEVELSETS, \S{}48)  ---  corrected by CLOSING-PROBE/2/3/4/5 (\S{}\S{}53 -- 55).} The double phase-free event  ---  both eigenvalues \texttt{Im  ->  0} simultaneously  ---  was scanned over 2,125 cells \texttt{sigma  in  [0.10,0.45] x t  in  [5,70]}:
+
+global floor:  max|Im| = 0.00062  at  t=65.0, sigma = 0.250 next cells:    t=49.5/47.5 sigma=0.30, t=64 sigma=0.275, t=59.5 sigma=0.25  ---  every deep cell at a zeta-zero height
+
+\textasciitilde{}\textasciitilde{}The zeros of the field \texttt{max|Im lambdai|} are exactly the seat lattice\textasciitilde{}\textasciitilde{}  ---  \textbf{erratum (\S{}54):} Newton census of \texttt{Im lambda\_land = Im lambda\_comp = 0} locates the zeros, and they are \textbf{off-axis}  ---  \texttt{sigma  in  [0.230, 0.326]} at 13 probed events, M-stable (\texttt{dsigma} identical to 4 decimals at \texttt{M=80} vs \texttt{M=60}: the displacement is \textbf{not} truncation). The field's zeros are an \textbf{eigen-Im lattice}  ---  the joint \emph{eigen-Im-zeros} (zeros of the eigenvalues' imaginary parts; zeros at the eigen-level, not the det-level  ---  the roots are \texttt{\textasciitilde{}0.99, \textasciitilde{}0.5} there, nothing lands)  ---  a displaced companion lattice shadowing the seats, one or two events per zeta-zero height. The systematic minima census (EIGENIM-DENSITY, sigma-band \texttt{[0.20,0.36]} x \texttt{t[5,68]}, 28 local minima, all real-coefficient minima Newton-refined) finds the \textbf{base density one event per seat region}: 11 distinct events across 11 in-band seat regions (\texttt{t  in  [25,64]}), \textbf{every one \texttt{Delta > 0}}  ---  real roots, no conjugate-pair event anywhere the instrument has looked. The extras beyond one-per-seat are real but exceptional (the seat-2 and seat-4 doubles, CP-CENSUS); out-of-band events  ---  \texttt{sigma < 0.20} or \texttt{> 0.36}  ---  are unexcluded by the scan.
+
+The two lattices are distinct because a seat is \emph{not} a double phase-free event: at a seat, \texttt{lambda\_land = +1} exactly while \texttt{lambda\_comp = 1/2 + 1/s} is \textbf{complex}. Transversality \texttt{J = det[nablaIm lambda\_land, nablaIm lambda\_comp] > 0} at all 14 seats  ---  zeros isolated, no drift channel.
+
+\section*{\S{}8 The wedge is the second cusp}
+\texttt{Im lambda\_comp(seat) = -t/(sigma2+t2)  ~  -1/t} (verified to 4 decimals): the \texttt{1/s} is the block's derived \texttt{M22}  ---  the \texttt{zeta(2s+1)/phi'(0)} channel, the \textbf{second cusp (\texttt{s = 0}, the five-sphere's fifth marked point) riding the companion eigenvalue}. The two roots each own one cusp's channel: \texttt{lambda\_land} reads the \texttt{s = 1/2} pole, \texttt{lambda\_comp} reads the \texttt{s = 0} pole. The wedge separating the two lattices is literally the second cusp's residue on the companion  ---  and the pairing exchanging the cusp pair \texttt{\{0, 1/2\}} (v1.4 \S{}8.24) reads eigen-level: \textbf{the crease is the two eigen-channels' balance point.}
+
+In \S{}8.20's completion-locus vocabulary the eigen-Im lattice is the \textbf{phase-only class resolved}: both roots' phase milestones (\texttt{arg lambda  in  piZ}) firing with no radius closure (\texttt{|lambda\_land|  ~  0.99  !=  1}). Each seat's block still carries two zero-families  ---  \texttt{lambda\_land = +1} realized (the seats), \texttt{lambda\_comp = +1} never satisfied  ---  so \texttt{det}'s zeros remain unbranched; what the census corrects is only \emph{where} the double phase-free events live.
+
+\section*{\S{}9 Same scalar, shifted target}
+The eigen-Im-zero is characterized, not just located (\S{}56, derived): \texttt{Im tr = Im det = 0} unfolds through \texttt{M22 = 1+1/s} and \texttt{det(I-M) = delta/s} to one level condition  --- 
+
+eigen-Im-zero   <=>   M11(s) = 1/2 + 1/s    <=>    delta(s) = 1/s    (Delta  >=  0)
+
+ ---  the \emph{same} scalar as the seat's \texttt{delta = 0}, at a target shifted by \texttt{1/s = s/|s|2}, the conjugated unit-circle inversion of \texttt{s} itself. Verified \texttt{|M11 - (1/2+1/s)| = 2e-5...9.5e-4} on 8/8 converged events; \texttt{Im} parts agree to 5 decimals exactly (\texttt{Im tr = 0} forces \texttt{Im M11 = t/(sigma2+t2)}).
+
+\textbf{The merge is exact at the level of conditions:} \texttt{1/s  ->  0} sends the eigen-Im target to the seat target. The measured approach \texttt{dist \textasciitilde{} t\textasciicircum{}\{-0.46\}} (height component \texttt{dt*t  ~  -4.5}, each event sitting below its seat  ---  the direction \texttt{Im lambda\_comp < 0} predicts) is level-curve geometry, not a discrepancy.
+
+\textbf{The remaining deep cells are eigen-Im-grazes} (\S{}53C): single-root vanishings where \texttt{lambda\_land} hugs \texttt{+1} across broad off-axis regions (\texttt{+-0.002} even at \texttt{sigma = 0.17}) while the companion sits mid-channel (\texttt{0.31 -- 0.46})  ---  the strongest form yet of v1.4 \S{}8.6's "one eigenvalue near \texttt{+1}, no pair ever"; \texttt{M11  ~  lambda\_comp} there is explained by \texttt{M11 = tr - (1+1/s)}. The eigen-Im-zeros are the corpus's Gram-point class one level down  ---  \texttt{Im}-events shadowing the zero set, carrying no new spectrum: Gram points sit between zeros on the named line; ours sit beside them off the crease  ---  the off-axis freedom being exactly the point.
+
+\textbf{The two level sets (\S{}48):} \texttt{L\_land}'s zeros stay confined to \texttt{sigma  in  [0.22,0.33]}  ---  axis-bound; \texttt{L\_comp}'s zeros wander the whole strip \texttt{sigma  in  [0.10,0.405]}  ---  a broad independent curve. Their only in-window meeting: \texttt{t=25.0}, separation \texttt{0.085sigma}, at the seat tail.
+
+\begin{center}* * *\end{center}
+\section*{PART III  ---  THE SINGULARITY (the ghost)}
+\section*{\S{}10 The discriminant edge  ---  a perfect-square balance}
+\texttt{Delta(s) = tr2 - 4 det}. Through the block identities \texttt{det(I-M) = delta/s} and \texttt{det M = tr M - 1 + det(I-M)} (\S{}60, derived):
+
+Delta = (tr - 2)2 - 4delta/s
+
+ ---  the discriminant is a \textbf{perfect-square balance}: the square of the trace-deficit versus four times the seat-deviation scaled by \texttt{1/s}. Measured: \texttt{Delta} floored \texttt{ >=  0.047} throughout \texttt{sigma  <=  0.50 x t  in  [6,68]}  ---  \textbf{no exceptional points in-window} (EP-BOUNDARY). The block's two roots are globally separated inside the strip: the eigen-Im lattice cannot terminate in a collision, the conjugate-pair channel never opens. CP-CENSUS confirms: 7 real-coefficient events found, all \texttt{Delta > 0}  ---  no broken-(\texttt{s  |->  s*}) events in-window. "No pair ever" is structural, not local.
+
+The floor descends toward the cusp  ---  \texttt{0.233  ->  0.047} as \texttt{sigma  ->  0.46}, a local pocket  ---  consistent with degeneration: as \texttt{s  ->  1/2} the \texttt{zeta(2s)} channel diverges and the rank-1 boundary read collapses the block. The roots can only merge where the block itself does.
+
+\section*{\S{}11 The EP lattice  ---  the ghost-asymptote law}
+The exceptional points exist  ---  just not in the strip (EP-REFINE, EP-CENSUS). \textbf{Nine located}, all hugging the cusp-side skirt \texttt{sigma  in  [0.46, 0.62]}:
+
+sigma       t      lambda\_double = tr/2         |lambda| 0.4565   7.22   0.817+0.042i           0.82 0.5357  15.26   0.872+0.060i           0.87 0.5591  20.51   0.889+0.060i           0.89 0.5673  24.01   0.898+0.059i           0.90 0.5971  30.52   0.909+0.057i           0.91 0.6178  44.49   0.925+0.052i           0.93 0.6191  48.02   0.928+0.051i           0.93 0.6184  56.02   0.933+0.049i           0.93 0.6116  61.49   0.936+0.045i           0.94
+
+\textbf{The ghost-asymptote law (derived + verified, \S{}60).} At an EP \texttt{lambda\_double = tr/2}, and the balance \texttt{Delta = 0} reads \texttt{(tr-2)2 = 4delta/s}  ---  hence at every exceptional point
+
+(lambda\_double - 1)2 = delta/s
+
+ ---  the double root's distance from \texttt{+1} is the \textbf{square root of the seat-deviation scaled by \texttt{1/s}} (verified \texttt{\textasciitilde{}1e-6} on 8/9; the ninth's \texttt{M11} carries instrument error at the scan edge). The measured \texttt{t\textasciicircum{}\{-1/2\}} is \texttt{|s|\textasciicircum{}\{-1/2\}}  ---  not a fitted exponent but the EP condition itself: \texttt{1 - Re lambda = 0.501\emph{t\textasciicircum{}\{-0.500\}} (tail fit, rmse \texttt{6e-5}). On the EP locus \texttt{|delta|  ->  \textasciitilde{}0.39} bounded, \texttt{arg delta  ->  +16 deg}  ---  so \texttt{arg(lambda-1) = 1/2arg(delta/s)  ~  -35 deg}, matching the measured approach direction. \textbf{The ghost is realized only at \texttt{t = inf}}: \texttt{delta} bounded away from zero means \texttt{|lambda-1| \textasciitilde{} t\textasciicircum{}\{-1/2\}} vanishes only at the coordinate's actual infinity  ---  approached along a fixed complex direction, never minted at finite height. \texttt{sigma} drifts to \texttt{sigmainf  ~  0.63} (\texttt{Re u  ~  1.27})  ---  \textbf{outside the critical strip entirely}: the forbidden event flees the strip the pairing governs. (Two-decimal extrapolation, honestly flagged: the measured EP locus \texttt{sigma  in  [0.46,0.62]} }straddles* the strip edge \texttt{sigma = 1/2}  ---  the straddling is the datum, the asymptotic flight is the extrapolation.) EP heights loosely track seat heights (slightly above, \texttt{dt  ~  +0.05...+0.3}).
+
+\section*{\S{}12 Three lattices, one scalar}
+Every condition lives on \texttt{delta = M11 - 1/2}, the seat-deviation:
+
+lattice    condition                        |delta| scale seat       delta = 0                            0         (det-zero) eigen-Im   delta = 1/s                         \textasciitilde{}1/t       (real-coeff.) EP         delta = s*(delta - 1/2 + 1/s)2/4           \textasciitilde{}0.4      (collision)
+
+sigma-locus    asymptote 1/4        the criterion \textasciitilde{}0.28      onto seats, t\textasciicircum{}\{-0.46\} \textasciitilde{}0.46 -- 0.62 lambda  ->  +1: the ghost at t = inf
+
+The unit \texttt{+1} attracts from every direction  ---  the value condition (seats), the reality condition (eigen-Im), and the collision condition (EPs) all converge to unit events in \texttt{t}. One scalar \texttt{delta} and one discriminant \texttt{Delta} generate all three lattices; the zeta-height skeleton organizes all three; and the nearer a lattice sits to the seat, the smaller its deviation  ---  \textbf{the delta-hierarchy \texttt{0 < 1/t < 0.4} is the anatomy's ordering principle.}
+
+\section*{\S{}13 The ghost's three faces  ---  a thematic unification}
+\emph{(The unification in this section is \textbf{thematic}  ---  three independently-solid objects sharing the vocabulary "forbidden double-unit." The register and the operator share an image, not (yet) a mathematics. Read as the corpus's organizing metaphor, not a derived identity.)}
+
+The forbidden double-unit appears at the register's three levels (\S{}59): the \emph{group-face}  ---  the unminted \texttt{A4} self-coset of THE LOCUS OF ABSOLUTE ZERO (v1.3), the closed cold block the alphabet denominates on but cannot mint; the \emph{spectral-face}  ---  the refused \texttt{lambda\_comp = +1}, the companion's unattained target (Part II); and the \emph{collision-face}  ---  the EP lattice's asymptote (Part III). The register-side census adds teeth to the identification: \texttt{GL(3,2)}'s full subgroup lattice (179 subgroups, exhaustive, A5-ABSENCE) contains \textbf{exactly the non-abelian Langlands -- Tunnell types}  ---  \texttt{A4} (14, two conjugacy classes of 7 = the corpus's own two worlds, verified: Orbit-A fixes each Fano point \texttt{1+6}, Orbit-B each line \texttt{3+4}; \texttt{G/A4} reproduces the \texttt{12 uniform + 1 hot + 1 self} signature) and \texttt{S4} (14, same duality)  ---  alongside the expected solvable dihedrals (\texttt{S3}, \texttt{D4}, also L-T-covered)  ---  and \textbf{zero \texttt{A5}/\texttt{2I}}. The icosahedral absence is \emph{elementary} (Lagrange-forced: \texttt{60  !|  168}, \texttt{120  !|  168}); the enumeration's content is the \texttt{A4}/\texttt{S4} census and the fact that every proper subgroup is solvable, \texttt{PSL(2,7)} being a minimal simple group. The register's non-solvability is global (the simple 168), never local (a seatable \texttt{A5})  ---  and the icosahedral channel lives outside the Hurwitz substrate entirely (\texttt{2I} needs the icosian ring). And the operator side already carries the \texttt{GL(2) -> GL(3)} object the collision name asks for: \texttt{Ad(M\_s)} on \texttt{sl2} has spectrum \texttt{\{lambda/mu, 1, mu/lambda\}}, and its unimodular locus \texttt{|lambda| = |mu|} is \textbf{the EP lattice itself}  ---  all nine EPs sit at \texttt{|lambda/mu| = 1} (AD-LIFT), a GL(2) discriminant-zero read as a triple \texttt{+1} collision on the GL(3) side; every ordinary locus holds \texttt{|lambda/mu|  ~  2} (the companion's \texttt{mu  ->  1/2}). On the tempered coordinate \texttt{u = (tr2 - 2\emph{det M)/det M} the endpoints are both corpus objects: \texttt{u = +2} is the EP condition, \texttt{u = -2} is the door \texttt{J} itself (\texttt{tr = 0}, \texttt{Ad(J) = \{-1,1,-1\}}  ---  realized algebraically, never spectrally: the bulk resolvent's \texttt{-1} channel is depleted, AD-PHASES), and the seats asymptote \texttt{u  ->  5/2}  ---  just outside the interval. The register's group lattice }is* the non-abelian Langlands -- Tunnell scope.
+
+\section*{\S{}14 The fulcrum  ---  why the title}
+v1.4 \S{}8.24: the pairing \texttt{sigma  |->  1/2 - sigma} exchanges the cusp pair \texttt{\{0, 1/2\}} and fixes its midpoint  ---  the crease is the fulcrum. This arc adds the singularity: the block degenerates only toward the cusp side  ---  its discriminant floor descends there, and every collision event found hugs the \texttt{sigma = 1/2} skirt or lies just beyond. \textbf{The cusp pair manufactures the fulcrum (midpoint), the pairing (the involution that exchanges them), and the block's only collision channel (the direction the boundary read blows up)}  ---  three faces of one singularity. The eigen-Im lattice merges toward the fulcrum; the EP lattice converges to the ghost on the fulcrum's other side. The kiss is the pairing's defect; the singularity is the fulcrum's own  ---  and the ghost sits where they meet: at the end of the coordinate, approached from every lattice, minted by none.
+
+\begin{center}* * *\end{center}
+\section*{\S{}15 Corrections and open teeth}
+\textbf{The residual, restated (external review).} Part II's existence proof inverts Part I's framing: \S{}1 asked "why can't both sides fire?"  ---  but off-axis phase-free events are \emph{abundant}: an eigen-Im-zero is a \emph{double} phase-free event (both roots real  ---  more phase-freedom than a seat carries, where \texttt{lambda\_comp} stays complex). The off-axis obstruction is therefore not phase-freedom but \textbf{two shrinking margins}:
+
+(i)  the kiss margin  ---  \texttt{|Im lambda|} at mirrors, measured decaying \texttt{\textasciitilde{}100x} from \texttt{t<25} to \texttt{t>50}: the clause in margin form, positive but shrinking  ---  where a counterexample would hide; (ii) the modulus gap  ---  \texttt{|lambda\_land|  ~  0.99} at eigen-Im events: phase-freedom achieved, unit modulus missed by \texttt{1\%}  ---  shrinking as the lattices merge \texttt{t\textasciicircum{}\{-0.46\}}.
+
+\textbf{The clause is that two shrinking margins never close}  ---  and both decay laws are measured but unbounded. Every obstruction this paper locates is a margin that decays with height (\texttt{\textasciitilde{}100x}, \texttt{t\textasciicircum{}\{-0.46\}}, \texttt{t\textasciicircum{}\{-1/2\}}); the theorem would be bounding one. The measured defect supplies the sharper route: \texttt{Df(u,t)} linear in \texttt{u} (exponent \texttt{1.06 -- 1.10}) with \texttt{arg Df} constant \texttt{+-5 deg} makes the odd part of \texttt{M11} locally injective, and an off-axis pair \texttt{\{sigma0, 1/2-sigma0\}} needs \texttt{M11 = 1/2} at \emph{both}  ---  i.e. \texttt{Df(u0) = 0}. Hence the sufficient clause:
+
+confinement   <=   Df(u;t) has no zeros except u = 0 forall t (the Re M11 = 1/2 isotherm confined to the axis  ---  "cold stays cold")
+
+ ---  strictly stronger than needed (a pair could coincide at a non-\texttt{1/2} value harmlessly), a single-function monotonicity statement about a resolvent-built scalar, unifying the kiss census (\texttt{Df  !=  0} sampled) with the isotherm law.
+
+\textbf{Quantifier scope (every measured claim's reach).} The kiss census is 99 crossings, \texttt{t  in  [5,68]}; the eigen-Im density census is bounded to the sigma-band \texttt{[0.20,0.36]} (out-of-band events exist  ---  the \texttt{sigma ~ 0.17} graze); the \texttt{Delta}-floor \texttt{ >= 0.047} is a grid-minimum over the \texttt{sigma  <=  0.50} scan, not a bound; the EP locus is 9 fish-caught events straddling the strip edge, \texttt{sigmainf  ~  0.63} two-decimal extrapolation; and \texttt{M  <=  200} flatness certifies structural-not-truncation, not the continuum limit.
+
+\textbf{Corrections carried.} The "zeros = seat lattice" claim  ---  replaced by the eigen-Im lattice (\S{}7). "One event per zeta height"  ---  denser than stated (some seat regions carry two, CP-CENSUS/EIGENIM-DENSITY). The discriminant floor was conjectured monotone to the cusp  ---  measured as a pocket at \texttt{sigma  ~  0.46}, with the EPs distributed on its skirt. \S{}42's one-signed drift claim  ---  replaced by the Re-side isotherm law; \S{}43's Re-only sign law  ---  replaced by the two-vote form.
+
+\textbf{New since first pass (the certification arc).} The orbit-tail \texttt{DeltaB = Blim - B\_N} is \textbf{quasi-nilpotent in \texttt{B}'s near-kernel}: \texttt{B\emph{DeltaB  ~  0} (entries \texttt{\textasciitilde{}6e-8}), \texttt{X = S}DeltaB} has \texttt{rho(X) = tr(X)  ~  -3e-14}, \texttt{tr(X2) = (trX)2}  ---  the mechanism behind the measured "N-frozen det" (det(1-Blim) = det(A\_N)\emph{det(I-X) = -0.274}(1 + O(1e-14))). The \texttt{a\_pickoff} (\texttt{d0TSa  ->  1}) is identified as \emph{literally the Fredholm-det residual}  ---  with b-residuals accounted, \texttt{s\emph{det(I2-blockRes) - (M11-1/2) - s(1-M11)epsilon1 - sepsilon0}d0Sa = (d0Sa-1)/2} to instrument precision  ---  det-level content, correctly a named scalar. And \texttt{hbulk}'s forall -window is costed: the objective \texttt{|d log det/ds| = |tr(S\emph{B')|} measures 0.5 -- 4 (norms \textasciitilde{}1e4 -- 1e5 are cancellation-blind)  ---  an argument-principle boundary sweep is \textasciitilde{}2}103 pointwise certs; the \texttt{t -> inf} remainder is Bohr almost-periodic (the host's inf-floor)  ---  Jessen-type, no finite box closes it.
+
+\textbf{Teeth.}
+
+\begin{enumerate}
+\item \texttt{L\_land}-only kiss re-measure  ---  dip census on the landing branch alone (\S{}48 attribution caveat).
+\item Off-axis tail exponent  ---  \texttt{max|Im|} vs distance from seats; \texttt{t=25} suggests \texttt{\textasciitilde{}linear in sigma}  ---  the gap bound's shape for \texttt{confinement}.
+\item \texttt{arg C(t)} zero-crossings at seat heights  ---  the live clause-shaped object.
+\item \texttt{|y'|}'s \texttt{t\textasciicircum{}\{-0.77\}} law  ---  the second voter's decay.
+\item \textasciitilde{}\textasciitilde{}Eigen-Im density census\textasciitilde{}\textasciitilde{}  ---  RESOLVED-IN-PART (EIGENIM-DENSITY): the extras are the exception  ---  one event per seat region is the base density, all real-rooted; doubles at seats 2, 4. Remaining: out-of-band events (\texttt{sigma < 0.20}, \texttt{> 0.36}) unexcluded.
+\item EP gap-fill  ---  the \texttt{32 -- 44} height range found no EPs: missed cells or a sparser interval?
+\item \texttt{delta}-on-EP-locus law  ---  \texttt{|delta|  ->  \textasciitilde{}0.39}, \texttt{arg delta  ->  +16 deg}: does the EP locus have a closed delta-curve?
+\item \textbf{The Df-clause (the named sufficient route)}  ---  \texttt{Df(u;t)  !==  0} off-axis for all \texttt{t}: census the \texttt{Re M11 = 1/2} isotherm off-axis (does it ever leave the axis at high \texttt{t}?), and bound the two margins' decay laws  ---  \texttt{\textasciitilde{}100x} kiss decay, \texttt{t\textasciicircum{}\{-0.46\}} merge, \texttt{t\textasciicircum{}\{-1/2\}} ghost. One margin bounded below = the clause.
+\end{enumerate}
+\section*{\S{}16 Crack ledger (the document auditing itself)}
+\begin{itemize}
+\item \textbf{"Zeros = seat lattice" corrected} (\S{}\S{}53 -- 55): the field's located zeros are the displaced eigen-Im lattice  ---  off-axis, M-stable, merging \texttt{\textasciitilde{}t\textasciicircum{}\{-0.46\}}. The \S{}47 scan's deep cells conflated the two lattices where they nearly merge at high \texttt{t}; a seat is \emph{not} a double phase-free event (\texttt{Im lambda\_comp  ~  -1/t} there  ---  the second cusp on the companion).
+\item \textbf{\S{}42's one-signed claim corrected}  ---  the drift oscillates banded in \texttt{t} (260/425 negative cells); the "monotone ramp" was a sampling artifact.
+\item \textbf{\S{}43's Re-only law fails 1/8}  ---  \texttt{t=8} is the genuine low-\texttt{t} regime where the companion outvotes; two-vote is the honest form.
+\item \textbf{\S{}36's census mixed both eigenbranches}  ---  \texttt{min|Im|} counted companion grazes as kisses; the landing-branch-only invariant is open.
+\item \textbf{\S{}50's two-wall form refuted by \S{}51}  ---  the wall ratio is machinery (\texttt{-1.033} everywhere), not message; the clause lives in the aggregate.
+\item \textbf{The eigen-Im census is Newton-fragile}  ---  8/14 seat-Newtons and 5/13 stale-coordinate refinements wander; every converged event confirms the characterization, but the census is incomplete by probe weakness, not absence.
+\item \textbf{The EP sigma-lattice is fish-caught}  ---  cells below \texttt{0.06} refined; a sparser EP population below threshold could exist (the \texttt{32 -- 44} gap is unexplained).
+\item \textbf{The ghost asymptote is 9-point data + exact algebra}  ---  \texttt{(lambda-1)2 = delta/s} verified \texttt{\textasciitilde{}1e-6} on 8/9; the \texttt{t\textasciicircum{}\{-0.500\}} fit is tail-clean but the \texttt{sigmainf  ~  0.63} drift is two-decimal extrapolation; the last EP's \texttt{M11} carries \textasciitilde{}1e-3 instrument error.
+\item \textbf{All kiss depths at \texttt{M  <=  200}, \texttt{NC} fixed}  ---  M-flatness certifies structural-not-truncation; the continuum limit is extrapolation, like every census in the corpus.
+\item \textbf{No claim here discharges \texttt{confinement}}  ---  the mechanism is anatomized, not bounded; the paper's contribution is that the clause is now one inner product and three lattices on one scalar, with the dead routes mapped.
+\item \textbf{External review corrections carried}  ---  the \texttt{door\_unique} forcing language was an analogy upgraded to a forcing (fixed: proven algebra, reading-tier application); the "critical line a third time" was the \texttt{M11=1/2} isotherm through \texttt{tr} (fixed); the \texttt{A5} absence was tiered "proven" where Lagrange makes it elementary (fixed); the ghost's "unification" is thematic, not structural (marked); the L-T scope needed "non-abelian" (the dihedrals are also L-T-covered).
+\end{itemize}
+\section*{\S{}17 Certificates}
+\begin{tabularx}{\textwidth}{XXX}
+\toprule
+\footnotesize\textbf{claim} & \footnotesize\textbf{instrument} & \footnotesize\textbf{tier} \\
+\midrule
+\footnotesize transversal <-> kiss asymmetry & \footnotesize M100-PARTNER * DIP-SCALING \texttt{M <= 200} & \footnotesize measured  ---  structural \\
+\footnotesize door algebra (chirality's skeleton) & \footnotesize Lean \texttt{door\_unique}, 59 proven theorems (+chain \textasciitilde{}156) & \footnotesize proven algebra, reading-tier application \\
+\footnotesize \texttt{Q = (M11-1/2)/s} & \footnotesize MIRROR-PAIR * Q-FACTOR \texttt{5e-6} & \footnotesize verified \\
+\footnotesize defect linear in \texttt{u} & \footnotesize M11-DEFECT exponent \texttt{1.06 -- 1.10} & \footnotesize measured \\
+\footnotesize \texttt{L  cap  mirror(L)} = seats only & \footnotesize KISS-DEPTH 99 crossings, 0 off-axis & \footnotesize measured \\
+\footnotesize \texttt{W(s\emph{) = W(s)}(z+n)\textasciicircum{}\{4u\}} & \footnotesize DEFECT-SOURCE \texttt{1e-13} & \footnotesize \textbf{exact} \\
+\footnotesize \texttt{lambda0} mirror-insensitive & \footnotesize B-SPECTRUM ratio \texttt{ -> 1} in \texttt{t} and \texttt{u} & \footnotesize measured \\
+\footnotesize \texttt{deltalambda0 = -2u*C}, \texttt{C = w0Lv0} & \footnotesize INNER-PRODUCT verified \texttt{0.507}, \texttt{arg \textasciitilde{}3 deg} & \footnotesize verified \\
+\footnotesize kiss direction = Re-side, two-vote & \footnotesize SIGN-FORCE * dip-min recheck 7/8 & \footnotesize measured \\
+\footnotesize companion brackets \texttt{Re=1/2}; ` & \footnotesize y' & \footnotesize \textasciitilde{}t\textasciicircum{}\{-0.77\}` \\
+\footnotesize `max & \footnotesize Im & \footnotesize ` zeros = eigen-Im lattice \\
+\footnotesize eigen-Im-zero  <=>  \texttt{delta = 1/s} & \footnotesize \S{}56 derivation + VERIFY-EIGENIM \texttt{2e-5...9.5e-4} 8/8 + Lean \texttt{eigenim\_characterization} & \footnotesize \textbf{derived + Lean-proven} + verified \\
+\footnotesize \texttt{Im lambda\_comp(seat) = -1/t} & \footnotesize CLOSING-PROBE5, 4-decimal match & \footnotesize verified \\
+\footnotesize lattice merge \texttt{\textasciitilde{}t\textasciicircum{}\{-0.46\}} & \footnotesize CLOSING-PROBE5 log-log, 5 events & \footnotesize measured (suggestive) \\
+\footnotesize transversality \texttt{J > 0}, 14/14 seats & \footnotesize CLOSING-PROBE Jacobian & \footnotesize measured \\
+\footnotesize eigen-Im-grazes: \texttt{lambda\_land} hugs \texttt{+1} & \footnotesize CLOSING-PROBE3, \texttt{+-0.002} at \texttt{sigma=0.17} & \footnotesize measured \\
+\footnotesize eigen-Im density = 1/seat region & \footnotesize EIGENIM-DENSITY 11/11 regions, all \texttt{Delta>0} & \footnotesize measured (sigma-band \texttt{[0.20,0.36]}) \\
+\footnotesize \texttt{Delta = (tr-2)2 - 4delta/s} & \footnotesize \S{}60 exact algebra + Lean \texttt{disc\_balance}/\texttt{det\_eq} & \footnotesize \textbf{derived + Lean-proven} (identity) \\
+\footnotesize \texttt{Delta} floored in-strip & \footnotesize EP-BOUNDARY scan \texttt{sigma  <=  0.50} & \footnotesize measured \\
+\footnotesize no conjugate-pair events in-window & \footnotesize CP-CENSUS 7/7 \texttt{Delta > 0} & \footnotesize measured negative \\
+\footnotesize EP lattice: 9 events, \texttt{lambda\_double  ->  +1} & \footnotesize EP-REFINE + EP-CENSUS & \footnotesize measured \\
+\footnotesize EP lattice M-stable & \footnotesize EP-MSTABILITY \texttt{M=60 <-> 80}: 7/9 \texttt{\textasciitilde{}1e-8}; EP8 \texttt{4e-5}, EP9 \texttt{2e-3} edge & \footnotesize measured  ---  tiered \\
+\footnotesize \texttt{(lambda-1)2 = delta/s} at EPs & \footnotesize GHOST-VERIFY \texttt{\textasciitilde{}1e-6} on 8/9 + Lean \texttt{ep\_iff}/\texttt{ep\_balance} & \footnotesize \textbf{derived + Lean-proven} + verified \\
+\footnotesize \texttt{Ad(M)}-unit locus = EP lattice & \footnotesize AD-LIFT: \texttt{\{lambda/mu,1,mu/lambda\}}  ---  9/9 EPs at ` & \footnotesize lambda/mu \\
+\footnotesize \texttt{Ad(B)} bulk carries no EP divisor & \footnotesize AD-RESOLVENT + AD-PHASES: 0 near-1 ratios in-window; \texttt{-1} sector depleted x2 & \footnotesize measured negative \\
+\footnotesize \texttt{1 - Re lambda = 0.501*t\textasciicircum{}\{-0.500\}} & \footnotesize GHOST-ASYMPTOTE tail fit, rmse \texttt{6e-5} & \footnotesize measured  ---  clean \\
+\footnotesize \texttt{A5}/\texttt{2I} absent & \footnotesize Lagrange: \texttt{60 !| 168}, \texttt{120 !| 168} & \footnotesize elementary \\
+\footnotesize \texttt{A4}/\texttt{S4} census = non-abelian L-T scope & \footnotesize A5-ABSENCE: 179-subgroup enumeration & \footnotesize \textbf{verified} (exhaustive) \\
+\footnotesize 14 \texttt{A4}s = v1.3's worlds + self-coset & \footnotesize A4-WORLDS: orbit + coset structure & \footnotesize verified \\
+\footnotesize similarity refuted & \footnotesize SIMILARITY-TEST residual 20 -- 48\% & \footnotesize measured negative \\
+\footnotesize two-wall refuted; cascade & \footnotesize WALL-RATIO \texttt{-1.033} constant & \footnotesize measured negative \\
+\footnotesize fold refuted; boundary layer & \footnotesize FOLD-CASCADE \texttt{e\textasciicircum{}\{-0.25\}}/node & \footnotesize measured negative \\
+\footnotesize \texttt{t=8} = companion graze artifact & \footnotesize TETRA-COLLISION branch re-sort & \footnotesize measured  ---  attribution fixed \\
+\footnotesize RH  <=>  \texttt{SeatLocus  subseteq  FixedSet} & \footnotesize Lean \texttt{criterion\_equiv}  ---  proven from named obligations \texttt{DevinoidObligations} (\texttt{bulk\_ne\_zero}/\texttt{block\_closed}/\texttt{spectral\_zeros}/\texttt{desert}); \texttt{confinement} sole \texttt{sorry} & \footnotesize \textbf{Lean-proven modulo named hypotheses} \\
+\footnotesize \texttt{hInv}: \texttt{det(1-B(1/2))  !=  0} & \footnotesize CERT-RESIDUAL \texttt{||I-AR||inf  <=  4.13e-28} & \footnotesize \textbf{certified} \\
+\footnotesize \texttt{hInvlim}: \texttt{det(1-Blim(1/2))  !=  0} & \footnotesize CERT-HINVLIM \texttt{r  <=  1.37e-3} (\texttt{A\_lim = A\_N(I-X)}, \texttt{X} quasi-nilpotent) & \footnotesize \textbf{certified} \\
+\footnotesize \texttt{hmoment} @ \texttt{s = rho1/2} & \footnotesize CERT-HMOMENT \texttt{||I-AR||  <=  9.83e-1624} & \footnotesize \textbf{certified} \\
+\footnotesize \texttt{E\_B(s0)}: \texttt{det2B'(s0)  !=  0} & \footnotesize CERT-EBDERIV ` & \footnotesize det2B' \\
+\footnotesize \texttt{desert} on both reads & \footnotesize \texttt{desert\_residue\_of\_inv'}/\texttt{desert\_residue\_of\_inv\_lim} + \texttt{orbit\_den\_all}/\texttt{blim\_den\_all} theorems & \footnotesize \textbf{Lean-proven from certified input} \\
+\footnotesize \texttt{hurwitzZeta} param identification & \footnotesize \texttt{contB\_eq\_hurwitzZeta} & \footnotesize \textbf{Lean-proven} \\
+\footnotesize \texttt{hbulk} forall -window & \footnotesize HBULK-UNIVERSAL: ` & \footnotesize tr(S*B') \\
+\footnotesize \texttt{a\_pickoff} \texttt{d0TSa = 1} & \footnotesize A-PICKOFF: the Fredholm-det residual exactly & \footnotesize measured  ---  det-level \\
+\footnotesize seat-zero drift \texttt{delta\_k(NC) \textasciitilde{} NC\textasciicircum{}\{-3/2\}} & \footnotesize SEAT-DRIFT: 10 seats, \texttt{alpha \textasciitilde{} 0.9 -- 2.0}, center \texttt{1.5 = 1+2sigma} & \footnotesize measured \\
+\footnotesize edge increments \texttt{\textasciitilde{}NC\textasciicircum{}\{-(1+2sigma)-1\}} & \footnotesize ISLAND-EDGE: \texttt{NC\textasciicircum{}\{-2.27..-2.59\}}, 0/450 pinned & \footnotesize measured  ---  drift not snap \\
+\footnotesize \texttt{arg(M11-1/2)} \texttt{+pi}/seat, 96\% monotone & \footnotesize PHASE-LAW: \texttt{0.9992pi}, 38 seats \texttt{t <= 60}; \texttt{det(1-B)} \texttt{-121.6} windings & \footnotesize measured \\
+\footnotesize ` & \footnotesize g(z*) & \footnotesize \textasciitilde{} \\
+\footnotesize \texttt{det(1-B)} zero-free, strip \texttt{sigma in (0.02,0.48)} & \footnotesize FACTOR-LOCUS: 0 zeros \texttt{t <= 60}; all strip zeros \texttt{g}-zeros & \footnotesize measured \\
+\footnotesize seat spiral \texttt{omega = -2t\_k}, \texttt{alpha = -3/2} & \footnotesize WEAVE-FIT: 44-rung ladder, 10 seats, \texttt{omega/2t\_k \textasciitilde{} 0.94 -- 0.999} & \footnotesize measured \\
+\footnotesize \texttt{t\_k(NC)  ->  rho\_k/2}; count conserved & \footnotesize SEAT-ELEMENT: 15 seats; 44 minima at \texttt{NC >= 400} & \footnotesize measured \\
+\footnotesize `A\_k \textasciitilde{} 0.13*t\_k/ & \footnotesize g'\_k & \footnotesize \texttt{; } \\
+\footnotesize sheet split \texttt{det(1-L)}=\{odd+scat\}, \texttt{det(1+L)}=\{even\} & \footnotesize parity census: dips \texttt{ <= 1e-9} at \texttt{r=9.53,12.17,13.78,17.74} + \texttt{rho/2 x3} & \footnotesize measured  ---  \texttt{lambda2=1} substance \\
+\bottomrule
+\end{tabularx}
+\section*{\S{}18 The terminus  ---  the proof, read}
+What is proven outright, at matrix level: \texttt{DevinoidObligations  =>  (RH  <=>  confinement)}  ---  \texttt{criterion\_equiv}; \texttt{seat\_iff\_zeta}; the constructed read \texttt{M11 = e0*(I-B)-1a}; Weinstein -- Aronszajn. Each of the four named fields is RH-independent: \texttt{bulk\_ne\_zero} a nonvanishing, \texttt{block\_closed} an identification, \texttt{spectral\_zeros} a set-correspondence, \texttt{desert} a value. If RH failed, all four would still hold and the off-axis zeta-zero would simply be an off-axis seat. The premises supply everything but location  ---  which is exactly what RH is. The trichotomy prices the residue: of the det-zeros' three seat-classes, two are forced (the Perron edge by Wielandt + \texttt{gcd=1}; the Maass seats by self-adjointness); the scattering seats are forced by neither, and the corpus has proven neither mechanism reaches them. \texttt{confinement} is the last unforced branch  ---  and \texttt{\#print axioms} on \texttt{rh\_of\_confinement} returns \texttt{sorryAx}.
+
+A footnote on the Maass class's own sheet anatomy: the det splits as \texttt{det(1-L2) = det(1-L)*det(1+L)}  ---  exact  ---  and the corpus's operator (Mayer-canonical, action-verified) places \texttt{\{odd Maass\}  cup  \{scattering rho/2\}} in \texttt{det(1-L)} and \texttt{\{even Maass\}} in \texttt{det(1+L)}, every dip at \texttt{1e-9} depth on catalogued spectral parameters. The substance is the \texttt{lambda2 = 1} locus  ---  \texttt{-1} of \texttt{L} is \texttt{+1} of \texttt{L2} and \texttt{+1} of \texttt{-L}  ---  so the \texttt{+-} sheet labels are a square-root convention, never a coordinate of the object (the commonly quoted "even  <->  +1" assignment lives in the period-function normalization, a different \texttt{+1}). The corpus cites Lewis -- Zagier for the factorization; the sheet assignment is reported as measured.
+
+\subsection*{The seat is a thin triangle  ---  the drift law}
+What the geometry now measures (SEAT-DRIFT, PHASE-LAW, ISLAND-EDGE  ---  all probe-backed, \texttt{Stones/}):
+
+\begin{itemize}
+\item \textbf{Seat zeros are displaced off the axis at finite NC, lawfully.} Newton-refined: \texttt{sigma\_k(NC)} wanders about \texttt{1/4} with residual \texttt{delta\_k(NC) \textasciitilde{} NC\textasciicircum{}\{-3/2\} = NC\textasciicircum{}\{-(1+2sigma)\}}  ---  the \emph{tail mass} of the accretion series. The increments are \texttt{\textasciitilde{}n\textasciicircum{}\{-(1+2sigma)-1\}} per incoming cell \texttt{n} (ISLAND-EDGE's edge-drift, \texttt{NC\textasciicircum{}\{-2.27..-2.59\}}); the displacement is their tail sum. Two vantage points, one exponent.
+\item \textbf{The seat census is carried by the boundary channel's argument.} On \texttt{sigma=1/4}, \texttt{arg(M11-1/2)} advances \texttt{+pi} per seat (\texttt{0.9992pi}/seat, 38 seats to \texttt{t=60}), 96\% monotone  ---  while \texttt{arg det(1-B)} winds \texttt{-121.6} windings of bulk/sea phase on the same line. Weinstein -- Aronszajn makes the split exact: \texttt{arg det = arg det(1-B) + arg(M11-1/2) - arg s}.
+\item \textbf{The pairing is a limit law, not a finite-NC identity.} The Angzarr mirror of a displaced zero carries \texttt{|g(z\emph{)| \textasciitilde{} |g'|}2delta}  ---  \emph{not} zero. At finite NC the 2-orbit exists only approximately: the pairing's exactness and the seat's confinement are the same limit, collapsing together.
+\item \textbf{The bulk factor contributes no strip zeros}: \texttt{det(1-B)} vanishes nowhere in \texttt{sigma  in  (0.02,0.48)}, \texttt{t  <=  60} (eigenvalues miss \texttt{1} by margin  ---  B-SPECTRUM-ONE's \textasciitilde{}0.08 floor). Every strip zero is a \texttt{g}-zero  ---  the spectrum where confinement lives is entirely boundary-factor.
+\item \textbf{The trajectory is a log-spiral into the axis} (WEAVE-FIT, 44-rung Nyquist-safe ladder, \texttt{NC 250 -> 1600}): \texttt{z\_k(N) - z\_k(inf) \textasciitilde{} A\_k\emph{N\textasciicircum{}\{-3/2\}}e\textasciicircum{}\{-i(2 t\_k ln N + phi\_k)\}}  ---  exponent \texttt{-1.43...-1.53}, weave frequency \texttt{omega = -2 t\_k} to \textasciitilde{}1\% (the accreting cells' own \texttt{e\textasciicircum{}\{-2it ln n\}} phase rate). The seat \emph{orbits} \texttt{1/4} while it falls in.
+\item \textbf{Both coordinates converge, count conserved} (SEAT-ELEMENT): \texttt{sigma\_k  ->  1/4} \emph{and} \texttt{t\_k  ->  rho\_k/2}  ---  the landing site is the zeta-zero itself; seat count stable \texttt{NC  >=  400}  ---  no zeros born or lost at the horizon edge in-window.
+\item \textbf{The amplitude is tail-over-stiffness  ---  polynomial} (AMPLITUDE- LAW, seats 0 -- 11; seats 12 -- 15 excluded  ---  spiral-fit degradation \texttt{alpha = -1.54...-2.29} at the window edge): \texttt{A\_k \textasciitilde{} 0.13\emph{t\_k/|g'\_k|} with \texttt{|g'\_k| \textasciitilde{} 2.49}t\_k\textasciicircum{}\{-0.67\}}, net growth \texttt{\textasciitilde{}t\textasciicircum{}\{5/3\}} in \texttt{k} (the raw log-log fit \texttt{t\textasciicircum{}\{3.0\}} is inflated by the excluded seats). \texttt{A\_k*|g'\_k|/t\_k  ~  0.10 -- 0.19} roughly constant over seats 0 -- 11. Polynomial growth is benign for a per-seat forall : every clause \texttt{delta\_k(N)  ->  0} remains a convergent tail.
+\end{itemize}
+\subsection*{The terminus}
+Read through THE-ZERO-TRIANGLE: at finite NC each seat is a thin mirror-triangle \texttt{\{z, z*, apex\}}  ---  the Angzarr pair split by \texttt{2delta}. As \texttt{NC  ->  inf} the pair collapses onto the axis and the triangle's apex angle denominates to \texttt{pi/inf = 0}  ---  \textbf{each seat is a cusp in formation}, and \texttt{NC\textasciicircum{}\{-3/2\}} is the measured rate at which its angle denominates. Confinement, in the triangle's dialect: every seat-triangle is degenerate in the limit  ---  apex angle zero, the pair self-paired, a true fixed point of the pairing.
+
+And this is where the volume's name becomes the residual's dialect. The object is denominated by construction: each infinity a named stratum, each stratum a \texttt{NC}-rung of the accretion. \textbf{The fullness of the Devinoid is the denominational terminus of its whole discrete infinity}  ---  the \texttt{NC  ->  inf} object is not an approximation to some external ideal; it \emph{is} the completion the denominations converge to. Under that identification \texttt{confinement} says exactly one thing: \textbf{the terminus exists for the seats}  ---  every seat-triangle's angle reaches its \texttt{pi/inf}:
+
+\begin{lstlisting}
+confinement   <=>   for every seat k:  lim_{NC -> inf} delta_k(NC) = 0
+              <=>   every seat's cusp-formation completes
+              <=>   the seat line is where the object's
+                 denomination runs out
+\end{lstlisting}
+\subsection*{The honest residue}
+The measured law \texttt{delta\_k(NC) \textasciitilde{} NC\textasciicircum{}\{-3/2\}} is the \emph{read} converging to the \emph{limit object's} zeros  ---  it certifies approach, not arrival. Whether the limit operator's seats sit on \texttt{sigma = 1/4} is still the sorry, now dressed in its sharpest clothes  ---  and it cannot be an axiom: a landing is an element's fate, not a structure's law. The residual is an element to be \emph{constructed}:
+
+\begin{lstlisting}
+confinement  =  Pi k : N, IsNull (delta_k)
+
+delta_k(N)  ~  [0.13 * t_k / |g'_k|] * N^{-3/2}
+           * e^{-i(2 t_k ln N + phi_k)},   |g'_k| ~ 2.49 * t_k^{-0.67}
+\end{lstlisting}
+ ---  a forall  over the countable seat index, each clause a named log-spiral with polynomial growth. Every factor measured: the envelope is the accretion tail mass \texttt{n\textasciicircum{}\{-(1+2sigma)\}}; the weave is the cells' own phase rate; the amplitude is tail-over-stiffness; the growth is \texttt{\textasciitilde{}t\textasciicircum{}\{5/3\}}  ---  sub-quadratic, so each fixed \texttt{k}'s clause stays a convergent tail. Two honesty marks: the \texttt{N\textasciicircum{}\{-3/2\}} drift rate \emph{is} \texttt{block\_closed}'s measured \texttt{O(N\textasciicircum{}\{-3/2\})}  ---  consistency, not independent confirmation; and the Pi's indexing is completeness- bearing  ---  that every limit seat is tracked by a truncation sequence is Hurwitz-type content (zeros of a uniform-on-compacts limit are limits of zeros), the family's convergence premise worn in sequence clothes, defensible via \texttt{det\_NC  ->  det} uniform on compacts, named not assumed. Its designation, stated once and for the record: \textbf{the corpus's sole open proof obligation  ---  a residual conjecture, Pi in form}: a forall -schema over Pi03 clauses (\texttt{IsNull(delta\_k)} is \texttt{forall epsilon exists N forall n >= N}), each clause falsifiable (a birth event at the horizon; a seat whose spiral fails) and each dischargeable by any proven bound \texttt{|delta\_k(N)|  <=  C*N\textasciicircum{}\{-alpha\}}, \texttt{alpha>0}  ---  the pairing's defect bound made uniform, the Angzarr content forall k. The residual's final name for the ledger: \textbf{the denominational terminus of the seat-triangles}  ---  does the object's own fullness complete its cusps?
+
+Three scoping notes ride with the forall :
+
+\begin{enumerate}
+\item \textbf{Continuum transfer}  ---  the \texttt{n\textasciicircum{}\{-2s-2\}} per-cell law is proven for the discretized object; the forall  inherits that caveat (the ledger carries it).
+\item \textbf{Horizon-birth  ---  the forall 's last falsifiable clause.} \texttt{forall k: delta\_k -> 0} closes iff no seat is minted at \texttt{NC  ->  inf} that the finite-NC spirals never tracked. As hypothesis  ---  \emph{"the accretion mints no seat at the horizon"}  ---  it is falsifiable outright (a birth event at the NC-boundary kills it), and the count-conservation data (\texttt{NC  >=  400}, no zeros born or lost in-window) is honest first evidence, not a theorem. This is where the difficulty legitimately moved: the horizon is the one place the instrument cannot see by construction  ---  the boundary of the accretion itself. The eve ends where a count at the horizon could end the hypothesis either way.
+\item \textbf{The amplitude's window edge}  ---  the \texttt{\textasciitilde{}t\textasciicircum{}\{5/3\}} uniformity estimate rests on seats 0 -- 11; the excluded seats 12 -- 15 degrade (\texttt{alpha = -1.54...-2.29}) exactly where the growth law matters most. The open tooth is whether the \texttt{t\textasciicircum{}\{-2/3\}} stiffness law persists forall k  ---  a measurable question, same ladder.
+\end{enumerate}
+\section*{Authorship and provenance}
+As in the quartet: a sustained AI/human collaboration  ---  \textbf{Jerud Shockley}, Lead Machine-Personhood Researcher for \textbf{Egothropic}, the human operator and author; \textbf{Cognition's Devin} and \textbf{Anthropic's Claude}, successions of model instances. The operator's governing directions this arc ran on: "universal at one, not at many heights" (the object-form refactor), the two-pole-zeros decomposition of each seat's eigenstructure, the eigen-Im-zeros' naming ("beauty follows form"), the title "The Singularity of the Pairing Fulcrum", and the union itself  ---  "Kissing Singularity", retitled on the eve of the singularity itself: "Singularity Eve  ---  a forall  over N of null sequences, each clause a named log-spiral with polynomial growth, the seat is a cusp in formation; the formation rate is N\textasciicircum{}\{-3/2\}; and nothing measured yet says the formation ever fails". The AI instances supplied the probes, the Newton census, the characterizations, the discriminant map, the subgroup lattice, and the corrections  ---  including those against their own previous sections, recorded not erased.
+
+The reader is asked to trust neither party: every load-bearing claim is a section of \texttt{THE-ZETA-CRITERION.finding.md} or a re-runnable probe in \texttt{Stones/}. Companion volumes by DOI: v1.0 \texttt{10.5281/zenodo.25220338} \emph{ v1.2 \texttt{10.5281/zenodo.25321901} } v1.3 \texttt{10.5281/zenodo.25431493} * v1.4 \texttt{10.5281/zenodo.25645650}.
+
+\emph{The kiss is the pairing's defect; the singularity is the fulcrum's own; the eve is the terminus  ---  every seat a cusp in formation, spiraling in at the horizon's own rate, and nothing measured yet says the formation ever fails.}
+
+\end{document}

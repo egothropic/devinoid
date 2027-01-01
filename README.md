@@ -56,6 +56,24 @@ This lane is polyglot — not Lean-only:
   the seat line closed at `i∞` is the `1/4`-sphere. Foundation
   documents included (OL-1.P hologram theorem, the Point
   Corollary). Published: `10.5281/zenodo.25645650`.
+- **`v1.5/Denominated Infinities/`** — the mechanism volume,
+  *THE SINGULARITY EVE* (née THE KISSING SINGULARITY; 17 pp):
+  the pairing's defect located as one inner product
+  (`δλ₀ = −2u·C`), the companion lattice derived
+  (`eigen-Im-zero ⟺ δ = 1/s̄`), and the EP lattice's
+  ghost-asymptote law (`(λ−1)² = δ/s`) — three lattices on the
+  single scalar `δ = M₁₁ − ½` — plus the eve probes: the
+  residual's final form, `confinement = Π k : ℕ, IsNull(δ_k)`,
+  each seat a log-spiral `A_k·N^{−3/2}·e^{−i·2t_k·ln N}` into
+  the axis (envelope the accretion tail mass, weave the cells'
+  own phase rate, amplitude tail-over-stiffness `~t^{5/3}`
+  polynomial growth), horizon-birth named as the ∀'s last
+  falsifiable clause. Audit surface: `DevinoidCriterion.lean` —
+  **59 proven theorems + the read chain (~156 decls), 1 sorry**
+  (`confinement` — the corpus's sole open proof obligation, a
+  Π-in-form residual conjecture); pointwise det-evaluations
+  interval-certified (`certs/` — CERT-RESIDUAL/HINVLIM/HMOMENT/
+  EBDERIV). Published: `10.5281/zenodo.25774391`.
 - **`stones/`** — the probe corpus (105 files: `*.probe.js`,
   `*.finding.md`, `*.preregistration.md`). Re-run any stone:
   `node stones/THE-QUOTIENT.probe.js` → `6 ok, 0 FAIL`.

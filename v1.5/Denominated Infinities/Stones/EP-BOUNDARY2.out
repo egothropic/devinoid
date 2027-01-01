@@ -1,0 +1,8 @@
+extending scan 5 x 249 toward the cusp line ...
+  σ=0.42  min|Δ|=0.0682 at t=7.25  (nearest CUSPIDAL height: Δt=6.53 vs 6.88)  (108s)
+  σ=0.44  min|Δ|=0.0512 at t=7.25  (nearest CUSPIDAL height: Δt=6.53 vs 6.88)  (216s)
+  σ=0.46  min|Δ|=0.0473 at t=7.25  (nearest CUSPIDAL height: Δt=6.53 vs 6.88)  (325s)
+     *** sub-floor candidate ***
+  σ=0.48  min|Δ|=0.0644 at t=7.25  (nearest CUSPIDAL height: Δt=6.53 vs 6.88)  (432s)
+  σ=0.50  min|Δ|=0.0601 at t=15.25  (nearest seat height: Δt=1.47 vs 1.12)  (538s)
+total 538s

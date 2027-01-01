@@ -1,0 +1,31 @@
+=== TRUE ZEROS near nominal seats (Newton) ===
+   displacement d = sqrt(dσ² + dt²) from (1/4, t_n)
+seat t=14.1347 → zero at σ=0.3258 t=15.3310  dσ=+0.0758 dt=+1.1963  resid=6.58e-09
+seat t=21.0220 → zero at σ=0.3086 t=20.5771  dσ=+0.0586 dt=-0.4449  resid=2.65e-09
+seat t=25.0109 → zero at σ=0.2674 t=25.0257  dσ=+0.0174 dt=+0.0148  resid=2.57e-09
+seat t=30.4249 → zero at σ=0.2355 t=30.5578  dσ=-0.0145 dt=+0.1329  resid=6.65e-09
+seat t=32.9351 → zero at σ=0.3133 t=32.6422  dσ=+0.0633 dt=-0.2929  resid=6.36e-09
+seat t=37.5862 → zero at σ=0.3261 t=37.9229  dσ=+0.0761 dt=+0.3367  resid=6.63e-09
+seat t=40.9187 → zero at σ=0.3086 t=41.5355  dσ=+0.0586 dt=+0.6168  resid=5.08e-09
+seat t=43.3271 → zero at σ=0.3128 t=43.7979  dσ=+0.0628 dt=+0.4708  resid=5.88e-09
+seat t=48.0052 → zero at σ=0.2295 t=48.0655  dσ=-0.0205 dt=+0.0603  resid=4.09e-09
+seat t=49.7738 → zero at σ=0.2776 t=49.5084  dσ=+0.0276 dt=-0.2654  resid=2.30e-10
+/home/astrodomo/Hurwitz_Chess_Club/voodoo_chess_club/CLOSING-PROBE2.probe.py:15: RuntimeWarning: overflow encountered in power
+  W = (nodes[:, None] + ns_[None, :]) ** (-2.0 * s)
+Traceback (most recent call last):
+  File "/home/astrodomo/Hurwitz_Chess_Club/voodoo_chess_club/CLOSING-PROBE2.probe.py", line 52, in <module>
+    if res < 1e-8 and (best is None or abs(sg-0.25)+abs(tg-tn) < best[0]):
+                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/astrodomo/Hurwitz_Chess_Club/voodoo_chess_club/CLOSING-PROBE2.probe.py", line 31, in newton
+    f0 = F(sg, tg)
+  File "/home/astrodomo/Hurwitz_Chess_Club/voodoo_chess_club/CLOSING-PROBE2.probe.py", line 27, in F
+    h, l = pair_ev(sg + 1j*tg); return np.array([h.imag, l.imag])
+           ~~~~~~~^^^^^^^^^^^^
+  File "/home/astrodomo/Hurwitz_Chess_Club/voodoo_chess_club/CLOSING-PROBE2.probe.py", line 21, in pair_ev
+    ev = np.linalg.eigvals(Mm)
+  File "/usr/lib/python3/dist-packages/numpy/linalg/_linalg.py", line 1263, in eigvals
+    _assert_finite(a)
+    ~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3/dist-packages/numpy/linalg/_linalg.py", line 269, in _assert_finite
+    raise LinAlgError("Array must not contain infs or NaNs")
+numpy.linalg.LinAlgError: Array must not contain infs or NaNs

@@ -1,0 +1,41 @@
+=== full-resolvent adjoint margin: min|b_i-b_j| (rel) / min|b_i/b_j -1| / #{ratios<5%} ===
+--- EPs (block degeneracies — does B degenerate too?) ---
+  EP t=  7.221 sg=0.4565: degen-margin=0.0000  Ad-margin=0.1558  near-1=0
+  EP t= 15.263 sg=0.5357: degen-margin=0.0000  Ad-margin=0.3372  near-1=0
+  EP t= 20.507 sg=0.5591: degen-margin=0.0000  Ad-margin=0.1876  near-1=0
+  EP t= 24.009 sg=0.5673: degen-margin=0.0000  Ad-margin=0.3752  near-1=0
+  EP t= 30.520 sg=0.5971: degen-margin=0.0000  Ad-margin=0.2790  near-1=0
+  EP t= 44.492 sg=0.6178: degen-margin=0.0000  Ad-margin=0.2559  near-1=0
+  EP t= 48.022 sg=0.6190: degen-margin=0.0000  Ad-margin=0.1894  near-1=0
+  EP t= 56.019 sg=0.6184: degen-margin=0.0000  Ad-margin=0.1234  near-1=0
+  EP t= 61.492 sg=0.6116: degen-margin=0.0000  Ad-margin=0.0636  near-1=0
+--- seats ---
+  seat t=  7.07: degen-margin=0.0000  Ad-margin=0.5435  near-1=0
+  seat t= 10.51: degen-margin=0.0000  Ad-margin=0.7315  near-1=0
+  seat t= 12.51: degen-margin=0.0000  Ad-margin=0.6718  near-1=0
+  seat t= 15.21: degen-margin=0.0000  Ad-margin=0.5913  near-1=0
+  seat t= 16.47: degen-margin=0.0000  Ad-margin=0.5654  near-1=0
+  seat t= 18.79: degen-margin=0.0000  Ad-margin=0.3443  near-1=0
+  seat t= 20.46: degen-margin=0.0000  Ad-margin=0.3320  near-1=0
+  seat t= 21.66: degen-margin=0.0000  Ad-margin=0.7253  near-1=0
+--- eigen-Im events ---
+  eIm t= 25.026: degen-margin=0.0000  Ad-margin=0.6573  near-1=0
+  eIm t= 41.535: degen-margin=0.0000  Ad-margin=0.1990  near-1=0
+  eIm t= 42.475: degen-margin=0.0000  Ad-margin=0.3687  near-1=0
+  eIm t= 46.324: degen-margin=0.0000  Ad-margin=0.2248  near-1=0
+  eIm t= 47.404: degen-margin=0.0000  Ad-margin=0.1675  near-1=0
+  eIm t= 49.508: degen-margin=0.0000  Ad-margin=0.2821  near-1=0
+--- strip field (generic points for contrast) ---
+smallest degen-margins in-field:
+  sigma=0.700 t= 29.00: degen=0.0000 Ad=0.2310 near-1=0
+  sigma=0.400 t= 50.00: degen=0.0000 Ad=0.2347 near-1=0
+  sigma=0.500 t= 32.00: degen=0.0000 Ad=0.2121 near-1=0
+  sigma=0.650 t= 41.00: degen=0.0000 Ad=0.0788 near-1=0
+  sigma=0.600 t= 38.00: degen=0.0000 Ad=0.3647 near-1=0
+  sigma=0.700 t= 53.00: degen=0.0000 Ad=0.2232 near-1=0
+  sigma=0.600 t= 41.00: degen=0.0000 Ad=0.0741 near-1=0
+  sigma=0.650 t= 53.00: degen=0.0000 Ad=0.1965 near-1=0
+
+field medians: degen=0.0000 Ad=0.2644 near-1=0
+
+verdict questions: (1) are EP Ad-margins the field minima? (2) does the resolvent degenerate at EPs or stay clear?

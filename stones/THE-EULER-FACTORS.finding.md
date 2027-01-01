@@ -18,7 +18,7 @@ det(I−M(z)) = f_48 · f_650 · f_74 · f_37 · f_60² · f_2 · (1−z³)⁴ �
 | F3 pole ladder | `0.4388 < 0.4884 < 0.5676(×2) < 0.6918(×2) < 0.7937 < 1.0(×4)` — all non-Perron poles strictly outside |
 | F4 multiplicities | the two 60-blocks: identical edge/Δ-multiset **and** ρ-curve (<1e-16); the 74- and 37-blocks share one Perron curve — **internal factor duplication** |
 | F5 exact subfactors | four singleton Δ=3 self-loops → `(1−z³)` each; five loopless → `1` — symbolic, not numerical |
-| F6 second pole | `z₂ = 0.48837327`, `\|z₂\|/z* = 1.1130` — the annulus `z* < \|z\| < z₂` is pole-free |
+| F6 second pole | `z₂ = 0.48837327`, `\|z₂\|/z* = 1.1130` — ~~the annulus `z* < \|z\| < z₂` is pole-free~~ **SUPERSEDED — see erratum** |
 
 ## What the factorization reveals
 
@@ -46,3 +46,15 @@ det(I−M(z)) = f_48 · f_650 · f_74 · f_37 · f_60² · f_2 · (1−z³)⁴ �
   internal involution on types; whether it is THE-TWIST's conjugation acting on
   the attractor requires the type contents (not stored in the JSON) — the next
   stone's question.
+
+
+## ERRATUM (recorded, not erased)
+
+F6's "pole-free annulus" claim is **wrong as stated**. It considered only
+block-level poles; f₄₈'s own factorization `−(z−1)·f₅·f₈₆·f₉₆` hides a
+second intra-block pole: `z'' = 0.4605015289` (the f₈₆ root), which sits
+inside the claimed annulus. Caught by the independent residual-rate check
+in `THE-EFFECTIVE-BOUND` (E3, exact BigInt sign change). Correct ladder:
+`z* = 0.4387957933 < z'' = 0.4605015289 < z₂ = 0.48837327`; the true
+continuation disk is `|z| < z''`, and the effective rate is `0.952865`,
+not `0.8984`. F3's ladder remains the correct *block-level* ordering.

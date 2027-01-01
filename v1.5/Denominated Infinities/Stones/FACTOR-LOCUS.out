@@ -1,0 +1,10 @@
+grid 420x260 built [956s]
+
+=== det(1-B): 0 zeros t<=60, NC=400 ===
+on-axis |sig-1/4|<0.01: 0/0
+
+=== g=M11-1/2: 1 zeros t<=60, NC=400 ===
+on-axis |sig-1/4|<0.01: 1/1
+sigma spread: min 0.2552  max 0.2552  mean 0.2552
+
+done [957s]

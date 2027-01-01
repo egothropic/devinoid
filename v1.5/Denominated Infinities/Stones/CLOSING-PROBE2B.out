@@ -1,0 +1,10 @@
+=== TRUE ZEROS near nominal seats (Newton) ===
+   displacement d = sqrt(dσ² + dt²) from (1/4, t_n)
+seat t=48.0052 → zero at σ=0.2295 t=48.0655  dσ=-0.0205 dt=+0.0603  resid=7.15e-09
+seat t=49.7738 → zero at σ=0.2776 t=49.5084  dσ=+0.0276 dt=-0.2654  resid=3.95e-09
+seat t=52.9703 → zero at σ=0.2828 t=52.8253  dσ=+0.0328 dt=-0.1450  resid=9.36e-10
+seat t=56.4462 → zero at σ=0.2498 t=56.0689  dσ=-0.0002 dt=-0.3773  resid=6.57e-09
+seat t=59.3470 → zero at σ=0.2793 t=59.4863  dσ=+0.0293 dt=+0.1393  resid=1.69e-09
+seat t=60.8318 → zero at σ=0.3238 t=60.7643  dσ=+0.0738 dt=-0.0675  resid=8.46e-09
+
+1772s

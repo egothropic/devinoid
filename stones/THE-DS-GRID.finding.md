@@ -67,12 +67,28 @@ index-7 `G`-sets.
 
 ## Honest residuals
 
-- **`σ` unanalyzed.** The involution `(0 1)(2 5)(4 6)` fixing the base
-  partition is measured but its meaning (a diagram automorphism of the
-  pairing? the two `AGL(1,7)` structures?) is unexplained. It is *not* a
-  group element (`PSL(2,7)` involutions are double-transpositions on 7
-  points; `σ` is a triple) and is odd — it is a datum of the pairing, not
-  of the group.
+- **`σ` — folded: it is the polarity's signature.** The involution
+  `(0 1)(2 5)(4 6)` fixing the base partition was measured unexplained;
+  the fold: it *cannot* be a group element — **every** `GL(3,2)`
+  involution on the 7 points has cycle type `2,2,1,1,1` (verified), and
+  `σ`'s type `2,2,2,1` exists in none. The pairing law `m(g·j) =
+  m(j)·g⁻¹` was already anti-equivariant — inversion is the
+  contragredient move (same signature as the kernel module `χ ↦ χ∘A⁻¹`,
+  LIFT-SIGN PH9). The columns are a point-type index-7 `G`-set, the
+  partitions line-type; any identification between them is a
+  **polarity**, not a collineation — `σ` is the datum of the pairing
+  precisely *because* point↔line is the direction the group cannot go.
+  The remaining measured shape: `σ_col = (1 6)(2 5)(3 4)` is the
+  carry-flip `F = (0 7)(1 6)(2 5)(3 4)` **minus its hub pair** — the
+  three non-hub pairs verbatim (the `v ↦ 7−v` complement of the
+  register, restricted off the poles). *Reading:* the asymmetry is the
+  duality's price — the twist is what a polarity costs when it must be
+  expressed inside the group that cannot contain it; the same
+  conjugation/self-duality direction the Object-of-π carries at §13
+  (the Devinoid is the Object of π — its sign layer inherits the
+  duality, and `σ` is the measured signature). *Open remnant:* why the
+  crossing-map twists by this particular polarity — the pairing's
+  canonical choice — is placed, not derived.
 - **Pinning caveat** as in LIFT-SIGN PH7: the `T`-translate statement is
   in the canonical `(t,u)` labeling; the convention-free content is the
   partition/stabilizer pairing (DG5), which needs no affine labels.

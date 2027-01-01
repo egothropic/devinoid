@@ -1,0 +1,64 @@
+=== Ad(M) = {lam/mu, 1, mu/lam} on the three lattices ===
+--- EPs (lambda=mu => ratio should be exactly 1) ---
+  EP t=  7.221: |lam/mu|=1.00036096  arg=  +0.188deg
+  EP t= 15.263: |lam/mu|=1.00295643  arg=  -0.014deg
+  EP t= 20.507: |lam/mu|=1.00107022  arg=  +0.189deg
+  EP t= 24.009: |lam/mu|=1.00301486  arg=  -0.131deg
+  EP t= 30.520: |lam/mu|=1.00257364  arg=  -0.049deg
+  EP t= 44.492: |lam/mu|=1.00047659  arg=  +0.159deg
+  EP t= 48.022: |lam/mu|=1.00111222  arg=  +0.088deg
+  EP t= 56.019: |lam/mu|=1.00342157  arg=  +0.049deg
+  EP t= 61.492: |lam/mu|=1.00180608  arg=  -0.097deg
+--- eigen-Im events (both real; |ratio|=1 needs |lam|=|mu|) ---
+  eIm t= 25.026: lam=+0.9968 mu=+0.5041  |lam/mu|=1.977418  sgn=+1+0j
+  eIm t= 41.535: lam=+0.9988 mu=+0.5019  |lam/mu|=1.990195  sgn=+1-0j
+  eIm t= 42.475: lam=+0.9989 mu=+0.5017  |lam/mu|=1.990813  sgn=+1-0j
+  eIm t= 46.324: lam=+0.9991 mu=+0.5010  |lam/mu|=1.994302  sgn=+1-0j
+  eIm t= 47.404: lam=+0.9991 mu=+0.5015  |lam/mu|=1.992126  sgn=+1-0j
+  eIm t= 49.508: lam=+0.9992 mu=+0.5007  |lam/mu|=1.995720  sgn=+1-0j
+  eIm t= 50.749: lam=+0.9992 mu=+0.5007  |lam/mu|=1.995424  sgn=+1-0j
+  eIm t= 51.944: lam=+0.9993 mu=+0.5014  |lam/mu|=1.993067  sgn=+1-0j
+  eIm t= 57.252: lam=+0.9994 mu=+0.5001  |lam/mu|=1.998390  sgn=+1-0j
+  eIm t= 59.486: lam=+0.9994 mu=+0.4995  |lam/mu|=2.000994  sgn=+1-0j
+  eIm t= 63.850: lam=+0.9993 mu=+0.5201  |lam/mu|=1.921473  sgn=+1-0j
+--- seats (lam_land=+1 => |lam/mu| = 1/|mu_comp| = the modulus gap) ---
+  seat z= 14.135 t=  7.07: |lam/mu|=1/|mu|=1.907064  |mu|=0.524366  arg_mu= -15.64
+  seat z= 21.022 t= 10.51: |lam/mu|=1/|mu|=1.955999  |mu|=0.511248  arg_mu= -10.72
+  seat z= 25.011 t= 12.51: |lam/mu|=1/|mu|=1.968875  |mu|=0.507904  arg_mu=  -9.06
+  seat z= 30.425 t= 15.21: |lam/mu|=1/|mu|=1.978681  |mu|=0.505387  arg_mu=  -7.48
+  seat z= 32.935 t= 16.47: |lam/mu|=1/|mu|=1.981386  |mu|=0.504697  arg_mu=  -6.91
+  seat z= 37.586 t= 18.79: |lam/mu|=1/|mu|=1.985612  |mu|=0.503623  arg_mu=  -6.07
+  seat z= 40.919 t= 20.46: |lam/mu|=1/|mu|=1.988134  |mu|=0.502984  arg_mu=  -5.56
+  seat z= 43.327 t= 21.66: |lam/mu|=1/|mu|=1.989893  |mu|=0.502539  arg_mu=  -5.28
+  seat z= 48.005 t= 24.00: |lam/mu|=1/|mu|=1.991927  |mu|=0.502026  arg_mu=  -4.75
+  seat z= 49.774 t= 24.89: |lam/mu|=1/|mu|=1.992576  |mu|=0.501863  arg_mu=  -4.59
+  seat z= 52.970 t= 26.49: |lam/mu|=1/|mu|=1.992280  |mu|=0.501937  arg_mu=  -4.32
+  seat z= 56.446 t= 28.22: |lam/mu|=1/|mu|=1.993452  |mu|=0.501642  arg_mu=  -4.03
+  seat z= 59.347 t= 29.67: |lam/mu|=1/|mu|=1.993660  |mu|=0.501590  arg_mu=  -3.85
+  seat z= 60.832 t= 30.42: |lam/mu|=1/|mu|=1.994975  |mu|=0.501259  arg_mu=  -3.74
+  seat z= 65.112 t= 32.56: |lam/mu|=1/|mu|=1.995703  |mu|=0.501077  arg_mu=  -3.53
+
+=== adjoint-margin field: ||lam|-|mu|| over the strip ===
+min-margin points (closest to the Ad unit circle |lam|=|mu|):
+  |lam|-|mu| rel=0.1394  sigma=0.650 t= 56.00  lam=+1.110+0.152i mu=+0.963-0.042i
+  |lam|-|mu| rel=0.1758  sigma=0.600 t= 56.00  lam=+1.005+0.034i mu=+0.828-0.035i
+  |lam|-|mu| rel=0.3053  sigma=0.550 t= 56.00  lam=+1.002+0.011i mu=+0.695-0.036i
+  |lam|-|mu| rel=0.3558  sigma=0.700 t= 56.00  lam=+1.417+0.598i mu=+0.990-0.025i
+  |lam|-|mu| rel=0.3822  sigma=0.500 t= 56.00  lam=+1.001+0.005i mu=+0.618-0.030i
+  |lam|-|mu| rel=0.4286  sigma=0.450 t= 56.00  lam=+1.000+0.003i mu=+0.571-0.023i
+  |lam|-|mu| rel=0.4576  sigma=0.400 t= 56.00  lam=+1.000+0.002i mu=+0.542-0.017i
+  |lam|-|mu| rel=0.4618  sigma=0.600 t= 35.00  lam=+0.989-0.007i mu=+0.480+0.231i
+  |lam|-|mu| rel=0.4662  sigma=0.650 t= 35.00  lam=+0.989-0.010i mu=+0.437+0.297i
+  |lam|-|mu| rel=0.4677  sigma=0.550 t= 35.00  lam=+0.990-0.004i mu=+0.498+0.172i
+  |lam|-|mu| rel=0.4762  sigma=0.350 t= 56.00  lam=+1.000+0.001i mu=+0.524-0.013i
+  |lam|-|mu| rel=0.4782  sigma=0.500 t= 35.00  lam=+0.992-0.002i mu=+0.503+0.124i
+
+field: median rel margin 0.5891, min 0.1394, max 0.8459
+
+=== sign-opposite real pairs (lam=-mu route, Im free) ===
+  sigma=0.650 t= 56.00: lam/mu=+1.1432+0.2083j  Im-lam=+0.152 Im-mu=-0.042
+  sigma=0.600 t= 56.00: lam/mu=+1.2099+0.0917j  Im-lam=+0.034 Im-mu=-0.035
+  sigma=0.550 t= 56.00: lam/mu=+1.4366+0.0897j  Im-lam=+0.011 Im-mu=-0.036
+  sigma=0.700 t= 56.00: lam/mu=+1.4146+0.6392j  Im-lam=+0.598 Im-mu=-0.025
+  sigma=0.500 t= 56.00: lam/mu=+1.6162+0.0874j  Im-lam=+0.005 Im-mu=-0.030
+  sigma=0.450 t= 56.00: lam/mu=+1.7485+0.0758j  Im-lam=+0.003 Im-mu=-0.023

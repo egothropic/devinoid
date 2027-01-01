@@ -1,0 +1,47 @@
+=== power-law fits, all 9 EPs ===
+1 - Re lambda_double               ~ 0.488 t^(-0.493)   rmse=5.15e-04
+|1 - lambda_double|                ~ 0.426 t^(-0.407)   rmse=1.33e-03
+
+=== tail-only fits (t>24, monotone zone) ===
+1 - Re lambda_double (tail)        ~ 0.501 t^(-0.500)   rmse=6.08e-05
+Im lambda_double   (tail)          ~ 0.141 t^(-0.268)   rmse=1.02e-03
+|1 - lambda|       (tail)          ~ 0.467 t^(-0.431)   rmse=5.52e-04
+
+=== approach direction: arg(1 - lambda), Im/(1-Re) ===
+  t=   7.22  sigma=0.4565  arg=-12.93 deg   Im/(1-Re)=0.230
+  t=  15.26  sigma=0.5357  arg=-25.21 deg   Im/(1-Re)=0.471
+  t=  20.51  sigma=0.5591  arg=-28.52 deg   Im/(1-Re)=0.543
+  t=  24.01  sigma=0.5673  arg=-30.08 deg   Im/(1-Re)=0.579
+  t=  30.52  sigma=0.5971  arg=-32.10 deg   Im/(1-Re)=0.627
+  t=  44.49  sigma=0.6178  arg=-34.66 deg   Im/(1-Re)=0.691
+  t=  48.02  sigma=0.6190  arg=-35.15 deg   Im/(1-Re)=0.704
+  t=  56.02  sigma=0.6184  arg=-35.96 deg   Im/(1-Re)=0.725
+  t=  61.49  sigma=0.6116  arg=-35.26 deg   Im/(1-Re)=0.707
+
+=== sigma drift: extrapolate sigma_inf ===
+sigma ~ s_inf - c/t          -> sigma_inf = 0.6375  (c=-1.372)
+sigma ~ s_inf - c/sqrt(t)    -> sigma_inf = 0.7122  (c=-0.686)
+sigma range: [0.4565, 0.6190]  last-two dip: 0.6116
+
+=== EP-vs-seat pairing (seat heights = Im rho/2) ===
+  EP t=   7.22  nearest seat= 7.067 (rho_1)  dt=+0.154  dt*t=+1.11
+  EP t=  15.26  nearest seat=15.212 (rho_4)  dt=+0.051  dt*t=+0.77
+  EP t=  20.51  nearest seat=20.459 (rho_7)  dt=+0.048  dt*t=+0.99
+  EP t=  24.01  nearest seat=24.002 (rho_9)  dt=+0.007  dt*t=+0.17
+  EP t=  30.52  nearest seat=30.416 (rho_14)  dt=+0.104  dt*t=+3.17
+  EP t=  44.49  nearest seat=44.402 (rho_25)  dt=+0.090  dt*t=+4.02
+  EP t=  48.02  nearest seat=47.935 (rho_28)  dt=+0.087  dt*t=+4.19
+  EP t=  56.02  nearest seat=56.251 (rho_35)  dt=-0.232  dt*t=-12.99
+  EP t=  61.49  nearest seat=61.168 (rho_40)  dt=+0.324  dt*t=+19.94
+
+=== DERIVED: (lambda-1)^2 = delta/s  and  Delta = (tr-2)^2 - 4 delta/s ===
+arg(1 - lambda_double) drift: -13 -> -35 deg (settling ~-35)
+=> arg(delta/s) ~ -70 deg; arg s ~ +86 deg => arg(delta) ~ +16 deg
+=> |delta|^{1/2} cos(17.5 deg) = 0.5  =>  delta ~ 0.37 on the EP locus
+
+GHOST-ASYMPTOTE LAW (derived):
+  EP  <=>  (tr - 2)^2 = 4 delta/s   — a perfect-square balance
+  at EP: (lambda_double - 1)^2 = delta/s
+  => |1 - lambda| ~ |delta|^{1/2} t^{-1/2}; the t^{-1/2} is |s|^{-1/2}
+  measured: 1 - Re lambda = 0.501 t^{-0.500}  (tail, rmse 6e-5)
+  ghost = the delta/s -> 0 + tr -> 2 compatible limit: approached, never realized

@@ -1,0 +1,9 @@
+nodes: min nonzero z = 1.713375e-04   (z_0 = 0.0)
+N=  500  min |y - z_j| = 2.935151e-08   at i=60, n=1 (y=9.998287e-01, nearest node gap)
+N= 1000  min |y - z_j| = 1.379909e-08   at i=19, n=648 (y=1.541347e-03, nearest node gap)
+N= 2000  min |y - z_j| = 1.379909e-08   at i=19, n=648 (y=1.541347e-03, nearest node gap)
+N= 4000  min |y - z_j| = 1.379909e-08   at i=19, n=648 (y=1.541347e-03, nearest node gap)
+
+per-n worst min-sep: n=1: 2.935e-08  n=10: 2.974e-03  n=100: 1.528e-03  n=1000: 5.413e-04  n=4000: 7.860e-05
+global min = 1.379909e-08  → hDen holds with margin; closest pair j*=59
+min-sep at n=4000 vs n=1: ratio 2.678e+03 (expect ~1/n decay as y→0 → z_60=1.713e-04 approach)

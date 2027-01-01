@@ -1,0 +1,28 @@
+grid scan, N=2000 — log|det(I−B)| minima over the window
+  σ=0.05: min log|det| =    0.286 at t=2
+  σ=0.10: min log|det| =    0.286 at t=2
+  σ=0.15: min log|det| =    0.286 at t=2
+  σ=0.20: min log|det| =    0.287 at t=2
+  σ=0.25: min log|det| =    0.288 at t=2
+  σ=0.30: min log|det| =    0.289 at t=2
+  σ=0.35: min log|det| =    0.291 at t=2
+  σ=0.40: min log|det| =    0.294 at t=2
+  σ=0.45: min log|det| =    0.296 at t=2
+window min: log|det| = 0.286 at s = (0.1+2j)
+
+N-refinement at the window-min point and at a halved ζ-zero:
+  s=(0.1+2j), N=500: |det| = 1.330584e+00  log|det| = 0.2856
+  s=(0.1+2j), N=1000: |det| = 1.330584e+00  log|det| = 0.2856
+  s=(0.1+2j), N=2000: |det| = 1.330584e+00  log|det| = 0.2856
+  s=(0.1+2j), N=4000: |det| = 1.330584e+00  log|det| = 0.2856
+  s=(0.25+14.134725j), N=500: |det| = 4.924013e+01  log|det| = 3.8967
+  s=(0.25+14.134725j), N=1000: |det| = 4.924013e+01  log|det| = 3.8967
+  s=(0.25+14.134725j), N=2000: |det| = 4.924013e+01  log|det| = 3.8967
+  s=(0.25+14.134725j), N=4000: |det| = 4.924013e+01  log|det| = 3.8967
+
+near-axis and near-desert probes:
+  s=(0.01+10j): log|det| = 3.9723
+  s=(0.49+10j): log|det| = 2.7292
+  s=(0.25+0.5j): log|det| = -1.1859
+  s=(0.499+30j): log|det| = 4.2888
+done

@@ -1,0 +1,6 @@
+  EP at σ=0.45650 t=7.22126 resid=1.7e-08 : double root λ=0.8171+0.0420i (eigvals 0.8170+0.042i, 0.8171+0.042i)
+  from (0.46,6.50): no convergence (resid 1.0e+00, ended -0.460,6.809)
+  EP at σ=0.45650 t=7.22126 resid=2.0e-08 : double root λ=0.8171+0.0420i (eigvals 0.8171+0.042i, 0.8170+0.042i)
+  from (0.46,8.00): no convergence (resid 1.0e+00, ended -0.889,7.264)
+  EP at σ=0.45650 t=7.22126 resid=2.6e-08 : double root λ=0.8171+0.0420i (eigvals 0.8171+0.042i, 0.8170+0.042i)
+  EP at σ=0.53574 t=15.26264 resid=1.6e-08 : double root λ=0.8721+0.0602i (eigvals 0.8721+0.060i, 0.8721+0.060i)
