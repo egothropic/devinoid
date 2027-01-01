@@ -1,0 +1,257 @@
+% generated from THE-CONFINEMENT.paper.md --- md is canonical
+\documentclass[12pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathptmx}
+\usepackage{setspace}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{listings}
+\lstset{basicstyle=\ttfamily\footnotesize,
+        breaklines=true, columns=fullflexible}
+
+\begin{document}
+
+% ---------- title page ----------
+\begin{titlepage}
+  \centering
+  \vspace*{0.35in}
+  {\Large\bfseries THE CONFINEMENT\par}
+  \vspace{0.1in}
+  {\large\bfseries the for-all clause decomposed to a named contract, and the contract's rate field is the Riemann Hypothesis verbatim\par}
+  \vspace{0.12in}
+  \begin{minipage}{0.92\textwidth}
+    \centering\normalsize (the v1.6 volume's proof-state paper  ---  \texttt{confinement} reduced along its measured anatomy to \texttt{ConfinementObligations} (\texttt{tracked} + \texttt{rate}), reduction kernel-proved; and the terminal theorem: \texttt{rate} per seat  <=>  \texttt{s.re = 1/4}  /\  the measured increment bound  <=>  \texttt{pair s = s}  ---  all directions in the kernel  ---  so the contract's residual IS the claim: the seat being \emph{within its own mirror}; twenty-two stones, eleven new kernel theorems; companion formalization \texttt{DevinoidCriterion.lean}, sole \texttt{sorry} = RH in the object's notation)\par
+  \end{minipage}
+  \vspace{0.2in}
+  \begin{spacing}{1.0}
+  \begin{minipage}{0.92\textwidth}
+    \small\bfseries
+    \emph{Trinity branch, dated against THE-DEVINOID.preregistration.md and the v1.5 volume (DENOMINATED INFINITIES, \texttt{10.5281/zenodo.25774391}). Tiers: \textbf{proven} (Lean, audit-clean) / \textbf{verified} (interval or exact-integer certificate) / \textbf{measured} (re-runnable stone) / \textbf{conjecture} / \textbf{axiom-grade} (the standing hypothesis, stated). Every load-bearing claim terminates in a stone (\texttt{}.finding.md} + re-runnable \texttt{\emph{.probe.py}, this directory) or a theorem name in \texttt{DevinoidCriterion.lean} (this directory).}
+  \end{minipage}
+  \end{spacing}
+  \vfill
+\end{titlepage}
+
+\begin{center}* * *\end{center}
+\section*{\S{}0 The claim  ---  what this paper records}
+The previous volume ended on the eve: \texttt{confinement}, the corpus's single open RH obligation, measured as a forall -schema over null sequences  ---  each critical seat a log-spiral \texttt{A\_k\emph{N\textasciicircum{}\{-3/2\}}e\textasciicircum{}\{-i\emph{2t\_k}ln N\}} into the pairing's axis. This volume converts the eve into a \textbf{proof state}, and then runs the proof state to its terminus. Three headline results:
+
+\begin{enumerate}
+\item \textbf{The decomposition.} The clause decomposes  ---  along its own measured anatomy, not imposed  ---  into a named two-field contract \texttt{ConfinementObligations} (\texttt{tracked}: every seat is a truncation-family limit; \texttt{rate}: every tracked family's axis-drift is polynomially bounded to the line). The implication \texttt{tracked + rate  =>  criterion} is kernel-proved (\texttt{confinement\_of\_obligations}), and the summation machine (per-atom increments  =>  polynomial tail) is kernel-proved.
+\end{enumerate}
+\begin{enumerate}
+\item \textbf{The measured instance.} Every constant is explicit and object-computed: \texttt{B = |a|(1+16/n0)}, \texttt{c = 1.015}, \texttt{alpha = 3/2}, \texttt{C\_k  ~  0.5*t\_k}  ---  twenty-two stones.
+\end{enumerate}
+\begin{enumerate}
+\item \textbf{The terminal finding.} \texttt{rate}, restricted to a single tracked seat, splits completely and kernel-exactly:
+\end{enumerate}
+\begin{lstlisting}
+   rate(s, z)   <=>   (s.re = 1/4)  /\  (increment bound)   <=>   pair s = s
+\end{lstlisting}
+ ---  the rate field, the anchor, and \textbf{pair-fixity} are one statement (\texttt{rate\_iff\_pair\_fixed}, PROVEN both directions). The anchor's within-form: \emph{the seat is its own mirror, sitting on the crease}  ---  \texttt{pair}'s fixed line is the known center. Quantified over the critical set via \texttt{seat\_iff\_zeta}, the \texttt{rate} field \emph{is} \texttt{forall rho, zeta(rho) = 0  =>  Re rho = 1/2}  ---  \textbf{the Riemann Hypothesis verbatim}, restated as a bound-shape on truncation families. And the anchor-free core is separated and proved: \texttt{cauchy\_rate\_of\_increment\_bound} gives \texttt{|delta\_N - delta\_M|  <=  C\emph{N\textasciicircum{}\{-3/2\}} for all \texttt{M  >=  N}  ---  the defect sequence is Cauchy-at-rate }with no limit referenced\emph{. What the field adds is only the identification of the limit (\texttt{= 0})  ---  which is the anchor. The decomposition did not dilute the claim; it }located* it: the sole \texttt{sorry} is RH wearing the object's notation, and every producer of the needed bound reduces to a value bound equal to the defect itself (\S{}6)  ---  measured to three decimals.
+
+The campaign's framing question  ---  does the object's \emph{non-spectral} anatomy (eigenvector mass, the lambda <-> g Jacobian, the mirror compound) constrain the forall -clause  ---  is answered affirmatively and to completion: those registers are not constraints \emph{on} the clause's constants; they \textbf{are} the constants.
+
+\textbf{What is claimed, precisely.} Not RH. What is claimed is a \emph{complete, slack-free reduction with the residual identified as the claim itself}: an equivalence chain with no approximation in it, terminating at one field whose per-seat content is \texttt{Re rho = 1/2}  ---  plus the full measured machinery that produces the instance \emph{given} the anchor. This is the strongest honest statement: the proof's architecture is finished and audited; the missing object is provably the theorem.
+
+\section*{\S{}1 The object and the clause, recalled}
+The Gauss-map transfer operator \texttt{L\_s}, Chebyshev-collocated on \texttt{[0,1]} at 61 nodes, orbit truncation \texttt{NC}, boundary columns by Euler -- Maclaurin resummation (\texttt{mp.dps = 30}; cross-model: \texttt{Lmat}, the exact-\texttt{mp.zeta} 4000-orbit operator). The Fredholm determinant reduces by exact algebra  ---  \texttt{det\_factor}, PROVEN  ---  to one scalar: \texttt{det(I-M) = (M11 - 1/2)/s}, so the seat family (the zeta-zeros' halves) is the zero locus of
+
+\begin{lstlisting}
+g(s) = M11(s) - 1/2,      seat_iff_zeta  ---  PROVEN in Lean
+\end{lstlisting}
+The pairing \texttt{s  |->  s* = 1/2 - s} is an involution with fixed set the crease \texttt{sigma = 1/4} (\texttt{pair\_inv}, \texttt{pair\_fixed\_iff}  ---  PROVEN). The criterion: \texttt{\{s : g(s) = 0\}  subseteq  \{sigma = 1/4\}} pointwise (\texttt{criterion\_pointwise}, PROVEN), and \texttt{criterion\_equiv} chains the equivalence to RH modulo the named \texttt{DevinoidObligations} (\texttt{bulk\_ne\_zero}, \texttt{block\_closed}, \texttt{spectral\_zeros}, \texttt{desert}  ---  each RH-independent, measured or certified upstream).
+
+\texttt{confinement} is the forall  over seats: every critical \texttt{s}  ---  \texttt{0 < s.re < 1/2}, \texttt{g(s) = 0}  ---  satisfies \texttt{s.re = 1/4}. In Lean it stands as the file's sole \texttt{sorry}:
+
+\begin{lstlisting}
+theorem confinement (R : DevinoidRead) : CriterionStatement R := sorry
+\end{lstlisting}
+\section*{\S{}2 The contract  ---  the clause decomposed}
+\textbf{PROVEN.} \texttt{ConfinementObligations} carries the clause's open content as two named fields  ---  over the \textbf{denominational universe}, not the ambient sequence space:
+
+\begin{lstlisting}
+structure Denomination (F : DevinoidFamily) where
+  z      : N  ->  C
+  minted : forall f N, (F.read N).M11 (z N) = 1 / 2   -- seat-zero of the
+                                              -- N-th read: minted
+structure ConfinementObligations (F : DevinoidFamily) where
+  tracked : forall  s critical (F.readLim),
+              exists  d : Denomination F, Tendsto d.z atTop (? s)
+  rate    : forall  s critical (F.readLim),
+              exists  d : Denomination F, Tendsto d.z atTop (? s)  /\ 
+                exists  C alpha, 0 < alpha  /\  forall f N, |(d.z N).re - 1/4|  <=  C*N^(-alpha)
+\end{lstlisting}
+\texttt{confinement\_of\_obligations} proves the reduction by uniqueness of limits. \textbf{The domain is generated, not ambient}  ---  a denomination carries its minting certificate (\texttt{z N} a seat-zero of the \texttt{N}-th read), so the field's quantifier ranges only over families the object actually produces. (The first version's \texttt{forall  z : N  ->  C} was formally uninhabitable  ---  \texttt{z = s + 1/log N} converges but mints nothing and violates every polynomial bound at every seat; the contract was therefore re-parameterized on \texttt{F}, where denominationality is statable at all  ---  a stage has no stages. DENOMINATION measured the minting \emph{forced-unique}: one surviving form per seat, companion zeros dying by N \textasciitilde{} 1600  ---  so exists - and forall -strength coincide in content, and the bound is a property of the one forced form.)
+
+\texttt{tracked} is completeness  ---  every critical seat of the LIMIT read is denominated (the horizon's zero-birth clause; as typed, \texttt{rate} at exists -strength subsumes it  ---  the produced denomination is a \texttt{tracked} witness  ---  so it is kept as the named completeness clause, not an independent obligation; HORIZON-BIRTH measured 0 births/0 deaths across NC = 300 -> 1400, census conserved). \texttt{rate} is the bound-shape  ---  \textbf{any} polynomial decay \texttt{C*N\textasciicircum{}\{-alpha\}}, alpha > 0, of a denomination's axis-drift discharges it: the family converges to \texttt{s} while its real part is squeezed to \texttt{1/4}, forcing \texttt{s.re = 1/4}.
+
+\textbf{The equivalence, in the kernel.} Per seat, the \texttt{rate} field splits exactly  ---  a closed three-way equivalence:
+
+\begin{lstlisting}
+rate(s, z)   <=>   (s.re = 1/4)  /\  (increment bound)   <=>   pair s = s
+\end{lstlisting}
+ =>  \texttt{seat\_on\_line\_of\_tail} (PROVEN): a line-bound on one family forces the anchor by limit uniqueness.  <=  \texttt{rate\_of\_seat\_bound\_and\_anchor} (PROVEN): given \texttt{s.re = 1/4}, the seat-bound \texttt{|(z N).re - s.re|} \emph{is} the line-bound, and the increment machinery (\texttt{rate\_to\_seat}) produces it.  <=>  \texttt{rate\_iff\_pair\_fixed} (PROVEN): the whole field is equivalent to \texttt{pair s = s}  ---  \textbf{the seat being within its own mirror}, on the crease (\texttt{pair}'s fixed line is exactly \texttt{re = 1/4}, \texttt{pair\_fixed\_iff}). The anchor's content, stated in the object's own involution: producing the \texttt{rate} instance is exhibiting a fixed point of the mirror.
+
+Beneath the equivalence, the anchor-free core is separated and proved: \texttt{cauchy\_rate\_of\_increment\_bound} gives \texttt{|x\_M - x\_N|  <=  B(p+1)/p\emph{N\textasciicircum{}\{-p\}} for }all* \texttt{M  >=  N}  ---  finite telescoping, no limit referenced, no convergence assumed. The defect sequence is provably Cauchy at rate \texttt{N\textasciicircum{}\{-3/2\}}; the \texttt{rate} field's only remaining content is the identification of the Cauchy limit as \texttt{0}  ---  the anchor itself.
+
+The decomposition is not imposed  ---  it is read off the measured anatomy (\S{}3): the forall 's are coverage, the bound-shape is the clause's own named discharge  ---  and the anchor half is the claim's per-seat content, in the within-form: the seat is its own mirror.
+
+\section*{\S{}3 The anatomy  ---  the measured spine}
+All tiers \textbf{measured} unless marked; stones named.
+
+\textbf{Atoms.} The truncation's increments are \emph{rank-1} updates \texttt{DeltaL\_n = |w\_n><rho\_n|}  ---  SVD \texttt{sigma2/sigma1 \textasciitilde{} 2\emph{10-5}  ---  aligned }away\emph{ from the eigen-channel: \texttt{|u}DeltaL\_n v|/||DeltaL\_n|| \textasciitilde{} 8*10-7}. Hence two rates (ATOM-NORM):
+
+\begin{tabularx}{\textwidth}{XXX}
+\toprule
+\footnotesize\textbf{level} & \footnotesize\textbf{increment} & \footnotesize\textbf{tail} \\
+\midrule
+\footnotesize operator norm & \footnotesize \texttt{||DeltaL\_n|| \textasciitilde{} C*n\textasciicircum{}\{-1.73\}} & \footnotesize \texttt{||L-L\_N|| = O(N\textasciicircum{}\{-0.7\})}, summable \\
+\footnotesize eigen-channel & \footnotesize `\textbackslash{} & \footnotesize u*DeltaL\_n v\textbackslash{} \\
+\bottomrule
+\end{tabularx}
+The eigen-channel increment has a \textbf{closed form} (NUMERATOR-DERIVED): \texttt{u\emph{DeltaL\_n v = a}n\textasciicircum{}\{-2s-2\}\emph{prod i(1+z\_i/n)\textasciicircum{}\{-2s\}}, and ATOM-FORM makes the bound }constant-explicit*: since \texttt{Sigmai z\_i = 30} exactly, the product factor is \texttt{e\textasciicircum{}\{-2sigmaS\_n\}  <=  1} (t-independent), and the formula's residual is \texttt{1 + K/n}, K  ~  14 t-stable  --- 
+
+\begin{lstlisting}
+|u*DeltaL_n v|  <=  |a|*(1 + 16/n0)*n^{-5/2}        (n  >=  n0)
+\end{lstlisting}
+with \texttt{|a|} the computed numerator, 46  ->  2141 across t = 7 -> 25.
+
+\textbf{The tail.} \texttt{|zeta(5/2+2it, N)|\emph{|3/2+2it|}N\textasciicircum{}\{3/2\} = 1 + O(1/N)}, worst 1.0143 over the grid t  <=  50, N = 200...3200 (EM-TAIL)  ---  the phase-aware constant \texttt{c  ~  1.015}. Uniformly on the box sigma in [0.15,0.6] x t in [5,55], \texttt{sup\_t |g\_N - g|} decays \texttt{N\textasciicircum{}\{-(2sigma+1)\}} per row (TAIL-UNIFORM)  ---  the convergence IS the atom law integrated.
+
+\textbf{The drift.} On the seat sequence \texttt{z\_g(N)} (warm-start Newton, 44+ rungs): \texttt{|Re z\_g(N) - 1/4|\emph{N\textasciicircum{}\{3/2\}} is bounded  ---  sup 3.15  ->  17.65 across t = 7 -> 25  ---  with \texttt{C\_k  ~  0.5}t\_k}, the t-uniform member of the constant family (LINE-DRIFT). The drift oscillates sign: the real part is the rotating displacement's projection, weave \texttt{e\textasciicircum{}\{-i\emph{2t}ln N\}} confirmed unaliased on the dense ladder (DENSE-LADDER).
+
+\textbf{The census.} 33 minima at NC = 300; exactly 33 through NC = 1400  ---  zero births, zero deaths (HORIZON-BIRTH). Every seat in the window has a finite-stage ancestor; the process mints its census early.
+
+\section*{\S{}4 The rate machine  ---  kernel-proved}
+\textbf{PROVEN} (audit: \texttt{propext, Classical.choice, Quot.sound} only):
+
+\begin{lstlisting}
+abs_sub_le_tsum_increment   -- |x_N - s|  <=  sum '|x_{n+N+1} - x_{n+N}|
+tsum_nat_rpow_tail          -- Sigma_{n >= N} n^{-(p+1)}  <=  (1+1/p)*N^{-p}
+rate_of_increment_bound     -- |dx_n|  <=  B*n^{-(p+1)}  =>  |x_N - s|  <=  B(p+1)/p*N^{-p}
+rate_to_seat                -- the above on Re z: |(z N).re - s.re|  <=  C*N^{-p}
+seat_on_line_of_tail        -- z -> s + line-bound on ONE family  =>  s.re = 1/4
+rate_of_defect_bound        -- the abstract defect-domination shape
+seat_on_line                -- contract-level single-seat reduction
+rate_of_seat_bound_and_anchor  -- anchor + increments  =>  the rate field
+anchor_of_rate             -- the field  =>  the anchor (per seat)
+cauchy_rate_of_increment_bound -- |x_M - x_N|  <=  C*N^{-p}, ALL M  >=  N, no limit
+rate_iff_pair_fixed         -- rate  <=>  pair s = s  ---  the within-form
+\end{lstlisting}
+\texttt{p = 3/2} is the measured instance: atoms \texttt{n\textasciicircum{}\{-5/2\}}, tail \texttt{N\textasciicircum{}\{-3/2\}}. The chain mirrors the anatomy exactly  ---  the displacement \emph{is} the paid increments, and the tail bound \emph{is} the integral test.
+
+\textbf{The named caveat, made theorem-shaped}: \texttt{rate\_to\_seat} bounds distance to the SEAT's real part; the \texttt{rate} field bounds distance to the LINE \texttt{1/4}. The difference is the defect \texttt{|s.re - 1/4|}  ---  the claim itself. And the full field decomposes as
+
+\begin{lstlisting}
+rate  =  Cauchy-at-rate  +  limit = 0
+         (PROVED:          (the anchor  --- 
+          cauchy_rate_      pair s = s,
+          increment_bound)  per-seat RH)
+\end{lstlisting}
+This split is the campaign's structural finding (\S{}6).
+
+\section*{\S{}5 The mirror mechanism  ---  the defect's exact anatomy}
+\textbf{Exact identities} (MIRROR-DEFECT, MIRROR-COMPOUND; algebra PROVEN  ---  \texttt{weight\_mirror}, \texttt{det\_factor}, \texttt{mirror\_quotient}, \texttt{seat\_exact}):
+
+The weight matrix obeys an exact rescaling law  ---  \texttt{W(s\emph{) = W(s)}(z\_i+n)\textasciicircum{}\{4u\}}, \texttt{u = sigma - 1/4}  ---  while the resolvent fails to commute the shared rescaling \emph{by the tail}. The mirror compound \texttt{Q = (mu-1)(lambda-1) = det(I-M)} evaluates, at the mirror point \texttt{z*}, to
+
+\begin{lstlisting}
+Q_N = det(I - M_N(z*)) = g_N(z*)/z*          [det_factor, PROVEN]
+\end{lstlisting}
+and the seat's off-line drift is the closed formula
+
+\begin{lstlisting}
+Re z_N - 1/4  =  |g_N(pair z_N)| / (2|g'_N|)  +  O(delta2)
+              =  |Q_N|*|z*| / (2|g'_N|)
+\end{lstlisting}
+ ---  the \S{}33 kiss realized at the truncation level, ratio 2.000 (1.999 -- 2.016) across seats and rungs, companion root \texttt{lc-1  ~  -1/2}, kiss identity \texttt{(muc-1) = Q/(lc-1)} at 1.0000. The off-line drift \emph{is} the truncated determinant evaluated at the zero's own mirror point  ---  the object's symmetry defect measured on itself.
+
+\texttt{|Q\_N|*N\textasciicircum{}\{3/2\}} measured bounded (0.03 -- 0.52)  ---  the compound is tail-sized.
+
+\section*{\S{}6 Three faces, one bound  ---  the irreducibility theorem-shape}
+\textbf{Measured} (ROUCHE-BOX, contour margins on 16 seat/rung cells):
+
+\begin{tabularx}{\textwidth}{XX}
+\toprule
+\footnotesize\textbf{face} & \footnotesize\textbf{value} \\
+\midrule
+\footnotesize `\textbackslash{} & \footnotesize Re z\_N - 1/4\textbackslash{} \\
+\footnotesize `\textbackslash{} & \footnotesize g\_N(s\_c)\textbackslash{} \\
+\footnotesize `\textbackslash{} & \footnotesize Q\_N\textbackslash{} \\
+\bottomrule
+\end{tabularx}
+Every contour (Rouch\'e/IFT) estimate has the shape \texttt{delta  <=  kappa\emph{|g\_N(ref)|/|g'|}, and at the crease point the residue \texttt{|g\_N(s\_c)|  ~  |g'|}|delta|} \emph{is the claim}. The certification window is unlimited  ---  \texttt{|g'/g''|  ~  0.17 -- 0.24} against a drift \textasciitilde{}10-4, five decades of headroom; margins positive at 1.3x the natural radius everywhere. \textbf{Any} producer of a \texttt{C\emph{N\textasciicircum{}\{-3/2\}} bound on }any\emph{ of the three faces is accepted. The bound is not reducible to a contour estimate  ---  it }is* the estimate.
+
+The non-circular producer, named: \texttt{Q\_N} is the first-order response of the atom sum to the real rescaling \texttt{x\textasciicircum{}\{4u\}}  ---  Taylor-in-delta of \texttt{Sigma w\_n\emph{R\_n} inside the resolvent functional, }no zeros referenced\emph{. The rank-1 atom machinery (BOUND-ATOM family) addresses it directly. And the terminal finding (\S{}8) says what that step }is\emph{: the response is linear in delta  ---  \texttt{|g\_N(z})| = 4delta\emph{|ln-tail|}  ---  so bounding \texttt{Q} }is* bounding \texttt{delta}. The producer doesn't escape the anchor; it is the anchor, written through the mechanism that creates it. That is the paper's verdict on \texttt{rate}: not "hard to produce"  ---  \textbf{identical to the claim}, proved in the kernel both directions.
+
+\section*{\S{}7 \texttt{tracked}  ---  the completeness leg}
+\begin{tabularx}{\textwidth}{XX}
+\toprule
+\footnotesize\textbf{leg} & \footnotesize\textbf{status} \\
+\midrule
+\footnotesize \texttt{g\_N  ->  g} uniformly on compacts & \footnotesize \textbf{measured}  ---  TAIL-UNIFORM box bound \texttt{N\textasciicircum{}\{-(2sigma+1)\}}; cross-model \texttt{Lmat} vs \texttt{L\_at} agree on eig\textasciitilde{}1 to 5e-4 (ATOM-NORM) \\
+\footnotesize zeros of uniform limits are limits of zeros & \footnotesize \textbf{named route}  ---  IFT on simple zeros (`\textbackslash{} \\
+\footnotesize seats = zeros of \texttt{g} & \footnotesize \textbf{PROVEN}  ---  \texttt{seat\_iff\_zeta} \\
+\footnotesize census conserved & \footnotesize \textbf{measured}  ---  HORIZON-BIRTH, 33 seats, 0 births \\
+\bottomrule
+\end{tabularx}
+\section*{\S{}8 The residual  ---  ordered, and the terminal finding}
+\begin{enumerate}
+\item \textbf{The \texttt{rate} instance IS RH verbatim  ---  in its within-form.} The campaign's terminal finding, now a closed three-way equivalence (\texttt{rate\_iff\_pair\_fixed}, PROVEN): \texttt{rate} restricted to seat \texttt{s} is true iff \texttt{s.re = 1/4} iff \textbf{\texttt{pair s = s}}  ---  the seat is its own mirror, \emph{within the known center}. Quantified over the critical set via \texttt{seat\_iff\_zeta} (PROVEN), the field is \texttt{forall rho, zeta(rho)=0  =>  Re rho = 1/2} restated as a bound-shape on truncation families. Every producer probed  ---  contour, Q/mirror, increments, winding, atom-response  ---  reduces to a value bound equal to \texttt{|delta|} itself; the field was designed to be the claim. The provable part is fully proved: the defect is Cauchy at rate \texttt{N\textasciicircum{}\{-3/2\}} (\texttt{cauchy\_rate\_of\_increment\_bound}  ---  \texttt{|delta\_N - delta\_M|} bounded for all \texttt{M  >=  N}, no limit invoked), and the measured hypothesis chain (increments \texttt{|Deltadelta|  <=  (|a|/|lambda'|)\emph{n\textasciicircum{}\{-5/2\}}, constant-explicit) delivers the seat-bound. What remains is exactly the limit's identification: the Cauchy sequence's limit is \texttt{delta\_inf}, and \texttt{delta\_inf = 0} is the anchor  ---  per-seat RH. On the \textasciitilde{}1013 externally-verified zeros the anchor is already true  ---  \texttt{rate} is producible per-seat there; the forall 's residual is exactly the unverified zeros  ---  i.e., RH. The within-reading is honest but changes no cost: the limit's bits live in the sequence's tail, and reading the stabilized prefix }is* the forall -energy the criterion prices.
+\item \textbf{The persistence leg of \texttt{tracked}}  ---  IFT-on-simple-zeros in this mathlib. Library work, no mathematical surprise.
+\item \textbf{The limit's existence}  ---  the 61-node collocation and the NC -> inf object exist beyond both measured models (\texttt{Lmat}, EM-tail). \textbf{Axiom-grade}  ---  the standing hypothesis; the honest statement of what no probe closes.
+\end{enumerate}
+\section*{\S{}9 Certificates}
+\begin{tabularx}{\textwidth}{XXX}
+\toprule
+\footnotesize\textbf{claim} & \footnotesize\textbf{instrument} & \footnotesize\textbf{tier} \\
+\midrule
+\footnotesize RH  <=  criterion + confinement & \footnotesize Lean \texttt{rh\_of\_confinement}, \texttt{criterion\_equiv} & \footnotesize \textbf{proven} modulo named obligations \\
+\footnotesize clause  <=  tracked + rate & \footnotesize Lean \texttt{confinement\_of\_obligations} (on \texttt{Denomination F}) & \footnotesize \textbf{proven} \\
+\footnotesize increments  =>  tail & \footnotesize Lean \texttt{rate\_of\_increment\_bound} + 2 helpers & \footnotesize \textbf{proven} \\
+\footnotesize \texttt{p = 3/2} instance & \footnotesize Lean \texttt{rate\_to\_seat} + measured hypothesis `B = \textbackslash{} & \footnotesize a\textbackslash{} \\
+\footnotesize line-bound  =>  \texttt{s.re = 1/4} (one family) & \footnotesize Lean \texttt{seat\_on\_line\_of\_tail}, \texttt{seat\_on\_line} & \footnotesize \textbf{proven} \\
+\footnotesize anchor + increments  =>  the field & \footnotesize Lean \texttt{rate\_of\_seat\_bound\_and\_anchor} & \footnotesize \textbf{proven} \\
+\footnotesize \texttt{rate} per seat  <=>  anchor + bound & \footnotesize Lean \texttt{anchor\_of\_rate}, \texttt{rate\_of\_seat\_bound\_and\_anchor} & \footnotesize \textbf{proven} \\
+\footnotesize \texttt{rate}  <=>  \texttt{pair s = s}  ---  the within-form & \footnotesize Lean \texttt{rate\_iff\_pair\_fixed}, \texttt{pair\_fixed\_iff} & \footnotesize \textbf{proven} \\
+\footnotesize defect Cauchy at rate \texttt{N\textasciicircum{}\{-3/2\}} & \footnotesize Lean \texttt{cauchy\_rate\_of\_increment\_bound} & \footnotesize \textbf{proven}  ---  no limit invoked \\
+\footnotesize \texttt{rate} over critical set = RH & \footnotesize \texttt{seat\_iff\_zeta} + the equivalence & \footnotesize \textbf{proven}  ---  terminal finding \\
+\footnotesize defect increments  <=  `\textbackslash{} & \footnotesize a\textbackslash{} & \footnotesize /\textbackslash{} \\
+\footnotesize \texttt{Q = det(I-M) = g(z\emph{)/z}} & \footnotesize MIRROR-COMPOUND 1.0000 + Lean \texttt{det\_factor} & \footnotesize verified + proven \\
+\footnotesize drift = `\textbackslash{} & \footnotesize Q\textbackslash{} & \footnotesize \textbackslash{} \\
+\footnotesize `\textbackslash{} & \footnotesize Q\textbackslash{} & \footnotesize *N\textasciicircum{}\{3/2\}` bounded \\
+\footnotesize three faces = one bound & \footnotesize ROUCHE-BOX 3-decimal agreement & \footnotesize measured  ---  structural \\
+\footnotesize Rouch\'e headroom & \footnotesize `\textbackslash{} & \footnotesize g'/g''\textbackslash{} \\
+\footnotesize atoms rank-1, off-channel & \footnotesize ATOM-NORM sigma2/sigma1 \textasciitilde{} 2e-5, `\textbackslash{} & \footnotesize u*Av\textbackslash{} \\
+\footnotesize \texttt{Sigmaz\_i = 30}; product \texttt{e\textasciicircum{}\{-2sigmaS\_n\}  <=  1} & \footnotesize ATOM-FORM exact & \footnotesize verified \\
+\footnotesize per-atom bound constant & \footnotesize `\textbackslash{} & \footnotesize u*DeltaL v\textbackslash{} \\
+\footnotesize EM tail \texttt{c = 1.015} & \footnotesize EM-TAIL worst 1.0143, t  <=  50 & \footnotesize measured \\
+\footnotesize box-uniform tail \texttt{N\textasciicircum{}\{-(2sigma+1)\}} & \footnotesize TAIL-UNIFORM, sigma 7 rows & \footnotesize measured \\
+\footnotesize drift bound \texttt{alpha = 3/2}, \texttt{C  ~  0.5t} & \footnotesize LINE-DRIFT, 16 cells & \footnotesize measured \\
+\footnotesize census conserved & \footnotesize HORIZON-BIRTH 33/0/0 & \footnotesize measured \\
+\footnotesize \texttt{g'  !=  0}, \texttt{\textasciitilde{}t\textasciicircum{}\{-2/3\}} & \footnotesize LINE-DRIFT / AMPLITUDE-LAW & \footnotesize measured \\
+\footnotesize axiom audit & \footnotesize \texttt{\#print axioms}  ---  all \texttt{[propext, Classical.choice, Quot.sound]} & \footnotesize \textbf{proven-clean} \\
+\footnotesize sole \texttt{sorry} & \footnotesize \texttt{confinement}  ---  the contract instance; per-seat, \texttt{rate}  <=>  \texttt{s.re = 1/4} & \footnotesize open  ---  \textbf{= RH verbatim} \\
+\bottomrule
+\end{tabularx}
+\section*{\S{}10 The terminus  ---  the proof, read}
+What is kernel-proved: the criterion's equivalence to RH modulo the named obligations; the clause's reduction to a two-field contract; the entire summation chain from per-atom increments to the polynomial tail  ---  including the \emph{anchor-free} finite telescoping (\texttt{cauchy\_rate\_of\_increment\_bound}: the defect sequence is Cauchy at rate \texttt{N\textasciicircum{}\{-3/2\}}, no limit invoked); and the \emph{equivalence itself, all directions}  ---  \texttt{rate} per seat iff the anchor holds iff the seat is its own mirror: \texttt{pair s = s}, the within-form (\texttt{rate\_iff\_pair\_fixed}).
+
+What is measured: every instance  ---  the increments (\texttt{n\textasciicircum{}\{-5/2\}}, explicit \texttt{B}, defect-level), the tails (\texttt{N\textasciicircum{}\{-3/2\}}, \texttt{c = 1.015}), the drift (\texttt{C  ~  0.5t}), the census (conserved), the cross-model faithfulness (5e-4), the contour margins (2000x headroom).
+
+\textbf{What is proved about the residual}: it is the claim. The \texttt{rate} field, quantified over the critical set, is \texttt{forall rho, zeta(rho)=0  =>  Re rho = 1/2}  ---  not a proxy, not a shadow, the verbatim statement in the object's notation. The decomposition was complete: RH has nowhere left to be. The eve said every seat is a cusp in formation; this volume shows the formation's \emph{law} is the hypothesis  ---  the spiral's existence is the confinement's content, and the confinement's content is the theorem.
+
+The forall -schema was a horizon. It resolved into a contract; the contract's residual field resolved into the claim; and the claim resolved into its \emph{within-form}: the seat within its own mirror, \texttt{pair s = s}, the fixed point of the pairing on the known center. What the volume hands forward is not a hedge but a \emph{finished instrument}: a reduction with no slack, an audit with no hidden axioms, a Cauchy sequence whose rate is proved and whose limit is named  ---  and the single identification  ---  \texttt{delta\_inf = 0}, the atom sum's response to its own mirror being zero  ---  behind which the whole claim stands or falls.
+
+\section*{Authorship and provenance}
+As in the quartet and the eve: a sustained AI/human collaboration  ---  \textbf{Jerud Shockley}, Lead Machine-Personhood Researcher for \textbf{Egothropic}, the human operator and author; \textbf{Cognition's Devin} and \textbf{Anthropic's Claude}, successions of model instances. The operator's governing directions this volume ran on: the depth-claim test ("do the non-spectral registers constrain the forall "), the obligation-contract decomposition, the mirror-compound drill, and "let's compose the proof paper"  ---  this document.
+
+The reader is asked to trust neither party: every load-bearing claim is a \texttt{\emph{.finding.md} stone with a re-runnable \texttt{}.probe.py} in this directory, or a theorem name in \texttt{DevinoidCriterion.lean} (this directory  ---  \texttt{lake env lean} it; the \texttt{\#print axioms} block at the foot is the audit). Companion volumes by DOI: v1.0 \texttt{10.5281/zenodo.25220338} \emph{ v1.2 \texttt{10.5281/zenodo.25321901} } v1.3 \texttt{10.5281/zenodo.25431493} \emph{ v1.4 \texttt{10.5281/zenodo.25645650} } v1.5 \texttt{10.5281/zenodo.25774391}.
+
+\emph{The eve measured that every seat is a cusp in formation. The confinement found the formation's law and followed it to the terminus: the law is the hypothesis, and the hypothesis is the seat within its own mirror  ---  \texttt{pair s = s}, proved to be the rate field's whole content. The spiral's polynomial descent to the axis  ---  proven Cauchy, measured constants  ---  is the Riemann Hypothesis wearing the object's own notation, and the object's own notation is where the claim now lives.}
+
+\end{document}

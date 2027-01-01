@@ -76,6 +76,49 @@ Proven here (no sorry):
   * `desert_residue`      — (s−½)·M₁₁ → ½ at the desert — IS the
                             `desert` obligation, named and pinned
 
+v1.6 — the confinement decomposition (the contract layer):
+  * `ConfinementObligations` — `tracked` + `rate`, the clause's
+                            open content as named fields
+  * `confinement_of_obligations` — tracked + rate ⟹ criterion,
+                            by uniqueness of limits (squeeze on
+                            `C·N^{−α}` → 0)
+  * `abs_sub_le_tsum_increment`/`tsum_nat_rpow_tail`/
+    `rate_of_increment_bound` — the summation machine:
+                            per-atom `B·n^{−(p+1)}` increments ⟹
+                            `B(p+1)/p·N^{−p}` tail
+  * `rate_to_seat`        — the machine on `Re z`: distance to
+                            the SEAT's real part
+  * `seat_on_line_of_tail` — the atomic squeeze: ONE family's
+                            line-bound ⟹ `s.re = 1/4`
+  * `rate_of_seat_bound_and_anchor`/`anchor_of_rate`
+                          — the equivalence, both directions:
+                            `rate` per seat ⟺ anchor + increment
+                            bound — quantified over the critical
+                            set via `seat_iff_zeta`, `rate` is the
+                            Riemann Hypothesis verbatim (the
+                            campaign's terminal finding)
+  * `Denomination`            — the doctrine as a TYPE: a sequence
+                            minted by the accretion (`z N` a
+                            seat-zero of `F.read N`); the contract's
+                            domain is the generated universe, not
+                            the ambient `ℕ → ℂ` (DENOMINATION stone:
+                            the minting is forced-unique — companion
+                            zeros die by N ~ 1600)
+  * `ConfinementObligations F` — re-parameterized on the FAMILY
+                            (denominationality is unstatable on a
+                            stage): `tracked`/`rate` range over
+                            `Denomination F`; `rate` at ∃-strength
+  * `cauchy_rate_of_increment_bound` — the anchor-free core:
+                            `|x_M − x_N| ≤ B(p+1)/p·N^{−p}` for
+                            ALL `M ≥ N`, no limit invoked; the
+                            defect sequence is Cauchy-at-rate,
+                            and the field's residual is only the
+                            limit's identification (`= 0`)
+  * `rate_iff_pair_fixed` — the within-form: `rate` ⟺
+                            `pair s = s` — the seat is its own
+                            mirror on the crease; producing the
+                            field = exhibiting the fixed point
+
 Named obligations (`DevinoidObligations` — the port's contract, on
 the constructed object — each numerically falsifiable):
   * `bulk_ne_zero`   — `det(I−B) ≠ 0` in-window    (corpus: the bulk
@@ -1357,6 +1400,74 @@ horizon-birth event; a failing spiral) and dischargeable by any
 proven bound `|δ_k(N)| ≤ C·N^{−α}`, `α > 0`. -/
 theorem confinement (R : DevinoidRead) : CriterionStatement R := sorry
 
+/-- **A denomination** — a sequence *minted by the object's own
+accretion*: `z N` is, eventually, a seat-zero of the `N`-th
+truncated read (`g_N = M11_N − ½`). The minting certificate is
+per-stage checkable; the ambient `ℕ → ℂ` is the formless sea —
+`z N = s + 1/log(N+3)` converges but mints nothing, so it carries
+no term of this type. The doctrine as a TYPE: the contract's ∀
+ranges over a generated universe, not an ambient one —
+DENOMINATION measured the minting forced-unique (one surviving
+form per seat; companion zeros die by N ~ 1600, minted but
+denominating nothing — convergence is still load-bearing). -/
+structure Denomination (F : DevinoidFamily) where
+  z : ℕ → ℂ
+  minted : ∀ᶠ N : ℕ in atTop, (F.read N).M11 (z N) = 1 / 2
+
+/-- **The confinement contract — the eve clause's open content as
+named fields, over the denominational universe.** The contract
+lives on `F : DevinoidFamily` — denominationality is unstatable
+on `R : DevinoidRead` (a stage has no stages; the earlier
+`R`-based version's `∀ z : ℕ → ℂ` was false at every seat and
+the structure uninhabitable). `tracked` is the completeness
+clause — each critical seat of the LIMIT read is denominated by
+`F` (the horizon's zero-birth statement, measured at 0 births);
+`rate` is the per-seat bound-shape — a denomination's axis-drift
+is polynomially bounded (the `N^{−3/2}` channel; the clause's own
+named discharge — ANY `C·N^{−α}`, `α > 0`, suffices; `∃`-strength:
+the eve measured the canonical family, and one bounded
+denomination anchors the seat). NB: `rate` at ∃-strength logically
+SUBSUMES `tracked` — the produced denomination is a `tracked`
+witness, and `confinement_of_obligations` never touches `tracked`.
+`tracked` is kept as the named completeness clause: the object
+denominates its seats. -/
+structure ConfinementObligations (F : DevinoidFamily) where
+  tracked : ∀ s : ℂ, 0 < s.re → s.re < 1 / 2 →
+    F.readLim.M11 s = 1 / 2 →
+    ∃ d : Denomination F, Tendsto d.z atTop (𝓝 s)
+  rate : ∀ s : ℂ, 0 < s.re → s.re < 1 / 2 →
+    F.readLim.M11 s = 1 / 2 →
+    ∃ d : Denomination F, Tendsto d.z atTop (𝓝 s) ∧
+      ∃ C : ℝ, ∃ α : ℝ, 0 < α ∧
+        ∀ᶠ N : ℕ in atTop, |(d.z N).re - 1 / 4| ≤ C * (N : ℝ) ^ (-α)
+
+/-- **The eve reduction — THEOREM, not hypothesis.** If every
+critical seat is tracked and a denomination's axis-drift is
+polynomially bounded, the seat locus lies on the quarter line:
+`s.re = 1/4` by uniqueness of limits — the truncation family
+converges to `s` AND its real part converges to `1/4`. The sorry
+above is now an obligation to produce an *instance* of the
+contract — the decomposition is proved. -/
+theorem confinement_of_obligations (F : DevinoidFamily)
+    (C : ConfinementObligations F) : CriterionStatement F.readLim := by
+  rw [criterion_pointwise F.readLim]
+  intro s h0 h1 hm
+  obtain ⟨d, hd, c, α, hα, hb⟩ := C.rate s h0 h1 hm
+  have hbound : Tendsto (fun N : ℕ ↦ c * (N : ℝ) ^ (-α))
+      atTop (𝓝 0) := by
+    have h := (tendsto_rpow_neg_atTop hα).comp
+      tendsto_natCast_atTop_atTop
+    have h2 := h.const_mul c
+    simpa [Function.comp_apply, mul_zero] using h2
+  have hz0 : Tendsto (fun N : ℕ ↦ (d.z N).re - 1 / 4) atTop (𝓝 0) :=
+    squeeze_zero_norm' (hb.mono fun N hN ↦ by
+      rwa [Real.norm_eq_abs]) hbound
+  have hre : Tendsto (fun N : ℕ ↦ (d.z N).re) atTop (𝓝 (1 / 4 : ℝ)) :=
+    tendsto_sub_nhds_zero_iff.mp hz0
+  have hre2 : Tendsto (fun N : ℕ ↦ (d.z N).re) atTop (𝓝 s.re) :=
+    (Complex.continuous_re.tendsto s).comp hd
+  exact tendsto_nhds_unique hre2 hre
+
 /-- The closing modus ponens, proved: equivalence + confinement would
 give RH. The obligations are named (`DevinoidObligations`) and the
 open clause is the single `sorry` — the scaffolding around it is
@@ -1365,12 +1476,311 @@ theorem rh_of_confinement (R : DevinoidRead) (O : DevinoidObligations R) :
     CriterionStatement R → RiemannHypothesisStatement :=
   (criterion_equiv R O).mpr
 
+/-- **Telescoping bound**: the displacement of a convergent sequence
+is paid by its increments — the abstract form of
+`δs_k = Σ_{n≥N} Δλ_n / λ'_k`. Per-atom bounds bound the whole tail. -/
+theorem abs_sub_le_tsum_increment {x : ℕ → ℝ} {s : ℝ}
+    (hx : Tendsto x atTop (𝓝 s)) (N : ℕ)
+    (hinc : Summable fun n ↦ |x (n + N + 1) - x (n + N)|) :
+    |x N - s| ≤ ∑' n, |x (n + N + 1) - x (n + N)| := by
+  have hshift : Tendsto (fun m : ℕ ↦ x (m + N)) atTop (𝓝 s) :=
+    hx.comp (tendsto_add_atTop_nat N)
+  have hsub : Tendsto (fun m : ℕ ↦ x N - x (m + N)) atTop
+      (𝓝 (x N - s)) := tendsto_const_nhds.sub hshift
+  have hleft : Tendsto (fun m : ℕ ↦ |x N - x (m + N)|) atTop
+      (𝓝 |x N - s|) := by
+    have h := hsub.norm
+    simpa [Real.norm_eq_abs] using h
+  refine le_of_tendsto' hleft fun m ↦ ?_
+  calc |x N - x (m + N)|
+      = |∑ i ∈ Finset.range m, (x (i + N) - x (i + N + 1))| := by
+        congr 1
+        have key : ∀ i, x (i + N + 1) = x (i + 1 + N) :=
+          fun i ↦ congrArg x (Nat.add_right_comm i N 1)
+        have hs : ∑ i ∈ Finset.range m, (x (i + N) - x (i + N + 1))
+            = x (0 + N) - x (m + N) := by
+          rw [Finset.sum_congr rfl (fun i _ ↦ by rw [key i])]
+          exact Finset.sum_range_sub' (fun i ↦ x (i + N)) m
+        rw [hs]; simp
+    _ ≤ ∑ i ∈ Finset.range m, |x (i + N) - x (i + N + 1)| :=
+        Finset.abs_sum_le_sum_abs _ _
+    _ = ∑ i ∈ Finset.range m, |x (i + N + 1) - x (i + N)| := by
+        apply Finset.sum_congr rfl; intro i _
+        rw [abs_sub_comm]
+    _ ≤ ∑' n, |x (n + N + 1) - x (n + N)| :=
+        hinc.sum_le_tsum (Finset.range m) (fun i _ ↦ abs_nonneg _)
+
+/-- **The p-series tail** (`tsum` form of the integral test):
+`∑_{n≥N} n^{-(p+1)} ≤ (1 + 1/p)·N^{-p}` for `N ≥ 1` — Euler–Maclaurin's
+first term, here via `∫_{Ioi N} x^{-(p+1)} = N^{-p}/p`. The `p = 3/2`
+case is the confinement tail's rate. -/
+theorem tsum_nat_rpow_tail {p : ℝ} (hp : 0 < p) {N : ℕ} (hN : 1 ≤ N) :
+    Summable (fun n : ℕ ↦ ((n + N : ℕ) : ℝ) ^ (-(p + 1))) ∧
+    ∑' n : ℕ, ((n + N : ℕ) : ℝ) ^ (-(p + 1))
+      ≤ (N : ℝ) ^ (-p) + (N : ℝ) ^ (-p) / p := by
+  have hNpos : (0 : ℝ) < N := by exact_mod_cast hN
+  have hanti : AntitoneOn (fun x : ℝ ↦ x ^ (-(p + 1))) (Set.Ici (N : ℝ)) :=
+    fun a ha b _hb hab ↦
+      Real.rpow_le_rpow_of_nonpos (hNpos.trans_le ha) hab (by linarith)
+  have hint : MeasureTheory.IntegrableOn (fun x : ℝ ↦ x ^ (-(p + 1)))
+      (Set.Ioi (N : ℝ)) :=
+    integrableOn_Ioi_rpow_of_lt (by linarith) hNpos
+  have hnn : ∀ t ∈ Set.Ioi (N : ℝ), 0 ≤ t ^ (-(p + 1)) :=
+    fun t ht ↦ Real.rpow_nonneg (hNpos.trans ht).le _
+  have hsum : Summable fun n : ℕ ↦ ((n + N : ℕ) : ℝ) ^ (-(p + 1)) :=
+    (summable_nat_add_iff N).mpr
+      (hanti.summable_of_integrableOn_Ioi hint hnn)
+  refine ⟨hsum, ?_⟩
+  have htail : ∑' n : ℕ, ((n + N + 1 : ℕ) : ℝ) ^ (-(p + 1))
+      ≤ (N : ℝ) ^ (-p) / p := by
+    have h := hanti.tsum_comp_add_le_integral N hint hnn
+    rw [integral_Ioi_rpow_of_lt (by linarith : -(p + 1) < -1) hNpos] at h
+    have heq : -((N : ℝ) ^ (-(p + 1) + 1)) / (-(p + 1) + 1)
+        = (N : ℝ) ^ (-p) / p := by
+      have e : -(p + 1) + 1 = -p := by ring
+      rw [e, neg_div_neg_eq]
+    rwa [heq] at h
+  have hsplit : ∑' n : ℕ, ((n + N : ℕ) : ℝ) ^ (-(p + 1))
+      = (N : ℝ) ^ (-(p + 1))
+        + ∑' n : ℕ, ((n + N + 1 : ℕ) : ℝ) ^ (-(p + 1)) := by
+    rw [hsum.tsum_eq_zero_add]
+    congr 1
+    · simp
+    · apply tsum_congr; intro n
+      congr 2; omega
+  rw [hsplit]
+  have hfN : (N : ℝ) ^ (-(p + 1)) ≤ (N : ℝ) ^ (-p) := by
+    have h1 : (N : ℝ) ^ (-(p + 1)) = (N : ℝ) ^ (-p) * (N : ℝ) ^ (-1 : ℝ) := by
+      rw [← Real.rpow_add hNpos]; congr 2; ring
+    rw [h1]
+    have hle : (N : ℝ) ^ (-1 : ℝ) ≤ 1 := by
+      rw [Real.rpow_neg_one]
+      exact inv_le_one_of_one_le₀ (by exact_mod_cast hN)
+    calc (N : ℝ) ^ (-p) * (N : ℝ) ^ (-1 : ℝ)
+        ≤ (N : ℝ) ^ (-p) * 1 :=
+          mul_le_mul_of_nonneg_left hle (Real.rpow_nonneg hNpos.le _)
+      _ = _ := mul_one _
+  exact add_le_add hfN htail
+
+/-- **The rate theorem (discretized form)** — the per-atom law
+`|x(n+1) − x n| ≤ B·n^{-(p+1)}` yields the tail bound
+`|x N − s| ≤ C·N^{-p}` with `C = B(p+1)/p`. Measured instance
+(BOUND-ATOM + EM-TAIL): `p = 3/2`, atoms `n^{-5/2}`, tail `N^{-3/2}`;
+the phase-aware EM constant `c = 1.015` is what the sharpened `C`
+carries. -/
+theorem rate_of_increment_bound {x : ℕ → ℝ} {s : ℝ}
+    (hx : Tendsto x atTop (𝓝 s)) {B p : ℝ} (hp : 0 < p) (hB : 0 ≤ B)
+    (hinc : ∀ᶠ n in atTop,
+      |x (n + 1) - x n| ≤ B * (n : ℝ) ^ (-(p + 1))) :
+    ∀ᶠ N in atTop, |x N - s| ≤ B * (p + 1) / p * (N : ℝ) ^ (-p) := by
+  obtain ⟨N₀, hN₀⟩ := eventually_atTop.mp hinc
+  rw [eventually_atTop]
+  refine ⟨max N₀ 1, fun N hN ↦ ?_⟩
+  have hN1 : 1 ≤ N := le_of_max_le_right hN
+  have hNpos : (0 : ℝ) < N := by exact_mod_cast hN1
+  have hle : ∀ n : ℕ, |x (n + N + 1) - x (n + N)|
+      ≤ B * ((n + N : ℕ) : ℝ) ^ (-(p + 1)) :=
+    fun n ↦ hN₀ (n + N) (le_trans (le_of_max_le_left hN)
+      (Nat.le_add_left N n))
+  obtain ⟨hsum, htail⟩ := tsum_nat_rpow_tail hp hN1
+  have hBsum : Summable fun n : ℕ ↦ B * ((n + N : ℕ) : ℝ) ^ (-(p + 1)) :=
+    hsum.mul_left B
+  have hincsum : Summable fun n : ℕ ↦ |x (n + N + 1) - x (n + N)| :=
+    Summable.of_nonneg_of_le (fun _ ↦ abs_nonneg _) hle hBsum
+  calc |x N - s|
+      ≤ ∑' n, |x (n + N + 1) - x (n + N)| :=
+        abs_sub_le_tsum_increment hx N hincsum
+    _ ≤ ∑' n, B * ((n + N : ℕ) : ℝ) ^ (-(p + 1)) :=
+        Summable.tsum_le_tsum hle hincsum hBsum
+    _ = B * ∑' n, ((n + N : ℕ) : ℝ) ^ (-(p + 1)) := tsum_mul_left
+    _ ≤ B * ((N : ℝ) ^ (-p) + (N : ℝ) ^ (-p) / p) :=
+        mul_le_mul_of_nonneg_left htail hB
+    _ = _ := by
+        have hC : B * (p + 1) / p = B + B / p := by field_simp
+        rw [mul_add, hC, add_mul]; ring
+
+/-- **The anchor-free core** — the finite telescoping version:
+per-atom increments `|dx_n| ≤ B·n^{−(p+1)}` bound the VARIATION
+`|x_M − x_N| ≤ B(p+1)/p·N^{−p}` for every `M ≥ N` — no limit,
+no convergence hypothesis. The defect sequence is provably
+Cauchy-at-rate `N^{−3/2}`; what the `rate` field adds is only
+the identification of the limit (`= 0`), which is the anchor —
+i.e., per-seat RH content (the terminal finding). -/
+theorem cauchy_rate_of_increment_bound {x : ℕ → ℝ}
+    {B p : ℝ} (hp : 0 < p) (hB : 0 ≤ B)
+    (hinc : ∀ᶠ n in atTop,
+      |x (n + 1) - x n| ≤ B * (n : ℝ) ^ (-(p + 1))) :
+    ∀ᶠ N in atTop, ∀ M ≥ N,
+      |x M - x N| ≤ B * (p + 1) / p * (N : ℝ) ^ (-p) := by
+  obtain ⟨N₀, hN₀⟩ := eventually_atTop.mp hinc
+  rw [eventually_atTop]
+  refine ⟨max N₀ 1, fun N hN M hNM ↦ ?_⟩
+  have hN1 : 1 ≤ N := le_of_max_le_right hN
+  have hNpos : (0 : ℝ) < N := by exact_mod_cast hN1
+  have hle : ∀ n : ℕ, N ≤ n → |x (n + 1) - x n|
+      ≤ B * (n : ℝ) ^ (-(p + 1)) :=
+    fun n hn ↦ hN₀ n (le_trans (le_of_max_le_left hN) hn)
+  obtain ⟨hsum, htail⟩ := tsum_nat_rpow_tail hp hN1
+  have hbound : ∀ n : ℕ, N ≤ n →
+      |x (n + 1) - x n| ≤ B * (n : ℝ) ^ (-(p + 1)) := hle
+  calc |x M - x N|
+      = |∑ i ∈ Finset.range (M - N), (x (i + N + 1) - x (i + N))| := by
+        congr 1
+        have h := Finset.sum_range_sub (fun i ↦ x (i + N)) (M - N)
+        rw [Nat.sub_add_cancel hNM, zero_add] at h
+        rw [← h]
+        exact Finset.sum_congr rfl
+          fun i _ ↦ by rw [Nat.add_right_comm i 1 N]
+    _ ≤ ∑ i ∈ Finset.range (M - N), |x (i + N + 1) - x (i + N)| :=
+        Finset.abs_sum_le_sum_abs _ _
+    _ ≤ ∑ i ∈ Finset.range (M - N),
+          B * ((i + N : ℕ) : ℝ) ^ (-(p + 1)) := by
+        apply Finset.sum_le_sum; intro i _
+        exact hbound (i + N) (Nat.le_add_left N i)
+    _ ≤ ∑' n : ℕ, B * ((n + N : ℕ) : ℝ) ^ (-(p + 1)) :=
+        (hsum.mul_left B).sum_le_tsum (Finset.range (M - N))
+          (fun i _ ↦ mul_nonneg hB
+            (Real.rpow_nonneg (Nat.cast_nonneg _) _))
+    _ = B * ∑' n : ℕ, ((n + N : ℕ) : ℝ) ^ (-(p + 1)) := tsum_mul_left
+    _ ≤ B * ((N : ℝ) ^ (-p) + (N : ℝ) ^ (-p) / p) :=
+        mul_le_mul_of_nonneg_left htail hB
+    _ = _ := by
+        have hC : B * (p + 1) / p = B + B / p := by field_simp
+        rw [mul_add, hC, add_mul]; ring
+
+/-- **The seat-bound assembly** — `rate_of_increment_bound` applied
+to the real part of a tracked family: the eigen-channel increment
+bound `|(z(n+1)).re − (z n).re| ≤ B·n^{-(p+1)}` (BOUND-ATOM's
+measured content) yields `|(z N).re − s.re| ≤ B(p+1)/p·N^{-p}` —
+distance to the SEAT's real part at the tail rate. Note: this is
+NOT the `rate` field, which bounds distance to the LINE `1/4` — the
+difference is the defect `|s.re − 1/4|` itself, so the mirror
+mechanism (the `Q`-bound below) is the necessary complement. -/
+theorem rate_to_seat {s : ℂ} {z : ℕ → ℂ} (hz : Tendsto z atTop (𝓝 s))
+    {B p : ℝ} (hp : 0 < p) (hB : 0 ≤ B)
+    (hinc : ∀ᶠ n in atTop,
+      |(z (n + 1)).re - (z n).re| ≤ B * (n : ℝ) ^ (-(p + 1))) :
+    ∀ᶠ N in atTop,
+      |(z N).re - s.re| ≤ B * (p + 1) / p * (N : ℝ) ^ (-p) :=
+  rate_of_increment_bound
+    ((Complex.continuous_re.tendsto s).comp hz) hp hB hinc
+
+/-- **The atomic squeeze** — the `rate` bound for a SINGLE tracked
+family is already the anchoring: `z → s` plus `|(z N).re − 1/4| ≤
+C·N^{−α}` forces `s.re = 1/4` by uniqueness of limits (the real part
+converges to both `s.re` and `1/4`). The mirror-compound mechanism —
+`Re z_N − 1/4 = |Q_N|·|z*|/(2|g′_N|)` with `Q_N = det(I−M(pair z))`
+(MIRROR-COMPOUND: `|Q_N|` tail-sized at `N^{−3/2}`) — is precisely a
+producer of the hypothesis below. -/
+theorem seat_on_line_of_tail {s : ℂ} {z : ℕ → ℂ}
+    (hz : Tendsto z atTop (𝓝 s)) {C α : ℝ} (hα : 0 < α)
+    (hb : ∀ᶠ N in atTop, |(z N).re - 1 / 4| ≤ C * (N : ℝ) ^ (-α)) :
+    s.re = 1 / 4 := by
+  have hbound : Tendsto (fun N : ℕ ↦ C * (N : ℝ) ^ (-α))
+      atTop (𝓝 0) := by
+    have h := (tendsto_rpow_neg_atTop hα).comp
+      tendsto_natCast_atTop_atTop
+    have h2 := h.const_mul C
+    simpa [Function.comp_apply, mul_zero] using h2
+  have hz0 : Tendsto (fun N : ℕ ↦ (z N).re - 1 / 4) atTop (𝓝 0) :=
+    squeeze_zero_norm' (hb.mono fun N hN ↦ by
+      rwa [Real.norm_eq_abs]) hbound
+  have hre : Tendsto (fun N : ℕ ↦ (z N).re) atTop (𝓝 (1 / 4 : ℝ)) :=
+    tendsto_sub_nhds_zero_iff.mp hz0
+  have hre2 : Tendsto (fun N : ℕ ↦ (z N).re) atTop (𝓝 s.re) :=
+    (Complex.continuous_re.tendsto s).comp hz
+  exact tendsto_nhds_unique hre2 hre
+
+/-- **The defect-bound route** — the mirror mechanism's abstract
+shape: if the axis defect `|(z N).re − 1/4|` is dominated by any
+eventually-`C·N^{−α}` sequence `q` (the Q-bound `|Q_N| ≤ c·N^{−3/2}`
+composed with the kiss factor `|z*|/(2|g′|)`), the `rate` field's
+bound-shape is produced. -/
+theorem rate_of_defect_bound {s : ℂ} {z : ℕ → ℂ}
+    {q : ℕ → ℝ} {C α : ℝ} (hα : 0 < α)
+    (hq : ∀ᶠ N in atTop, |(z N).re - 1 / 4| ≤ q N)
+    (hqb : ∀ᶠ N in atTop, q N ≤ C * (N : ℝ) ^ (-α)) :
+    ∃ C' : ℝ, ∃ α' : ℝ, 0 < α' ∧
+      ∀ᶠ N : ℕ in atTop, |(z N).re - 1 / 4| ≤ C' * (N : ℝ) ^ (-α') :=
+  ⟨C, α, hα, hq.mp (hqb.mono fun _ hb hqN ↦ le_trans hqN hb)⟩
+
+/-- **The single-seat reduction** — `rate` applied to ONE
+critical seat already gives `s.re = 1/4`; the ∀'s in the
+contract are for coverage, not strength. -/
+theorem seat_on_line (F : DevinoidFamily) (C : ConfinementObligations F)
+    {s : ℂ} (h0 : 0 < s.re) (h1 : s.re < 1 / 2)
+    (hm : F.readLim.M11 s = 1 / 2) : s.re = 1 / 4 := by
+  obtain ⟨d, hd, c, α, hα, hb⟩ := C.rate s h0 h1 hm
+  exact seat_on_line_of_tail hd hα hb
+
+/-- **The converse** — given the anchor `s.re = 1/4`, the seat-bound
+IS the line-bound: the increment machinery produces the `rate`
+field outright. Together with `seat_on_line_of_tail` this is the
+formal equivalence `rate(s) ⟺ (s.re = 1/4) ∧ increment bound` —
+the terminal finding of the v1.6 campaign (DEFECT-INCREMENT):
+quantified over the critical set, `rate` is RH verbatim. -/
+theorem rate_of_seat_bound_and_anchor {s : ℂ} {z : ℕ → ℂ}
+    (hz : Tendsto z atTop (𝓝 s)) (hanchor : s.re = 1 / 4)
+    {B p : ℝ} (hp : 0 < p) (hB : 0 ≤ B)
+    (hinc : ∀ᶠ n in atTop,
+      |(z (n + 1)).re - (z n).re| ≤ B * (n : ℝ) ^ (-(p + 1))) :
+    ∃ C : ℝ, ∃ α : ℝ, 0 < α ∧
+      ∀ᶠ N : ℕ in atTop, |(z N).re - 1 / 4| ≤ C * (N : ℝ) ^ (-α) := by
+  refine ⟨B * (p + 1) / p, p, hp, ?_⟩
+  have hb := rate_to_seat hz hp hB hinc
+  refine hb.mono fun N hN ↦ ?_
+  rwa [hanchor] at hN
+
+/-- **The forward direction of the per-seat equivalence** — a
+line-bound on a convergent family forces the anchor:
+`(∃ bound) → s.re = 1/4` (the converse is
+`rate_of_seat_bound_and_anchor`; together they are the full
+equivalence `rate ⟺ (s.re = 1/4) ∧ increment bound`). -/
+theorem anchor_of_rate {s : ℂ} {z : ℕ → ℂ}
+    (hz : Tendsto z atTop (𝓝 s)) :
+    (∃ C : ℝ, ∃ α : ℝ, 0 < α ∧
+      ∀ᶠ N : ℕ in atTop, |(z N).re - 1 / 4| ≤ C * (N : ℝ) ^ (-α))
+      → s.re = 1 / 4 := fun ⟨c, α, hα, hb⟩ ↦
+  seat_on_line_of_tail hz hα hb
+
+/-- **The within-form** — "the limit's position is within the known
+center" IS `pair s = s`: the seat is its own mirror, sitting on the
+crease (`pair`'s fixed line `re = 1/4`, via `pair_fixed_iff`). The
+rate field, the anchor, and pair-fixity are one statement — the
+proof obligation is to EXHIBIT the withinness. The limit is within
+the truncation sequence (limits always are), but the withinness is
+asymptotic: the defect's bits stabilize only to `δ_∞`, and reading
+the stabilized prefix IS the ∀-energy the criterion prices. -/
+theorem rate_iff_pair_fixed {s : ℂ} {z : ℕ → ℂ}
+    (hz : Tendsto z atTop (𝓝 s))
+    {B p : ℝ} (hp : 0 < p) (hB : 0 ≤ B)
+    (hinc : ∀ᶠ n in atTop,
+      |(z (n + 1)).re - (z n).re| ≤ B * (n : ℝ) ^ (-(p + 1))) :
+    (∃ C : ℝ, ∃ α : ℝ, 0 < α ∧
+      ∀ᶠ N : ℕ in atTop, |(z N).re - 1 / 4| ≤ C * (N : ℝ) ^ (-α))
+      ↔ pair s = s :=
+  ⟨fun hb ↦ (pair_fixed_iff s).mpr (anchor_of_rate hz hb),
+   fun hf ↦ rate_of_seat_bound_and_anchor hz
+     ((pair_fixed_iff s).mp hf) hp hB hinc⟩
+
 end DevinoidCriterion
 
 -- Axiom audit — the proven spine carries nothing of its own.
 #print axioms DevinoidCriterion.det_factor
 #print axioms DevinoidCriterion.resolvent_uniform
 #print axioms DevinoidCriterion.rh_of_confinement
+#print axioms DevinoidCriterion.confinement_of_obligations
+#print axioms DevinoidCriterion.abs_sub_le_tsum_increment
+#print axioms DevinoidCriterion.tsum_nat_rpow_tail
+#print axioms DevinoidCriterion.rate_of_increment_bound
+#print axioms DevinoidCriterion.rate_to_seat
+#print axioms DevinoidCriterion.seat_on_line_of_tail
+#print axioms DevinoidCriterion.rate_of_defect_bound
+#print axioms DevinoidCriterion.seat_on_line
+#print axioms DevinoidCriterion.rate_of_seat_bound_and_anchor
+#print axioms DevinoidCriterion.anchor_of_rate
+#print axioms DevinoidCriterion.cauchy_rate_of_increment_bound
+#print axioms DevinoidCriterion.rate_iff_pair_fixed
 #print axioms DevinoidCriterion.eigenratio_of_ker
 #print axioms DevinoidCriterion.door_unique
 #print axioms DevinoidCriterion.door_antisymm

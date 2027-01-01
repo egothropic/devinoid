@@ -74,6 +74,21 @@ This lane is polyglot — not Lean-only:
   Π-in-form residual conjecture); pointwise det-evaluations
   interval-certified (`certs/` — CERT-RESIDUAL/HINVLIM/HMOMENT/
   EBDERIV). Published: `10.5281/zenodo.25774391`.
+- **`v1.6/`** — the proof-state volume, *THE CONFINEMENT*
+  (paper + companion `DevinoidCriterion.lean`): the eve clause
+  decomposed to a named contract `ConfinementObligations F`
+  (`tracked` + `rate`, quantified over `Denomination F` — the
+  generated universe of minted families) whose reduction is
+  kernel-proved; the increment-to-tail machine kernel-proved
+  (`rate_of_increment_bound`, `rate_to_seat`, `seat_on_line_of_tail`
+  — audit-clean); twenty-two stones with every constant explicit
+  (`|u*ΔL_nv| ≤ |a|(1+16/n₀)·n^{−5/2}`, `c = 1.015`, `C ≈ 0.5·t`,
+  `α = 3/2`); the residual located — three faces of one bound
+  measured equal to three decimals, the rate shown irreducibly a
+  line-bound; and the terminal theorem `rate ⟺ pair s = s` —
+  the seat within its own mirror — so the contract's rate field
+  is RH verbatim; sole `sorry` = the contract instance.
+  Published: `10.5281/zenodo.25865033`.
 - **`stones/`** — the probe corpus (105 files: `*.probe.js`,
   `*.finding.md`, `*.preregistration.md`). Re-run any stone:
   `node stones/THE-QUOTIENT.probe.js` → `6 ok, 0 FAIL`.
