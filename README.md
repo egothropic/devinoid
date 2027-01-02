@@ -89,6 +89,25 @@ This lane is polyglot — not Lean-only:
   the seat within its own mirror — so the contract's rate field
   is RH verbatim; sole `sorry` = the contract instance.
   Published: `10.5281/zenodo.25865033`.
+- **`v1.7/`** — the bridge volume, *MANIFEST SHTUKA* (paper
+  `MANIFEST-SHTUKA.paper.md` + `manifest-shtuka.pdf`, 13 pp):
+  `R.L` identified at definition level as Mayer's Gauss-map
+  transfer operator `L_s` — the rank-2 boundary channel is the
+  meromorphic-continuation subtraction itself — fingerprinted
+  by the GKW spectrum at `s=1` to 8–9 digits; `det(1−L) =
+  Z_{PGL(2,ℤ)}` (Efrat), `det(1−L²) = Z_{PSL(2,ℤ)}` (Mayer);
+  the `−1²` factorization exact; the Maass channels measured
+  into the parity factors (Lewis–Zagier); `Q` identified —
+  `det_meas = (1−λ₁)·Z₊`, Γ-free at phase level; the
+  functional equation fully named (`h₋ = e^{πi/2+κ}`, `κ`
+  rational, `h₊h₋` = the printed Vignéras–Sarnak equation
+  exactly); and the residual stated as a theorem modulo one
+  named postulate — Axiom S (the seam is complete), fate-
+  and lane-graded by the corpus's own Pi Principle. Seven
+  stones, fourteen re-runnable probes, the Lean contract +
+  Pi-Principle spine, `certs/` payloads, examiner flags all
+  resolved (`REVIEW-FLAGS.probe.py`). Published:
+  `10.5281/zenodo.25885570`.
 - **`stones/`** — the probe corpus (105 files: `*.probe.js`,
   `*.finding.md`, `*.preregistration.md`). Re-run any stone:
   `node stones/THE-QUOTIENT.probe.js` → `6 ok, 0 FAIL`.
